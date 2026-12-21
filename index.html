@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ms" class="scroll-smooth">
 <head>
@@ -58,15 +59,21 @@
 
     /* Tekstur grid halus bertaraf korporat / akademik */
     .bg-institutional-grid {
+      background-image:
+        linear-gradient(to right, rgba(88, 28, 135, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(88, 28, 135, 0.03) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
     /* Pastikan bingkai video memenuhi skrin apabila mod Skrin Penuh aktif (termasuk fallback CSS untuk Preview) */
     #surahVideoFrame:fullscreen,
     #surahVideoFrame:-webkit-full-screen,
     #surahVideoFrame.surah-video-css-fs {
       position: fixed !important;
       inset: 0 !important;
-      z-index: 70 !important;
-      width: 100% !important;
-      height: 100% !important;
+      z-index: 90 !important;
+      width: 100vw !important;
+      height: 100vh !important;
       max-width: none !important;
       max-height: none !important;
       margin: 0 !important;
@@ -311,7 +318,7 @@
         </div>
       </section>
 
-      <!-- Jadual Waktu Kelas Mingguan (3 Tahun & 4 Tahun) -->
+      <!-- Jadual Waktu Kelas Mingguan (3 Tahun, 4 Tahun & 5–6 Tahun) -->
       <section id="jadual-kelas-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="rounded-2xl bg-white border border-slate-200 shadow-xs overflow-hidden">
           <div class="px-6 py-5 bg-slate-50 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -590,10 +597,10 @@
 
           <div class="flex flex-wrap items-center gap-2.5">
             <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200" id="ageFilterGroup">
-              <button onclick="setAgeFilter('all')" data-age="all" class="age-btn px-3.5 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition">Semua Umur</button>
-              <button onclick="setAgeFilter('4')" data-age="4" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">4 Tahun</button>
-              <button onclick="setAgeFilter('5')" data-age="5" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">5 Tahun</button>
-              <button onclick="setAgeFilter('6')" data-age="6" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">6 Tahun</button>
+              <button type="button" onclick="setAgeFilter('all')" data-age="all" class="age-btn px-3.5 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition">Semua Umur</button>
+              <button type="button" onclick="setAgeFilter('4')" data-age="4" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">4 Tahun</button>
+              <button type="button" onclick="setAgeFilter('5')" data-age="5" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">5 Tahun</button>
+              <button type="button" onclick="setAgeFilter('6')" data-age="6" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">6 Tahun</button>
             </div>
 
             <select id="monthSelect" onchange="setMonthFilter(this.value)" aria-label="Pilih Bulan Silabus"
@@ -848,7 +855,7 @@
                   <span class="text-[11px] font-bold uppercase tracking-widest text-yellowbrand-700">Lafaz Ikrar Harian</span>
                   <h3 class="font-serif font-bold text-2xl text-slate-900">Declaration Pelajar</h3>
                 </div>
-                <button onclick="completeDeclarationActivity()"
+                <button type="button" onclick="completeDeclarationActivity()"
                   class="px-3.5 py-2 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white text-xs font-semibold transition">
                   Tanda Selesai Bacaan
                 </button>
@@ -872,8 +879,8 @@
                   <h3 class="font-serif font-bold text-2xl text-white">Surah Taha (Ayat 1 – 8)</h3>
                 </div>
                 <div class="flex items-center gap-1.5 bg-purplebrand-900 p-1 rounded-lg border border-purplebrand-800">
-                  <button onclick="changeArabicSize(-1)" class="px-3 py-1 rounded-md hover:bg-purplebrand-800 font-bold text-xs">A-</button>
-                  <button onclick="changeArabicSize(1)" class="px-3 py-1 rounded-md hover:bg-purplebrand-800 font-bold text-xs">A+</button>
+                  <button type="button" onclick="changeArabicSize(-1)" class="px-3 py-1 rounded-md hover:bg-purplebrand-800 font-bold text-xs">A-</button>
+                  <button type="button" onclick="changeArabicSize(1)" class="px-3 py-1 rounded-md hover:bg-purplebrand-800 font-bold text-xs">A+</button>
                 </div>
               </div>
 
@@ -1058,14 +1065,14 @@
     class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
     <div id="surahModalDialog" class="relative w-full max-w-4xl max-h-[92vh] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col transition-all duration-300">
       <!-- Kepala Modal Surah -->
-      <div id="surahModalHeader" class="shrink-0 px-4 sm:px-6 py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-3 border-b border-purplebrand-800">
+      <div id="surahModalHeader" class="relative z-10 shrink-0 px-4 sm:px-6 py-3 sm:py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-2 sm:gap-3 border-b border-purplebrand-800">
         <div class="min-w-0">
-          <span id="surahModalMeta" class="block text-[11px] font-bold uppercase tracking-wider text-yellow-300 mb-1">
+          <span id="surahModalMeta" class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-wide sm:tracking-wider text-yellow-300 mb-0.5 sm:mb-1 truncate">
             Surah
           </span>
-          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h3 id="surahModalTitle" class="font-serif font-bold text-xl sm:text-2xl text-white leading-tight">Surah</h3>
-            <span id="surahModalArabicTitle" dir="rtl" class="font-arabic font-bold text-xl sm:text-2xl text-yellow-200 leading-none"></span>
+          <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+            <h3 id="surahModalTitle" class="font-serif font-bold text-lg sm:text-2xl text-white leading-tight">Surah</h3>
+            <span id="surahModalArabicTitle" dir="rtl" class="font-arabic font-bold text-lg sm:text-2xl text-yellow-200 leading-none"></span>
           </div>
         </div>
         <button type="button" onclick="closeSurahModal()" aria-label="Tutup modal surah"
@@ -1077,94 +1084,172 @@
         </button>
       </div>
 
-      <!-- Bar Kawalan Saiz Tulisan Arab & Video Gaya -->
-      <div id="surahModalToolbar" class="shrink-0 px-4 sm:px-6 py-2.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
-        <div class="flex flex-wrap items-center gap-2">
-          <span id="surahModalAgeLabel" class="inline-flex items-center px-2.5 py-1 rounded-md bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold">
+      <!-- Bar Kawalan Saiz Tulisan Arab & Video Gaya (satu baris kemas di telefon) -->
+      <div id="surahModalToolbar" class="relative z-10 shrink-0 px-3 sm:px-6 py-2 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-2 overflow-x-auto">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <span id="surahModalAgeLabel" class="inline-flex items-center px-2 sm:px-2.5 py-1 rounded-md bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-[11px] sm:text-xs font-bold whitespace-nowrap">
             4 &amp; 5 Tahun
           </span>
           <button type="button" id="surahVideoToggleBtn" onclick="toggleSurahVideoPanel()"
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold shadow-2xs transition">
-            <span>+ Video Gaya</span>
+            class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white border border-purplebrand-900 text-[11px] sm:text-xs font-bold shadow-2xs transition whitespace-nowrap">
+            <span>+ Upload</span>
           </button>
         </div>
-        <div class="flex items-center gap-1.5 bg-white p-1 rounded-lg border border-slate-200">
-          <span class="text-[11px] font-semibold text-slate-500 px-1.5">Saiz Tulisan:</span>
-          <button type="button" onclick="changeSurahArabicSize(-1)" class="px-3 py-1 rounded-md hover:bg-slate-100 font-bold text-xs text-slate-800 transition">A-</button>
-          <button type="button" onclick="changeSurahArabicSize(1)" class="px-3 py-1 rounded-md hover:bg-slate-100 font-bold text-xs text-slate-800 transition">A+</button>
+        <div class="flex items-center gap-0.5 sm:gap-1 bg-white p-0.5 sm:p-1 rounded-lg border border-slate-200 shrink-0">
+          <span class="hidden sm:inline text-[11px] font-semibold text-slate-500 px-1.5">Saiz Tulisan:</span>
+          <button type="button" onclick="changeSurahArabicSize(-1)" class="px-2 sm:px-3 py-1 rounded-md hover:bg-slate-100 font-bold text-xs text-slate-800 transition">A-</button>
+          <button type="button" onclick="changeSurahArabicSize(1)" class="px-2 sm:px-3 py-1 rounded-md hover:bg-slate-100 font-bold text-xs text-slate-800 transition">A+</button>
         </div>
       </div>
 
       <!-- Kandungan Teks Surah & Panel Video Gaya -->
-      <div id="surahModalScrollBody" class="p-4 sm:p-8 overflow-y-auto bg-ivory space-y-5 flex-1">
+      <div id="surahModalScrollBody" class="p-4 sm:p-8 overflow-y-auto bg-ivory space-y-5 flex-1 min-h-0">
         <!-- Panel Video Gaya Surah (Rujukan Guru) -->
         <section id="surahVideoPanel" class="hidden rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden">
-          <div id="surahVideoPanelHeader" class="px-4 py-3 bg-purplebrand-50 border-b border-purplebrand-200/80 flex flex-wrap items-center justify-between gap-2">
+          <div id="surahVideoPanelHeader" class="shrink-0 px-3 sm:px-4 py-2 sm:py-3 bg-purplebrand-50 border-b border-purplebrand-200/80 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 min-w-0">
-              <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 flex items-center justify-center shrink-0">
-                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-purplebrand-900 text-yellow-300 flex items-center justify-center shrink-0">
+                <svg class="w-3 h-3 sm:w-3.5 sm:h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M8 5v14l11-7z" />
                 </svg>
               </span>
               <div class="min-w-0">
-                <h4 class="font-bold text-xs sm:text-sm text-purplebrand-950 leading-tight">Video Gaya Surah (Rujukan)</h4>
-                <span id="surahVideoSourceBadge" class="text-[11px] font-semibold text-purplebrand-700">Tiada video</span>
+                <h4 class="font-bold text-xs sm:text-sm text-purplebrand-950 leading-tight truncate">Video Gaya Surah</h4>
+                <span id="surahVideoSourceBadge" class="block text-[10px] sm:text-[11px] font-semibold text-purplebrand-700 truncate">Tiada video</span>
               </div>
             </div>
-            <button type="button" onclick="toggleSurahVideoPanel(false)"
-              class="px-2.5 py-1 rounded-lg bg-white hover:bg-purplebrand-100 text-slate-700 border border-slate-200 text-[11px] font-bold transition">
-              Sembunyi
-            </button>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" id="surahVideoHeaderEditBtn" onclick="startEditSurahVideo()"
+                class="hidden px-2 sm:px-2.5 py-1 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white text-[10px] sm:text-[11px] font-bold transition whitespace-nowrap">
+                Ganti<span class="hidden sm:inline"> / Upload</span>
+              </button>
+              <button type="button" onclick="toggleSurahVideoPanel(false)"
+                class="px-2 sm:px-2.5 py-1 rounded-lg bg-white hover:bg-purplebrand-100 text-slate-700 border border-slate-200 text-[10px] sm:text-[11px] font-bold transition whitespace-nowrap">
+                Sembunyi
+              </button>
+            </div>
           </div>
 
           <div id="surahVideoPanelBody" class="p-4 space-y-4">
             <!-- Status Muat Naik Automatik ke Google Drive -->
-            <div id="surahVideoUploadProgress" class="hidden p-3.5 rounded-xl bg-purplebrand-50 border border-purplebrand-200 flex items-center gap-3 text-xs sm:text-sm font-semibold text-purplebrand-950">
+            <div id="surahVideoUploadProgress" class="hidden shrink-0 p-3.5 rounded-xl bg-purplebrand-50 border border-purplebrand-200 flex items-center gap-3 text-xs sm:text-sm font-semibold text-purplebrand-950">
               <span class="w-4 h-4 rounded-full border-2 border-purplebrand-900 border-t-transparent animate-spin shrink-0"></span>
               <span id="surahVideoUploadProgressText">Sedang memproses dengan Google Drive &amp; Sheets...</span>
             </div>
 
             <!-- Paparan Pemain Video -->
             <div id="surahVideoPlayerWrap" class="hidden space-y-3">
-              <!-- Bar Kawalan Saiz Paparan Video -->
-              <div class="flex flex-wrap items-center justify-between gap-2 pb-1">
-                <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Pilih saiz paparan video">
-                  <span class="text-[11px] font-bold text-slate-500 mr-0.5">Saiz Paparan:</span>
-                  <div class="inline-flex flex-wrap items-center gap-1 bg-slate-100 p-1 rounded-lg border border-slate-200">
+              <!-- Bar Kawalan Saiz Paparan & Skrin Penuh (satu baris padat di telefon) -->
+              <div class="shrink-0 flex items-center justify-between gap-1.5">
+                <div class="flex items-center gap-1.5 min-w-0 overflow-x-auto pb-0.5 sm:pb-0" role="group" aria-label="Pilih saiz paparan video">
+                  <span class="hidden sm:inline text-[11px] font-bold text-slate-500 mr-0.5 shrink-0">Saiz Paparan:</span>
+                  <div class="inline-flex items-center gap-0.5 sm:gap-1 bg-slate-100 p-0.5 sm:p-1 rounded-lg border border-slate-200 shrink-0">
                     <button type="button" onclick="setSurahVideoSize('kecil')" data-video-size="kecil"
-                      class="surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">
+                      class="surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-semibold text-slate-600 hover:bg-white transition whitespace-nowrap">
                       Kecil
                     </button>
                     <button type="button" onclick="setSurahVideoSize('sederhana')" data-video-size="sederhana"
-                      class="surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-purplebrand-900 text-white shadow-2xs transition">
+                      class="surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-semibold text-slate-600 hover:bg-white transition whitespace-nowrap">
                       Sederhana
                     </button>
                     <button type="button" onclick="setSurahVideoSize('besar')" data-video-size="besar"
-                      class="surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">
+                      class="surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-semibold text-slate-600 hover:bg-white transition whitespace-nowrap">
                       Besar
                     </button>
                     <button type="button" onclick="setSurahVideoSize('potret')" data-video-size="potret"
-                      class="surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">
+                      class="surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-semibold text-slate-600 hover:bg-white transition whitespace-nowrap">
                       Potret 9:16
                     </button>
                     <button type="button" onclick="setSurahVideoSize('penuh')" data-video-size="penuh"
-                      class="surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-purplebrand-900 text-white shadow-2xs transition">
+                      class="surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-bold bg-purplebrand-900 text-white shadow-2xs transition whitespace-nowrap">
                       Penuh
                     </button>
                   </div>
                 </div>
-              <!-- Bekas Pemain Video (saiz dikawal oleh setSurahVideoSize) -->
-              <div id="surahVideoFrame" class="relative w-full max-w-none mx-auto h-[56vh] sm:h-[calc(100vh-250px)] min-h-[260px] rounded-xl overflow-hidden bg-slate-950 border border-slate-200 shadow-xs transition-all duration-300">
+
+                <button type="button" id="surahVideoFullscreenBtn" onclick="toggleSurahVideoFullscreen()"
+                  aria-label="Skrin Penuh"
+                  class="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-lg bg-purplebrand-50 hover:bg-purplebrand-100 text-purplebrand-900 border border-purplebrand-200 text-[10px] sm:text-[11px] font-bold transition shrink-0 whitespace-nowrap">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M8 3H5a2 2 0 0 0-2 2v3" />
+                    <path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+                    <path d="M3 16v3a2 2 0 0 0 2 2h3" />
+                    <path d="M16 21h3a2 2 0 0 0 2-2v-3" />
+                  </svg>
+                  <span class="hidden sm:inline">Skrin Penuh</span>
+                  <span class="sm:hidden">Penuh</span>
+                </button>
+              </div>
+
+              <!-- Bekas Pemain Video -->
+              <div id="surahVideoFrame" class="relative z-0 w-full mx-auto overflow-hidden bg-slate-950 rounded-xl shadow-xs transition-all duration-300">
                 <button type="button" id="surahVideoExitFsBtn" onclick="setSurahVideoCssFullscreen(false)"
                   aria-label="Keluar dari mod skrin penuh"
                   class="hidden absolute top-3 right-3 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-white border border-white/25 text-xs font-bold shadow-lg transition">
                   <span>✕ Keluar Penuh</span>
                 </button>
                 <video id="surahVideoElement" controls playsinline preload="metadata" onerror="handleSurahVideoPlaybackError()"
-                  class="hidden w-full h-full object-contain bg-black"></video>
-                <iframe id="surahVideoIframe" class="hidden w-full h-full border-0" title="Video Gaya Surah"
+                  class="hidden absolute inset-0 w-full h-full object-contain bg-black border-0 outline-none"></video>
+                <iframe id="surahVideoIframe" class="hidden absolute inset-0 w-full h-full border-0 bg-slate-950" title="Video Gaya Surah"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
               </div>
+
+              <!-- Mesej Ralat Main Balik -->
+              <div id="surahVideoErrorBox" class="hidden shrink-0 p-2.5 rounded-lg bg-rose-50 border border-rose-200 text-xs font-semibold text-rose-700">
+                Fail atau pautan video ini tidak dapat dimainkan oleh pelayar. Cuba guna format MP4 atau buka pautan asal di tab baharu.
+              </div>
+
+              <!-- Bar Kawalan Bawah Pemain Video -->
+              <div class="shrink-0 flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/80">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <span id="surahVideoMetaLabel" class="text-[11px] font-semibold text-slate-600 truncate max-w-[160px] sm:max-w-[260px]">Video Gaya</span>
+                  <a id="surahVideoOpenLink" href="#" target="_blank" rel="noopener noreferrer"
+                    class="hidden text-[11px] font-bold text-purplebrand-800 hover:text-purplebrand-600 underline underline-offset-2 shrink-0 whitespace-nowrap">
+                    Buka Asal ↗
+                  </a>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <!-- Kawalan Kelajuan Main Balik (untuk fail peranti / URL MP4 terus) -->
+                  <div id="surahVideoSpeedGroup" class="hidden inline-flex items-center gap-0.5 bg-slate-100 p-0.5 rounded-lg border border-slate-200">
+                    <span class="text-[10px] font-bold text-slate-500 px-1.5">Laju:</span>
+                    <button type="button" onclick="setSurahVideoSpeed(0.5)" data-speed="0.5"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">0.5x</button>
+                    <button type="button" onclick="setSurahVideoSpeed(0.75)" data-speed="0.75"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">0.75x</button>
+                    <button type="button" onclick="setSurahVideoSpeed(1)" data-speed="1"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-bold bg-purplebrand-900 text-white transition">1x</button>
+                    <button type="button" onclick="setSurahVideoSpeed(1.25)" data-speed="1.25"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">1.25x</button>
+                  </div>
+
+                  <button type="button" onclick="startEditSurahVideo()"
+                    class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-[11px] font-bold transition whitespace-nowrap">
+                    Ganti / Edit
+                  </button>
+
+                  <button type="button" id="surahVideoRemoveBtn" onclick="requestRemoveSurahVideo()"
+                    class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-[11px] font-bold transition whitespace-nowrap">
+                    Buang
+                  </button>
+
+                  <div id="surahVideoDeleteConfirmWrap" class="hidden inline-flex flex-wrap items-center gap-1.5 bg-rose-50 p-1 rounded-lg border border-rose-200">
+                    <input type="password" id="surahVideoDeletePinInput" autocomplete="off" placeholder="PIN Guru"
+                      class="hidden w-24 px-2 py-0.5 rounded-md bg-white border border-rose-300 text-[11px] focus:outline-none focus:ring-1 focus:ring-rose-500" />
+                    <button type="button" id="surahVideoConfirmDeleteBtn" onclick="confirmRemoveSurahVideo()"
+                      class="px-2 py-0.5 rounded-md bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-bold transition">
+                      Sahkan Buang
+                    </button>
+                    <button type="button" onclick="cancelRemoveSurahVideo()"
+                      class="px-2 py-0.5 rounded-md bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-semibold transition">
+                      Batal
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Paparan Nota Gaya Guru -->
+              <div id="surahVideoNoteDisplay" class="hidden shrink-0 px-3 py-2 rounded-xl bg-yellowbrand-50 border border-yellowbrand-400/50 text-xs text-purplebrand-950 leading-relaxed"></div>
             </div>
 
             <!-- Borang Muat Naik Fail / Pautan Video -->
@@ -1247,26 +1332,31 @@
           </div>
         </section>
 
-        <div id="surahModalBasmalah" class="text-center">
-          <p dir="rtl" class="font-arabic text-2xl sm:text-3xl text-purplebrand-900">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-        </div>
+        <!-- Bahagian Teks Bacaan Surah -->
+        <div id="surahModalTextSection" class="shrink-0 space-y-5 bg-ivory">
+          <div id="surahModalBasmalah" class="text-center">
+            <p dir="rtl" class="font-arabic text-2xl sm:text-3xl text-purplebrand-900">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+          </div>
 
-        <div id="surahModalVerses" dir="rtl"
-          class="font-arabic text-[28px] leading-[2.6] text-right text-slate-900 bg-white p-5 sm:p-7 rounded-2xl border border-slate-200/90 shadow-2xs">
-          <!-- Ayat dijana oleh JavaScript -->
-        </div>
+          <div id="surahModalVerses" dir="rtl"
+            class="font-arabic text-[28px] leading-[2.6] text-right text-slate-900 bg-white p-5 sm:p-7 rounded-2xl border border-slate-200/90 shadow-2xs">
+            <!-- Ayat dijana oleh JavaScript -->
+          </div>
 
-        <div id="surahModalNote" class="hidden p-3.5 rounded-xl bg-yellowbrand-50 border border-yellowbrand-400/50 text-xs sm:text-sm font-semibold text-purplebrand-950 text-center"></div>
+          <div id="surahModalNote" class="hidden p-3.5 rounded-xl bg-yellowbrand-50 border border-yellowbrand-400/50 text-xs sm:text-sm font-semibold text-purplebrand-950 text-center"></div>
+        </div>
       </div>
 
       <!-- Navigasi Surah Sebelumnya / Seterusnya -->
-      <div id="surahModalFooter" class="shrink-0 px-6 py-4 bg-white border-t border-slate-200 flex items-center justify-between gap-3">
-        <button type="button" onclick="navigateSurah(-1)" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 font-semibold text-xs sm:text-sm text-slate-700 transition">
-          ← Sebelumnya
+      <div id="surahModalFooter" class="relative z-10 shrink-0 px-3 sm:px-6 py-2.5 sm:py-4 bg-white border-t border-slate-200 flex items-center justify-between gap-2 sm:gap-3">
+        <button type="button" onclick="navigateSurah(-1)"
+          class="px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 font-semibold text-xs sm:text-sm text-slate-700 transition whitespace-nowrap shrink-0">
+          ← Sebelum<span class="hidden sm:inline">nya</span>
         </button>
-        <span id="surahModalCounter" class="text-xs font-bold text-slate-500">1 / 21</span>
-        <button type="button" onclick="navigateSurah(1)" class="px-5 py-2.5 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 font-semibold text-xs sm:text-sm text-white transition">
-          Seterusnya →
+        <span id="surahModalCounter" class="text-xs font-bold text-slate-500 whitespace-nowrap shrink-0">1 / 21</span>
+        <button type="button" onclick="navigateSurah(1)"
+          class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 font-semibold text-xs sm:text-sm text-white transition whitespace-nowrap shrink-0">
+          Seterus<span class="hidden sm:inline">nya</span> →
         </button>
       </div>
     </div>
@@ -1841,6 +1931,7 @@
     let currentMonthFilter = 'all';
     let currentSurahAgeFilter = 'all';
     let currentSurahIndex = 0;
+    let currentHadisIndex = 0;
     let surahFontSizePx = 28;
     // Pilihan: Tampal URL Web App Google Apps Script di sini (berakhir dengan /exec)
     // supaya semua guru terus tersambung tanpa perlu mengisi Tetapan Drive.
@@ -1850,67 +1941,80 @@
     const DRIVE_PIN_STORAGE_KEY = 'alfaqeh_drive_teacher_pin';
     const VIDEO_SIZE_STORAGE_KEY = 'alfaqeh_surah_video_size_v2';
     const MAX_DRIVE_UPLOAD_BYTES = 30 * 1024 * 1024; // 30 MB had selamat Base64
+    // Lebar maya minimum untuk iframe Google Drive supaya kawalan pemain tidak membesar/terpotong di skrin telefon sempit (< 320px)
+    const GDRIVE_VIRTUAL_MIN_WIDTH = 640;
 
     // Tetapan pratetap saiz paparan video gaya surah
     const SURAH_VIDEO_SIZE_MAP = {
       kecil: {
-        frameClass: 'w-full max-w-[230px] sm:max-w-md aspect-video',
+        frameClass: 'w-full max-w-[260px] sm:max-w-md aspect-video rounded-xl',
         dialogClass: 'max-w-4xl max-h-[92vh] rounded-2xl border border-slate-200',
         modalPadClass: 'p-3 sm:p-6',
         scrollPadClass: 'p-4 sm:p-8 space-y-5',
+        panelClass: 'relative rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden',
         panelPadClass: 'p-4 space-y-4',
-        panelHeaderPadClass: 'px-4 py-3',
-        headerPadClass: 'px-4 sm:px-6 py-4',
-        toolbarPadClass: 'px-4 sm:px-6 py-2.5',
-        footerPadClass: 'px-6 py-4',
+        panelHeaderPadClass: 'shrink-0 px-3 sm:px-4 py-2 sm:py-3',
+        headerPadClass: 'px-4 sm:px-6 py-3 sm:py-4',
+        toolbarPadClass: 'px-3 sm:px-6 py-2',
+        footerPadClass: 'px-3 sm:px-6 py-2.5 sm:py-4',
+        textSectionPadClass: 'shrink-0 space-y-5 bg-ivory',
         label: 'Kecil'
       },
       sederhana: {
-        frameClass: 'w-full max-w-3xl aspect-video',
+        frameClass: 'w-full max-w-3xl aspect-video rounded-xl',
         dialogClass: 'max-w-5xl max-h-[92vh] rounded-2xl border border-slate-200',
         modalPadClass: 'p-3 sm:p-6',
         scrollPadClass: 'p-4 sm:p-6 space-y-5',
+        panelClass: 'relative rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden',
         panelPadClass: 'p-3 sm:p-4 space-y-3',
-        panelHeaderPadClass: 'px-4 py-2.5',
-        headerPadClass: 'px-4 sm:px-6 py-3.5',
-        toolbarPadClass: 'px-4 sm:px-6 py-2',
-        footerPadClass: 'px-5 py-3',
+        panelHeaderPadClass: 'shrink-0 px-3 sm:px-4 py-2',
+        headerPadClass: 'px-4 sm:px-6 py-3',
+        toolbarPadClass: 'px-3 sm:px-6 py-2',
+        footerPadClass: 'px-3 sm:px-5 py-2.5 sm:py-3',
+        textSectionPadClass: 'shrink-0 space-y-5 bg-ivory',
         label: 'Sederhana'
       },
       besar: {
-        frameClass: 'w-full aspect-video',
+        frameClass: 'w-full aspect-video rounded-xl',
         dialogClass: 'max-w-6xl max-h-[94vh] rounded-2xl border border-slate-200',
         modalPadClass: 'p-2 sm:p-4',
         scrollPadClass: 'p-3 sm:p-4 space-y-4',
+        panelClass: 'relative rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden',
         panelPadClass: 'p-2.5 sm:p-3 space-y-3',
-        panelHeaderPadClass: 'px-3.5 py-2',
-        headerPadClass: 'px-4 sm:px-5 py-3',
-        toolbarPadClass: 'px-4 sm:px-5 py-2',
-        footerPadClass: 'px-4 sm:px-5 py-2.5',
+        panelHeaderPadClass: 'shrink-0 px-3 py-1.5 sm:py-2',
+        headerPadClass: 'px-3 sm:px-5 py-2.5 sm:py-3',
+        toolbarPadClass: 'px-3 sm:px-5 py-1.5 sm:py-2',
+        footerPadClass: 'px-3 sm:px-5 py-2 sm:py-2.5',
+        textSectionPadClass: 'shrink-0 space-y-5 bg-ivory',
         label: 'Besar'
       },
       potret: {
-        frameClass: 'w-full max-w-[360px] sm:max-w-[440px] h-[60vh] sm:h-[68vh] min-h-[300px]',
+        frameClass: 'w-full max-w-[340px] sm:max-w-[420px] h-[58vh] sm:h-[68vh] min-h-[300px] rounded-xl',
         dialogClass: 'max-w-5xl max-h-[94vh] rounded-2xl border border-slate-200',
         modalPadClass: 'p-2 sm:p-4',
         scrollPadClass: 'p-3 sm:p-4 space-y-4',
+        panelClass: 'relative rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden',
         panelPadClass: 'p-2.5 sm:p-3 space-y-3',
-        panelHeaderPadClass: 'px-3.5 py-2',
-        headerPadClass: 'px-4 sm:px-5 py-3',
-        toolbarPadClass: 'px-4 sm:px-5 py-2',
-        footerPadClass: 'px-4 sm:px-5 py-2.5',
+        panelHeaderPadClass: 'shrink-0 px-3 py-1.5 sm:py-2',
+        headerPadClass: 'px-3 sm:px-5 py-2.5 sm:py-3',
+        toolbarPadClass: 'px-3 sm:px-5 py-1.5 sm:py-2',
+        footerPadClass: 'px-3 sm:px-5 py-2 sm:py-2.5',
+        textSectionPadClass: 'shrink-0 space-y-5 bg-ivory',
         label: 'Potret 9:16'
       },
       penuh: {
-        frameClass: 'w-full max-w-none h-[56vh] sm:h-[calc(100vh-250px)] min-h-[260px]',
+        frameClass: 'w-full max-w-none flex-1 min-h-[280px] sm:min-h-[300px] rounded-lg',
         dialogClass: 'max-w-none h-full max-h-none rounded-none border-0',
         modalPadClass: 'p-0',
-        scrollPadClass: 'p-2 sm:p-3 space-y-3',
-        panelPadClass: 'p-2 sm:p-2.5 space-y-2.5',
-        panelHeaderPadClass: 'px-3 py-1.5',
-        headerPadClass: 'px-4 sm:px-5 py-2.5',
-        toolbarPadClass: 'px-4 sm:px-5 py-1.5',
-        footerPadClass: 'px-4 sm:px-5 py-2.5',
+        scrollPadClass: 'p-0 flex flex-col',
+        // Guna min-h-full (bukan h-full) supaya panel berkembang penuh di skrin telefon tanpa melimpah ke teks surah
+        panelClass: 'relative bg-white border-0 rounded-none shadow-none min-h-full shrink-0 flex flex-col overflow-x-hidden',
+        panelPadClass: 'flex-1 flex flex-col px-2.5 py-2 sm:px-3 sm:py-2 gap-1.5 sm:gap-2',
+        panelHeaderPadClass: 'shrink-0 px-3 sm:px-4 py-1.5',
+        headerPadClass: 'px-3 sm:px-5 py-2',
+        toolbarPadClass: 'px-3 sm:px-5 py-1.5',
+        footerPadClass: 'px-3 sm:px-5 py-2',
+        textSectionPadClass: 'shrink-0 p-4 sm:p-8 space-y-5 border-t border-slate-200 bg-ivory',
         label: 'Penuh'
       }
     };
@@ -1927,6 +2031,7 @@
     let currentSurahVideoSpeed = 1;
     let currentSurahVideoSize = 'penuh';
     let isSurahVideoCssFullscreen = false;
+    let surahVideoResizeObserver = null;
     let arabicFontSizePx = 28;
     let checkedRuleNums = new Set();
     let toastTimeout = null;
@@ -2572,7 +2677,7 @@
         }
         syncPinInputs(pinVal);
 
-        setDriveSyncBadge('connected', `Drive & Sheets Aktif`);
+        setDriveSyncBadge('connected', 'Drive & Sheets Aktif');
         showDriveSettingsFeedback(`Berjaya! Folder "${data.folderName || 'Drive'}" disambungkan (${data.count || 0} rekod video).`);
         showToast('Sambungan Google Drive & Sheets berjaya disimpan.');
 
@@ -2642,7 +2747,8 @@
             originalUrl: (v.originalUrl && /^https?:\/\//i.test(v.originalUrl)) ? v.originalUrl : v.playUrl,
             name: v.name || 'Video Gaya Surah',
             sizeLabel: v.sizeLabel || '',
-            note: v.note || ''
+            note: v.note || '',
+            managedByApp: Boolean(v.managedByApp)
           };
         });
 
@@ -2828,6 +2934,77 @@
       el.classList.remove('hidden');
     }
 
+    // Tetapkan semula skala iframe kepada paparan responsif asal
+    function resetSurahIframeScale() {
+      const iframeEl = document.getElementById('surahVideoIframe');
+      if (!iframeEl) return;
+      iframeEl.style.width = '';
+      iframeEl.style.height = '';
+      iframeEl.style.transform = '';
+      iframeEl.style.transformOrigin = '';
+      iframeEl.style.top = '';
+      iframeEl.style.left = '';
+      iframeEl.style.right = '';
+      iframeEl.style.bottom = '';
+    }
+
+    // Atasi bug pemain Google Drive pada skrin sempit (< 640px) dengan menskalakan paparan desktop 640px
+    function syncSurahIframeScale() {
+      const iframeEl = document.getElementById('surahVideoIframe');
+      const frameEl = document.getElementById('surahVideoFrame');
+      if (!iframeEl || !frameEl) return;
+
+      const surah = surahData[currentSurahIndex];
+      const videoEntry = surah ? (surahVideoStore[getSurahKey(surah)] || null) : null;
+      const shouldScaleDrive = Boolean(
+        isSurahVideoPanelOpen &&
+        videoEntry &&
+        videoEntry.sourceType === 'gdrive' &&
+        !iframeEl.classList.contains('hidden')
+      );
+
+      if (!shouldScaleDrive) {
+        resetSurahIframeScale();
+        return;
+      }
+
+      const rect = frameEl.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+
+      if (rect.width < GDRIVE_VIRTUAL_MIN_WIDTH) {
+        const scale = rect.width / GDRIVE_VIRTUAL_MIN_WIDTH;
+        const virtualHeight = Math.ceil(rect.height / scale);
+        iframeEl.style.top = '0';
+        iframeEl.style.left = '0';
+        iframeEl.style.right = 'auto';
+        iframeEl.style.bottom = 'auto';
+        iframeEl.style.width = `${GDRIVE_VIRTUAL_MIN_WIDTH}px`;
+        iframeEl.style.height = `${virtualHeight}px`;
+        iframeEl.style.transformOrigin = 'top left';
+        iframeEl.style.transform = `scale(${scale.toFixed(4)})`;
+      } else {
+        resetSurahIframeScale();
+      }
+    }
+
+    function scheduleSurahIframeScaleSync() {
+      syncSurahIframeScale();
+      if (typeof requestAnimationFrame === 'function') {
+        requestAnimationFrame(syncSurahIframeScale);
+      }
+      setTimeout(syncSurahIframeScale, 320);
+    }
+
+    function initSurahVideoResizeObserver() {
+      const frameEl = document.getElementById('surahVideoFrame');
+      if (!frameEl || typeof ResizeObserver === 'undefined') return;
+      if (surahVideoResizeObserver) surahVideoResizeObserver.disconnect();
+      surahVideoResizeObserver = new ResizeObserver(() => {
+        syncSurahIframeScale();
+      });
+      surahVideoResizeObserver.observe(frameEl);
+    }
+
     function stopActiveSurahVideo() {
       const videoEl = document.getElementById('surahVideoElement');
       const iframeEl = document.getElementById('surahVideoIframe');
@@ -2843,6 +3020,7 @@
       if (iframeEl && iframeEl.getAttribute('src')) {
         iframeEl.removeAttribute('src');
       }
+      resetSurahIframeScale();
     }
 
     function setSurahVideoSpeed(rate) {
@@ -2878,8 +3056,10 @@
       const header = document.getElementById('surahModalHeader');
       const toolbar = document.getElementById('surahModalToolbar');
       const scrollBody = document.getElementById('surahModalScrollBody');
+      const panel = document.getElementById('surahVideoPanel');
       const panelHeader = document.getElementById('surahVideoPanelHeader');
       const panelBody = document.getElementById('surahVideoPanelBody');
+      const textSection = document.getElementById('surahModalTextSection');
       const footer = document.getElementById('surahModalFooter');
 
       if (modal) {
@@ -2891,22 +3071,30 @@
         dialog.className = 'relative w-full max-w-4xl max-h-[92vh] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col transition-all duration-300';
       }
       if (header) {
-        header.className = 'shrink-0 px-4 sm:px-6 py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-3 border-b border-purplebrand-800';
+        header.className = 'relative z-10 shrink-0 px-4 sm:px-6 py-3 sm:py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-2 sm:gap-3 border-b border-purplebrand-800';
       }
       if (toolbar) {
-        toolbar.className = 'shrink-0 px-4 sm:px-6 py-2.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2';
+        toolbar.className = 'relative z-10 shrink-0 px-3 sm:px-6 py-2 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-2 overflow-x-auto';
       }
       if (scrollBody) {
-        scrollBody.className = 'p-4 sm:p-8 overflow-y-auto bg-ivory space-y-5 flex-1';
+        scrollBody.className = 'p-4 sm:p-8 overflow-y-auto bg-ivory space-y-5 flex-1 min-h-0';
+      }
+      if (panel) {
+        panel.className = isSurahVideoPanelOpen
+          ? 'relative rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden'
+          : 'hidden relative rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden';
       }
       if (panelHeader) {
-        panelHeader.className = 'px-4 py-3 bg-purplebrand-50 border-b border-purplebrand-200/80 flex flex-wrap items-center justify-between gap-2';
+        panelHeader.className = 'shrink-0 px-3 sm:px-4 py-2 sm:py-3 bg-purplebrand-50 border-b border-purplebrand-200/80 flex items-center justify-between gap-2';
       }
       if (panelBody) {
         panelBody.className = 'p-4 space-y-4';
       }
+      if (textSection) {
+        textSection.className = 'shrink-0 space-y-5 bg-ivory';
+      }
       if (footer) {
-        footer.className = 'shrink-0 px-6 py-4 bg-white border-t border-slate-200 flex items-center justify-between gap-3';
+        footer.className = 'relative z-10 shrink-0 px-3 sm:px-6 py-2.5 sm:py-4 bg-white border-t border-slate-200 flex items-center justify-between gap-2 sm:gap-3';
       }
     }
 
@@ -2918,18 +3106,21 @@
       const header = document.getElementById('surahModalHeader');
       const toolbar = document.getElementById('surahModalToolbar');
       const scrollBody = document.getElementById('surahModalScrollBody');
+      const panel = document.getElementById('surahVideoPanel');
       const panelHeader = document.getElementById('surahVideoPanelHeader');
       const panelBody = document.getElementById('surahVideoPanelBody');
+      const playerWrap = document.getElementById('surahVideoPlayerWrap');
+      const textSection = document.getElementById('surahModalTextSection');
       const footer = document.getElementById('surahModalFooter');
       const frame = document.getElementById('surahVideoFrame');
 
       if (frame) {
         const fsClass = isSurahVideoCssFullscreen ? ' surah-video-css-fs' : '';
-        const frameRadius = currentSurahVideoSize === 'penuh' ? 'rounded-lg' : 'rounded-xl';
-        frame.className = `relative ${preset.frameClass} mx-auto ${frameRadius} overflow-hidden bg-slate-950 border border-slate-200 shadow-xs transition-all duration-300${fsClass}`;
+        frame.className = `relative z-0 ${preset.frameClass} mx-auto overflow-hidden bg-slate-950 shadow-xs transition-all duration-300${fsClass}`;
       }
 
       if (expandDialog) {
+        const isFullPreset = currentSurahVideoSize === 'penuh';
         if (modal) {
           modal.className = modal.classList.contains('hidden')
             ? `hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center ${preset.modalPadClass}`
@@ -2939,22 +3130,33 @@
           dialog.className = `relative w-full ${preset.dialogClass} bg-white shadow-2xl overflow-hidden flex flex-col transition-all duration-300`;
         }
         if (header) {
-          header.className = `shrink-0 ${preset.headerPadClass} bg-purplebrand-950 text-white flex items-start justify-between gap-3 border-b border-purplebrand-800`;
+          header.className = `relative z-10 shrink-0 ${preset.headerPadClass} bg-purplebrand-950 text-white flex items-start justify-between gap-2 sm:gap-3 border-b border-purplebrand-800`;
         }
         if (toolbar) {
-          toolbar.className = `shrink-0 ${preset.toolbarPadClass} bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2`;
+          toolbar.className = `relative z-10 shrink-0 ${preset.toolbarPadClass} bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-2 overflow-x-auto`;
         }
         if (scrollBody) {
-          scrollBody.className = `${preset.scrollPadClass} overflow-y-auto bg-ivory flex-1`;
+          scrollBody.className = `${preset.scrollPadClass} overflow-y-auto bg-ivory flex-1 min-h-0`;
+        }
+        if (panel) {
+          panel.className = isSurahVideoPanelOpen ? preset.panelClass : `hidden ${preset.panelClass}`;
         }
         if (panelHeader) {
-          panelHeader.className = `${preset.panelHeaderPadClass} bg-purplebrand-50 border-b border-purplebrand-200/80 flex flex-wrap items-center justify-between gap-2`;
+          panelHeader.className = `${preset.panelHeaderPadClass} bg-purplebrand-50 border-b border-purplebrand-200/80 flex items-center justify-between gap-2`;
         }
         if (panelBody) {
-          panelBody.className = `${preset.panelPadClass}`;
+          panelBody.className = preset.panelPadClass;
+        }
+        if (playerWrap && !playerWrap.classList.contains('hidden')) {
+          playerWrap.className = isFullPreset
+            ? 'flex-1 flex flex-col gap-1.5 sm:gap-2'
+            : 'space-y-3';
+        }
+        if (textSection) {
+          textSection.className = preset.textSectionPadClass;
         }
         if (footer) {
-          footer.className = `shrink-0 ${preset.footerPadClass} bg-white border-t border-slate-200 flex items-center justify-between gap-3`;
+          footer.className = `relative z-10 shrink-0 ${preset.footerPadClass} bg-white border-t border-slate-200 flex items-center justify-between gap-2 sm:gap-3`;
         }
       } else {
         resetSurahModalDialogWidth();
@@ -2963,10 +3165,12 @@
       document.querySelectorAll('.surah-size-btn').forEach(btn => {
         const isActive = btn.dataset.videoSize === currentSurahVideoSize;
         btn.className = isActive
-          ? 'surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-bold bg-purplebrand-900 text-white shadow-2xs transition'
-          : 'surah-size-btn px-2.5 py-1 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition';
+          ? 'surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-bold bg-purplebrand-900 text-white shadow-2xs transition whitespace-nowrap'
+          : 'surah-size-btn px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-[11px] font-semibold text-slate-600 hover:bg-white transition whitespace-nowrap';
         btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
       });
+
+      scheduleSurahIframeScaleSync();
     }
 
     function setSurahVideoSize(sizeKey) {
@@ -2974,6 +3178,8 @@
       currentSurahVideoSize = sizeKey;
       safeStorageSet(localStorage, VIDEO_SIZE_STORAGE_KEY, sizeKey);
       applySurahVideoSize(true);
+      const scrollBody = document.getElementById('surahModalScrollBody');
+      if (scrollBody && sizeKey === 'penuh') scrollBody.scrollTop = 0;
       showToast(`Saiz paparan video ditukar ke: ${SURAH_VIDEO_SIZE_MAP[sizeKey].label}.`);
     }
 
@@ -2984,6 +3190,7 @@
       const exitBtn = document.getElementById('surahVideoExitFsBtn');
       if (frame) frame.classList.toggle('surah-video-css-fs', isSurahVideoCssFullscreen);
       if (exitBtn) exitBtn.classList.toggle('hidden', !isSurahVideoCssFullscreen);
+      scheduleSurahIframeScaleSync();
     }
 
     // Buka atau keluar mod Skrin Penuh bagi bingkai video gaya surah
@@ -3037,24 +3244,31 @@
         pendingDeleteSurahVideo = false;
       }
       renderSurahVideoPanel();
+      if (isSurahVideoPanelOpen) {
+        const scrollBody = document.getElementById('surahModalScrollBody');
+        if (scrollBody) scrollBody.scrollTop = 0;
+      }
     }
 
     function handleSurahVideoPlaybackError() {
       const videoEl = document.getElementById('surahVideoElement');
+      // Elakkan ralat palsu apabila sumber video dikosongkan semasa modal ditutup
+      if (!videoEl || !videoEl.getAttribute('src')) return;
       const errBox = document.getElementById('surahVideoErrorBox');
-      if (!videoEl || videoEl.classList.contains('hidden')) return;
-      if (!videoEl.getAttribute('src')) return;
-      if (errBox) errBox.classList.remove('hidden');
-      showToast('Fail/pautan video tidak dapat dimainkan oleh pelayar ini.');
+      if (errBox) {
+        errBox.textContent = 'Fail atau pautan video ini tidak dapat dimainkan oleh pelayar. Cuba guna format MP4 atau buka pautan asal di tab baharu.';
+        errBox.classList.remove('hidden');
+      }
     }
 
     function renderSurahVideoPanel() {
       const surah = surahData[currentSurahIndex];
-      if (!surah) return;
+      const panel = document.getElementById('surahVideoPanel');
+      if (!surah || !panel) return;
 
       const key = getSurahKey(surah);
       const videoEntry = surahVideoStore[key] || null;
-      const panel = document.getElementById('surahVideoPanel');
+
       const toggleBtn = document.getElementById('surahVideoToggleBtn');
       const sourceBadge = document.getElementById('surahVideoSourceBadge');
       const playerWrap = document.getElementById('surahVideoPlayerWrap');
@@ -3062,31 +3276,35 @@
       const videoEl = document.getElementById('surahVideoElement');
       const iframeEl = document.getElementById('surahVideoIframe');
       const errBox = document.getElementById('surahVideoErrorBox');
-      const noteDisplay = document.getElementById('surahVideoNoteDisplay');
       const metaLabel = document.getElementById('surahVideoMetaLabel');
       const openLink = document.getElementById('surahVideoOpenLink');
       const speedGroup = document.getElementById('surahVideoSpeedGroup');
       const removeBtn = document.getElementById('surahVideoRemoveBtn');
+      const headerEditBtn = document.getElementById('surahVideoHeaderEditBtn');
       const confirmWrap = document.getElementById('surahVideoDeleteConfirmWrap');
       const deletePinInput = document.getElementById('surahVideoDeletePinInput');
-      const cancelEditBtn = document.getElementById('surahVideoCancelEditBtn');
+      const noteDisplay = document.getElementById('surahVideoNoteDisplay');
       const saveNoteBtn = document.getElementById('surahVideoSaveNoteBtn');
-      const noteCol = document.getElementById('surahVideoNoteCol');
-      const pinWrap = document.getElementById('surahVideoFormPinWrap');
+      const cancelEditBtn = document.getElementById('surahVideoCancelEditBtn');
       const uploadTitle = document.getElementById('surahVideoUploadTitle');
       const uploadSub = document.getElementById('surahVideoUploadSub');
       const storageHint = document.getElementById('surahVideoStorageHint');
-
-      if (!panel) return;
-
+      const noteCol = document.getElementById('surahVideoNoteCol');
+      const pinWrap = document.getElementById('surahVideoFormPinWrap');
+      const pinInput = document.getElementById('surahVideoPinInput');
       const connected = isDriveConnected();
+
+      // Kemas kini label borang mengikut mod sambungan Google Drive
       if (uploadTitle) {
         uploadTitle.textContent = connected ? 'Auto Muat Naik ke Google Drive' : 'Muat Naik Fail Video';
       }
       if (uploadSub) {
-        uploadSub.textContent = connected
-          ? 'MP4, WebM atau MOV (maks. 30 MB)'
-          : 'MP4, WebM atau MOV dari peranti';
+        uploadSub.textContent = connected ? 'MP4, WebM atau MOV (maks. 30 MB)' : 'MP4, WebM atau MOV dari peranti';
+      }
+      if (storageHint) {
+        storageHint.innerHTML = connected
+          ? 'Video ≤ 30 MB akan disimpan kekal ke Google Drive &amp; direkod dalam Google Sheets. Bagi video &gt; 30 MB, muat naik melalui aplikasi Google Drive dan tampal pautannya.'
+          : 'Nota: Fail video peranti hanya disimpan sementara dalam sesi ini (akan hilang bila halaman dimuat semula). Gunakan pautan YouTube (<em>Unlisted</em>) atau Google Drive jika ingin berkongsi.';
       }
       if (noteCol) {
         noteCol.className = connected ? 'sm:col-span-8' : 'sm:col-span-12';
@@ -3094,25 +3312,32 @@
       if (pinWrap) {
         pinWrap.classList.toggle('hidden', !connected);
       }
-      if (storageHint) {
-        storageHint.innerHTML = connected
-          ? 'Tersambung ke <strong>Google Drive &amp; Sheets</strong>: Fail ≤ 30 MB dimuat naik terus ke Drive. Untuk video &gt; 30 MB, muat naik guna aplikasi Google Drive dan tampal pautannya di atas.'
-          : 'Nota: Fail video peranti hanya disimpan sementara dalam sesi ini (akan hilang bila halaman dimuat semula). Gunakan <strong>Tetapan Drive</strong> di atas untuk simpanan kekal.';
+      if (pinInput && connected && !pinInput.value && drivePinCache) {
+        pinInput.value = drivePinCache;
       }
 
-      // Kemas kini butang togol pada bar atas modal
+      // Kemas kini butang togol pada bar atas modal (padat di telefon supaya kekal sebaris bersama A- / A+)
       if (toggleBtn) {
         if (videoEntry) {
-          toggleBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold shadow-2xs transition';
-          toggleBtn.textContent = isSurahVideoPanelOpen ? '✓ Video Gaya (Tutup)' : '✓ Video Gaya';
+          toggleBtn.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-[11px] sm:text-xs font-bold shadow-2xs transition whitespace-nowrap';
+          toggleBtn.innerHTML = isSurahVideoPanelOpen
+            ? '✓ Video<span class="hidden sm:inline"> Gaya (Tutup)</span>'
+            : '✓ Video<span class="hidden sm:inline"> Gaya</span>';
+          toggleBtn.setAttribute('title', isSurahVideoPanelOpen ? 'Tutup panel video' : 'Buka panel video');
         } else {
-          toggleBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold shadow-2xs transition';
-          toggleBtn.textContent = isSurahVideoPanelOpen ? 'Tutup Video Gaya' : '+ Video Gaya';
+          toggleBtn.className = isSurahVideoPanelOpen
+            ? 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-white hover:bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-[11px] sm:text-xs font-bold shadow-2xs transition whitespace-nowrap'
+            : 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white border border-purplebrand-900 text-[11px] sm:text-xs font-bold shadow-2xs transition whitespace-nowrap';
+          toggleBtn.innerHTML = isSurahVideoPanelOpen
+            ? 'Tutup<span class="hidden sm:inline"> Upload Video</span>'
+            : '+ Upload<span class="hidden sm:inline"> Video Gaya</span>';
+          toggleBtn.setAttribute('title', isSurahVideoPanelOpen ? 'Tutup borang muat naik video' : 'Muat naik video gaya');
         }
       }
 
       panel.classList.toggle('hidden', !isSurahVideoPanelOpen);
       if (!isSurahVideoPanelOpen) {
+        if (headerEditBtn) headerEditBtn.classList.add('hidden');
         setSurahVideoCssFullscreen(false);
         stopActiveSurahVideo();
         resetSurahModalDialogWidth();
@@ -3123,68 +3348,87 @@
       if (errBox) errBox.classList.add('hidden');
 
       const showPlayer = Boolean(videoEntry && !isEditingSurahVideo);
-      if (playerWrap) playerWrap.classList.toggle('hidden', !showPlayer);
-      if (formWrap) formWrap.classList.toggle('hidden', showPlayer);
+      if (headerEditBtn) headerEditBtn.classList.toggle('hidden', !showPlayer);
+      if (playerWrap) {
+        if (showPlayer) {
+          playerWrap.className = currentSurahVideoSize === 'penuh'
+            ? 'flex-1 flex flex-col gap-1.5 sm:gap-2'
+            : 'space-y-3';
+        } else {
+          playerWrap.className = 'hidden';
+        }
+      }
+      if (formWrap) {
+        formWrap.className = showPlayer ? 'hidden' : 'space-y-4';
+      }
 
       if (sourceBadge) {
         if (!videoEntry) {
-          sourceBadge.textContent = connected ? 'Sedia simpan ke Drive & Sheets' : 'Belum ada video dimuat naik';
+          sourceBadge.textContent = connected
+            ? 'Tiada video • Auto simpan ke Drive & Sheets'
+            : 'Tiada video • Mod sesi sementara';
         } else if (videoEntry.sourceType === 'file') {
-          sourceBadge.textContent = 'Fail Peranti (Sesi Semasa)';
+          sourceBadge.textContent = 'Fail Peranti (Sementara)';
         } else if (videoEntry.sourceType === 'youtube') {
-          sourceBadge.textContent = connected ? 'YouTube (Sheets)' : 'YouTube';
+          sourceBadge.textContent = connected ? 'YouTube (Tersimpan di Sheets)' : 'Video YouTube';
         } else if (videoEntry.sourceType === 'gdrive') {
-          sourceBadge.textContent = connected ? 'Google Drive (Kekal)' : 'Google Drive';
+          sourceBadge.textContent = connected ? 'Google Drive & Sheets' : 'Video Google Drive';
         } else {
-          sourceBadge.textContent = connected ? 'Pautan Video (Sheets)' : 'Pautan Video';
+          sourceBadge.textContent = connected ? 'Pautan Video (Sheets)' : 'Pautan Video Langsung';
         }
       }
 
-      if (showPlayer && videoEntry) {
-        applySurahVideoSize(true);
-        const isNativeVideo = videoEntry.sourceType === 'file' || videoEntry.sourceType === 'direct';
+      if (saveNoteBtn) saveNoteBtn.classList.toggle('hidden', !Boolean(videoEntry && isEditingSurahVideo));
+      if (cancelEditBtn) cancelEditBtn.classList.toggle('hidden', !Boolean(videoEntry && isEditingSurahVideo));
 
-        if (isNativeVideo) {
-          if (iframeEl) {
+      if (showPlayer && videoEntry) {
+        const isNativeVideo = videoEntry.sourceType === 'file' || videoEntry.sourceType === 'direct';
+        if (videoEl && iframeEl) {
+          if (isNativeVideo) {
             iframeEl.classList.add('hidden');
-            iframeEl.removeAttribute('src');
-          }
-          if (videoEl) {
+            if (iframeEl.getAttribute('src')) iframeEl.removeAttribute('src');
+            resetSurahIframeScale();
+
             videoEl.classList.remove('hidden');
             if (videoEl.getAttribute('src') !== videoEntry.playUrl) {
               videoEl.src = videoEntry.playUrl;
-              videoEl.playbackRate = currentSurahVideoSpeed;
+              videoEl.load();
             }
-          }
-          if (speedGroup) speedGroup.classList.remove('hidden');
-          setSurahVideoSpeed(currentSurahVideoSpeed);
-        } else {
-          if (videoEl) {
-            videoEl.pause();
-            videoEl.removeAttribute('src');
-            videoEl.load();
+            setSurahVideoSpeed(currentSurahVideoSpeed);
+            if (speedGroup) speedGroup.classList.remove('hidden');
+          } else {
+            try {
+              videoEl.pause();
+            } catch (_) {}
             videoEl.classList.add('hidden');
-          }
-          if (iframeEl) {
+            if (videoEl.getAttribute('src')) {
+              videoEl.removeAttribute('src');
+              videoEl.load();
+            }
+            if (speedGroup) speedGroup.classList.add('hidden');
+
             iframeEl.classList.remove('hidden');
             if (iframeEl.getAttribute('src') !== videoEntry.playUrl) {
               iframeEl.src = videoEntry.playUrl;
             }
           }
-          if (speedGroup) speedGroup.classList.add('hidden');
         }
 
         if (metaLabel) {
-          metaLabel.textContent = videoEntry.sizeLabel
-            ? `${videoEntry.name} (${videoEntry.sizeLabel})`
-            : videoEntry.name;
+          const metaParts = [videoEntry.name || 'Video Gaya'];
+          if (videoEntry.sizeLabel) metaParts.push(videoEntry.sizeLabel);
+          metaLabel.textContent = metaParts.join(' • ');
         }
 
         if (openLink) {
-          if (videoEntry.originalUrl) {
-            openLink.href = videoEntry.originalUrl;
+          const safeOriginal = videoEntry.originalUrl && /^https?:\/\//i.test(videoEntry.originalUrl)
+            ? videoEntry.originalUrl
+            : '';
+          if (safeOriginal && videoEntry.sourceType !== 'file') {
+            openLink.href = safeOriginal;
             openLink.classList.remove('hidden');
           } else {
+            openLink.removeAttribute('href');
             openLink.classList.add('hidden');
           }
         }
@@ -3194,6 +3438,7 @@
             noteDisplay.innerHTML = `<strong>Nota Gaya Guru:</strong> ${escapeHtml(videoEntry.note)}`;
             noteDisplay.classList.remove('hidden');
           } else {
+            noteDisplay.textContent = '';
             noteDisplay.classList.add('hidden');
           }
         }
@@ -3201,312 +3446,314 @@
         if (removeBtn) removeBtn.classList.toggle('hidden', pendingDeleteSurahVideo);
         if (confirmWrap) confirmWrap.classList.toggle('hidden', !pendingDeleteSurahVideo);
         if (deletePinInput) {
-          const needDeletePin = pendingDeleteSurahVideo && connected && !getActiveDrivePin();
-          deletePinInput.classList.toggle('hidden', !needDeletePin);
+          deletePinInput.classList.toggle('hidden', !connected);
+          if (pendingDeleteSurahVideo && connected && !deletePinInput.value && drivePinCache) {
+            deletePinInput.value = drivePinCache;
+          }
         }
+
+        applySurahVideoSize(true);
       } else {
         setSurahVideoCssFullscreen(false);
         stopActiveSurahVideo();
         resetSurahModalDialogWidth();
-        const hasExisting = Boolean(videoEntry);
-        if (cancelEditBtn) cancelEditBtn.classList.toggle('hidden', !hasExisting);
-        if (saveNoteBtn) saveNoteBtn.classList.toggle('hidden', !hasExisting);
       }
     }
+
+    function startEditSurahVideo() {
+      const surah = surahData[currentSurahIndex];
+      if (!surah) return;
+      const videoEntry = surahVideoStore[getSurahKey(surah)] || null;
+      const urlInput = document.getElementById('surahVideoUrlInput');
+      const noteInput = document.getElementById('surahVideoNoteInput');
+
+      if (urlInput) {
+        urlInput.value = (videoEntry && videoEntry.sourceType !== 'file')
+          ? (videoEntry.originalUrl || videoEntry.playUrl || '')
+          : '';
+      }
+      if (noteInput) {
+        noteInput.value = videoEntry ? (videoEntry.note || '') : '';
+      }
+
+      isEditingSurahVideo = true;
+      pendingDeleteSurahVideo = false;
+      renderSurahVideoPanel();
+      const scrollBody = document.getElementById('surahModalScrollBody');
+      if (scrollBody) scrollBody.scrollTop = 0;
+    }
+
+    function cancelEditSurahVideo() {
+      if (isSurahVideoUploading) return;
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      showSurahVideoFormError('');
+      renderSurahVideoPanel();
+    }
+
     async function handleSurahVideoFileUpload(event) {
       const input = event.target;
       const file = input && input.files ? input.files[0] : null;
+      if (input) input.value = '';
       if (!file) return;
 
       const surah = surahData[currentSurahIndex];
       if (!surah) return;
+      const key = getSurahKey(surah);
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      const noteText = noteInput ? noteInput.value.trim().slice(0, 240) : '';
 
-      const isVideoMime = file.type && file.type.startsWith('video/');
-      const isVideoExt = /\.(mp4|webm|mov|m4v|ogg|ogv|mkv)$/i.test(file.name);
-      if (!isVideoMime && !isVideoExt) {
-        showSurahVideoFormError('Sila pilih fail video yang sah (contoh: MP4, WebM atau MOV).');
-        input.value = '';
+      const isVideoFile = (file.type && file.type.startsWith('video/')) ||
+        /\.(mp4|webm|mov|m4v|ogg)$/i.test(file.name || '');
+      if (!isVideoFile) {
+        showSurahVideoFormError('Format fail tidak disokong. Sila pilih fail video MP4, WebM, MOV, M4V atau OGG.');
         return;
       }
 
-      const key = getSurahKey(surah);
-      const noteInput = document.getElementById('surahVideoNoteInput');
-      const note = noteInput ? noteInput.value.trim() : '';
+      showSurahVideoFormError('');
 
-      // Mod Auto Muat Naik ke Google Drive + Rekod Google Sheets
       if (isDriveConnected()) {
-        if (file.size > MAX_DRIVE_UPLOAD_BYTES) {
-          showSurahVideoFormError(`Saiz fail ${formatFileSize(file.size)} melebihi had selamat 30 MB. Sila mampatkan video atau muat naik guna aplikasi Google Drive dan tampal pautannya.`);
-          input.value = '';
-          return;
-        }
-
         const pin = getActiveDrivePin();
         if (!pin) {
-          showSurahVideoFormError('Sila masukkan PIN Guru terlebih dahulu sebelum memuat naik ke Google Drive.');
-          const pinEl = document.getElementById('surahVideoPinInput');
-          if (pinEl) pinEl.focus();
-          input.value = '';
+          showSurahVideoFormError('Sila masukkan PIN Guru terlebih dahulu untuk auto muat naik ke Google Drive.');
+          const pinInput = document.getElementById('surahVideoPinInput');
+          if (pinInput) pinInput.focus();
           return;
         }
 
-        showSurahVideoFormError('');
-        setSurahVideoUploadingState(true, `Sedang memuat naik "${file.name}" (${formatFileSize(file.size)}) ke Google Drive... Sila tunggu & jangan tutup halaman.`);
+        if (file.size > MAX_DRIVE_UPLOAD_BYTES) {
+          showSurahVideoFormError(
+            `Saiz fail (${formatFileSize(file.size)}) melebihi had 30 MB untuk auto muat naik. Sila mampatkan video atau muat naik terus guna aplikasi Google Drive dan tampal pautannya.`
+          );
+          return;
+        }
 
+        setSurahVideoUploadingState(true, `Menyediakan fail "${file.name}" (${formatFileSize(file.size)})...`);
         try {
           const base64Data = await fileToBase64Data(file);
-          const result = await postToDriveAppsScript({
+          setSurahVideoUploadingState(true, 'Sedang memuat naik video ke Google Drive & merekod ke Sheets...');
+
+          const data = await postToDriveAppsScript({
             action: 'upload',
-            pin,
+            pin: pin,
             surahKey: key,
             surahTitle: surah.title,
-            fileName: file.name,
+            base64Data: base64Data,
             mimeType: file.type || 'video/mp4',
+            fileName: file.name,
             sizeLabel: formatFileSize(file.size),
-            note,
-            base64Data
+            note: noteText
           });
 
-          if (!result || !result.ok) {
-            if (result && result.errorCode === 'INVALID_PIN') {
-              const pinEl = document.getElementById('surahVideoPinInput');
-              if (pinEl) pinEl.focus();
-            }
-            throw new Error((result && result.error) || 'Gagal memuat naik video ke Google Drive.');
+          if (!data || !data.ok) {
+            throw new Error((data && data.error) || 'Gagal memuat naik video ke Google Drive.');
           }
 
           syncPinInputs(pin);
-          const existing = surahVideoStore[key];
-          revokeSurahVideoBlob(existing);
-          surahVideoStore[key] = result.video;
+          const remoteVideo = data.video || {};
+          revokeSurahVideoBlob(surahVideoStore[key]);
+          surahVideoStore[key] = {
+            sourceType: remoteVideo.sourceType || 'gdrive',
+            playUrl: remoteVideo.playUrl,
+            originalUrl: remoteVideo.originalUrl || remoteVideo.playUrl,
+            name: remoteVideo.name || file.name,
+            sizeLabel: remoteVideo.sizeLabel || formatFileSize(file.size),
+            note: remoteVideo.note || noteText,
+            managedByApp: true
+          };
 
           isEditingSurahVideo = false;
           pendingDeleteSurahVideo = false;
-          isSurahVideoPanelOpen = true;
           updateSurahVideoProgressBadge();
           renderSurahs();
-          renderSurahVideoPanel();
           setDriveSyncBadge('connected', 'Drive & Sheets Aktif');
 
-          if (result.warning) {
-            showToast(result.warning);
+          if (data.warning) {
+            showToast(data.warning);
           } else {
-            showToast(`Video gaya bagi ${surah.title} berjaya disimpan ke Google Drive & Sheets.`);
+            showToast(`Video "${surah.title}" berjaya dimuat naik ke Google Drive & Sheets.`);
           }
         } catch (err) {
-          console.error('Ralat auto muat naik ke Drive:', err);
-          showSurahVideoFormError(err.message || 'Gagal memuat naik video ke Google Drive.');
-          showToast('Muat naik ke Google Drive gagal.');
+          console.error('Ralat auto muat naik Google Drive:', err);
+          showSurahVideoFormError(err.message || 'Gagal memuat naik fail ke Google Drive.');
         } finally {
           setSurahVideoUploadingState(false);
-          input.value = '';
+          renderSurahVideoPanel();
         }
         return;
       }
 
-      // Mod Sesi Sementara (jika belum disambungkan ke Google Drive)
-      try {
-        const existing = surahVideoStore[key];
-        revokeSurahVideoBlob(existing);
+      // Mod Sesi Sementara (tanpa Google Apps Script)
+      revokeSurahVideoBlob(surahVideoStore[key]);
+      const blobUrl = URL.createObjectURL(file);
+      surahVideoStore[key] = {
+        sourceType: 'file',
+        playUrl: blobUrl,
+        originalUrl: '',
+        name: file.name || 'Video Peranti',
+        sizeLabel: formatFileSize(file.size),
+        note: noteText
+      };
 
-        const blobUrl = URL.createObjectURL(file);
-
-        surahVideoStore[key] = {
-          sourceType: 'file',
-          playUrl: blobUrl,
-          originalUrl: '',
-          name: file.name,
-          sizeLabel: formatFileSize(file.size),
-          note
-        };
-
-        input.value = '';
-        isEditingSurahVideo = false;
-        pendingDeleteSurahVideo = false;
-        isSurahVideoPanelOpen = true;
-
-        updateSurahVideoProgressBadge();
-        renderSurahs();
-        renderSurahVideoPanel();
-        showToast(`Video gaya bagi ${surah.title} dimuat naik untuk sesi semasa sahaja.`);
-      } catch (err) {
-        console.error('Ralat memuat naik video gaya surah:', err);
-        showSurahVideoFormError('Maaf, gagal memproses fail video tersebut.');
-        input.value = '';
-      }
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      updateSurahVideoProgressBadge();
+      renderSurahs();
+      renderSurahVideoPanel();
+      showToast(`Video sementara bagi ${surah.title} berjaya dimuatkan.`);
     }
 
     async function saveSurahVideoUrl() {
       const surah = surahData[currentSurahIndex];
+      if (!surah) return;
+
       const urlInput = document.getElementById('surahVideoUrlInput');
       const noteInput = document.getElementById('surahVideoNoteInput');
-      if (!surah || !urlInput) return;
+      const rawUrl = urlInput ? urlInput.value.trim() : '';
+      const noteText = noteInput ? noteInput.value.trim().slice(0, 240) : '';
 
-      const parsed = parseVideoUrl(urlInput.value);
+      const parsed = parseVideoUrl(rawUrl);
       if (!parsed) {
-        showSurahVideoFormError('Sila masukkan pautan video yang sah (bermula dengan https:// daripada YouTube, Google Drive atau URL video).');
+        showSurahVideoFormError('Pautan tidak sah. Sila tampal URL penuh YouTube, Google Drive atau fail video (bermula dengan https://).');
         return;
       }
 
       const key = getSurahKey(surah);
-      const note = noteInput ? noteInput.value.trim() : '';
+      showSurahVideoFormError('');
 
       if (isDriveConnected()) {
         const pin = getActiveDrivePin();
         if (!pin) {
-          showSurahVideoFormError('Sila masukkan PIN Guru untuk menyimpan pautan ke Google Sheets.');
-          const pinEl = document.getElementById('surahVideoPinInput');
-          if (pinEl) pinEl.focus();
+          showSurahVideoFormError('Sila masukkan PIN Guru untuk menyimpan pautan video ke Google Sheets.');
+          const pinInput = document.getElementById('surahVideoPinInput');
+          if (pinInput) pinInput.focus();
           return;
         }
 
-        showSurahVideoFormError('');
         setSurahVideoUploadingState(true, 'Menyimpan pautan video ke Google Sheets...');
-
         try {
-          const result = await postToDriveAppsScript({
+          const data = await postToDriveAppsScript({
             action: 'saveUrl',
-            pin,
+            pin: pin,
             surahKey: key,
             surahTitle: surah.title,
             sourceType: parsed.type,
             playUrl: parsed.embedUrl,
             originalUrl: parsed.originalUrl,
             name: parsed.sourceLabel,
-            note
-          }, 60000);
+            note: noteText
+          }, 45000);
 
-          if (!result || !result.ok) {
-            if (result && result.errorCode === 'INVALID_PIN') {
-              const pinEl = document.getElementById('surahVideoPinInput');
-              if (pinEl) pinEl.focus();
-            }
-            throw new Error((result && result.error) || 'Gagal menyimpan pautan ke Google Sheets.');
+          if (!data || !data.ok) {
+            throw new Error((data && data.error) || 'Gagal menyimpan pautan video ke Google Sheets.');
           }
 
           syncPinInputs(pin);
-          const existing = surahVideoStore[key];
-          revokeSurahVideoBlob(existing);
-          surahVideoStore[key] = result.video;
+          const remoteVideo = data.video || {};
+          revokeSurahVideoBlob(surahVideoStore[key]);
+          surahVideoStore[key] = {
+            sourceType: remoteVideo.sourceType || parsed.type,
+            playUrl: remoteVideo.playUrl || parsed.embedUrl,
+            originalUrl: remoteVideo.originalUrl || parsed.originalUrl,
+            name: remoteVideo.name || parsed.sourceLabel,
+            sizeLabel: remoteVideo.sizeLabel || '',
+            note: remoteVideo.note || noteText,
+            managedByApp: false
+          };
 
           isEditingSurahVideo = false;
           pendingDeleteSurahVideo = false;
-          isSurahVideoPanelOpen = true;
           updateSurahVideoProgressBadge();
           renderSurahs();
-          renderSurahVideoPanel();
           setDriveSyncBadge('connected', 'Drive & Sheets Aktif');
-          showToast(`Pautan video gaya bagi ${surah.title} berjaya disimpan ke Google Sheets.`);
+          showToast(`Pautan video ${surah.title} berjaya disimpan kekal dalam Google Sheets.`);
         } catch (err) {
-          console.error('Ralat menyimpan pautan ke Google Sheets:', err);
-          showSurahVideoFormError(err.message || 'Gagal menyimpan pautan ke Google Sheets.');
+          console.error('Ralat simpan pautan ke Google Sheets:', err);
+          showSurahVideoFormError(err.message || 'Gagal menyimpan pautan video.');
         } finally {
           setSurahVideoUploadingState(false);
+          renderSurahVideoPanel();
         }
         return;
       }
 
-      const existing = surahVideoStore[key];
-      revokeSurahVideoBlob(existing);
-
+      // Mod Sesi Sementara
+      revokeSurahVideoBlob(surahVideoStore[key]);
       surahVideoStore[key] = {
         sourceType: parsed.type,
         playUrl: parsed.embedUrl,
         originalUrl: parsed.originalUrl,
         name: parsed.sourceLabel,
         sizeLabel: '',
-        note
+        note: noteText
       };
 
       isEditingSurahVideo = false;
       pendingDeleteSurahVideo = false;
-      isSurahVideoPanelOpen = true;
-
       updateSurahVideoProgressBadge();
       renderSurahs();
       renderSurahVideoPanel();
-      showToast(`Pautan video gaya bagi ${surah.title} berjaya disimpan.`);
+      showToast(`Pautan video ${surah.title} berjaya disimpan untuk sesi ini.`);
     }
 
     async function saveSurahVideoNoteOnly() {
       const surah = surahData[currentSurahIndex];
-      const noteInput = document.getElementById('surahVideoNoteInput');
-      if (!surah || !noteInput) return;
+      if (!surah) return;
       const key = getSurahKey(surah);
-      const entry = surahVideoStore[key];
-      if (!entry) return;
+      const existing = surahVideoStore[key];
+      if (!existing) return;
 
-      const note = noteInput.value.trim();
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      const noteText = noteInput ? noteInput.value.trim().slice(0, 240) : '';
+      showSurahVideoFormError('');
 
-      if (isDriveConnected() && entry.sourceType !== 'file') {
+      if (isDriveConnected()) {
         const pin = getActiveDrivePin();
         if (!pin) {
-          showSurahVideoFormError('Sila masukkan PIN Guru untuk mengemas kini nota di Google Sheets.');
-          const pinEl = document.getElementById('surahVideoPinInput');
-          if (pinEl) pinEl.focus();
+          showSurahVideoFormError('Sila masukkan PIN Guru untuk mengemas kini nota dalam Google Sheets.');
+          const pinInput = document.getElementById('surahVideoPinInput');
+          if (pinInput) pinInput.focus();
           return;
         }
 
-        showSurahVideoFormError('');
-        setSurahVideoUploadingState(true, 'Mengemas kini nota guru di Google Sheets...');
-
+        setSurahVideoUploadingState(true, 'Mengemas kini nota gaya guru dalam Google Sheets...');
         try {
-          const result = await postToDriveAppsScript({
+          const data = await postToDriveAppsScript({
             action: 'updateNote',
-            pin,
+            pin: pin,
             surahKey: key,
-            note
-          }, 60000);
+            note: noteText
+          }, 45000);
 
-          if (!result || !result.ok) {
-            throw new Error((result && result.error) || 'Gagal mengemas kini nota di Google Sheets.');
+          if (!data || !data.ok) {
+            throw new Error((data && data.error) || 'Gagal mengemas kini nota gaya.');
           }
+
           syncPinInputs(pin);
+          existing.note = noteText;
+          isEditingSurahVideo = false;
+          pendingDeleteSurahVideo = false;
+          showToast('Nota gaya guru berjaya dikemas kini dalam Google Sheets.');
         } catch (err) {
-          showSurahVideoFormError(err.message || 'Gagal mengemas kini nota.');
-          setSurahVideoUploadingState(false);
-          return;
+          console.error('Ralat kemas kini nota:', err);
+          showSurahVideoFormError(err.message || 'Gagal mengemas kini nota gaya.');
         } finally {
           setSurahVideoUploadingState(false);
+          renderSurahVideoPanel();
         }
+        return;
       }
 
-      entry.note = note;
+      existing.note = noteText;
       isEditingSurahVideo = false;
       pendingDeleteSurahVideo = false;
       renderSurahVideoPanel();
-      showToast('Nota gaya guru telah dikemas kini.');
-    }
-
-    function startEditSurahVideo() {
-      const surah = surahData[currentSurahIndex];
-      if (!surah) return;
-      const entry = surahVideoStore[getSurahKey(surah)];
-      const urlInput = document.getElementById('surahVideoUrlInput');
-      const noteInput = document.getElementById('surahVideoNoteInput');
-
-      if (urlInput) urlInput.value = entry && entry.originalUrl ? entry.originalUrl : '';
-      if (noteInput) noteInput.value = entry && entry.note ? entry.note : '';
-
-      isEditingSurahVideo = true;
-      pendingDeleteSurahVideo = false;
-      renderSurahVideoPanel();
-    }
-
-    function cancelEditSurahVideo() {
-      isEditingSurahVideo = false;
-      pendingDeleteSurahVideo = false;
-      renderSurahVideoPanel();
+      showToast('Nota gaya guru berjaya dikemas kini.');
     }
 
     function requestRemoveSurahVideo() {
       pendingDeleteSurahVideo = true;
       renderSurahVideoPanel();
-      const deletePinInput = document.getElementById('surahVideoDeletePinInput');
-      if (deletePinInput && !deletePinInput.classList.contains('hidden')) {
-        deletePinInput.value = '';
-        deletePinInput.focus();
-      }
     }
 
     function cancelRemoveSurahVideo() {
@@ -3519,34 +3766,48 @@
       if (!surah) return;
       const key = getSurahKey(surah);
       const existing = surahVideoStore[key];
+      if (!existing) {
+        pendingDeleteSurahVideo = false;
+        renderSurahVideoPanel();
+        return;
+      }
 
-      if (isDriveConnected() && existing && existing.sourceType !== 'file') {
-        const deletePinEl = document.getElementById('surahVideoDeletePinInput');
-        const pin = (deletePinEl && deletePinEl.value.trim()) || getActiveDrivePin();
+      if (isDriveConnected()) {
+        const delPinInput = document.getElementById('surahVideoDeletePinInput');
+        const pin = (delPinInput && delPinInput.value.trim()) || getActiveDrivePin();
         if (!pin) {
-          showToast('Sila masukkan PIN Guru untuk membuang video daripada Drive & Sheets.');
-          if (deletePinEl) {
-            deletePinEl.classList.remove('hidden');
-            deletePinEl.focus();
+          const errBox = document.getElementById('surahVideoErrorBox');
+          if (errBox) {
+            errBox.textContent = 'Sila masukkan PIN Guru untuk memadam video daripada Google Sheets & Drive.';
+            errBox.classList.remove('hidden');
           }
+          if (delPinInput) delPinInput.focus();
+          showToast('Masukkan PIN Guru untuk mengesahkan pemadaman.');
           return;
         }
 
-        setSurahVideoUploadingState(true, 'Membuang rekod video daripada Google Drive & Sheets...');
+        setSurahVideoUploadingState(true, 'Memadam rekod video daripada Google Sheets & Drive...');
         try {
-          const result = await postToDriveAppsScript({
+          const data = await postToDriveAppsScript({
             action: 'delete',
-            pin,
+            pin: pin,
             surahKey: key
-          }, 60000);
+          }, 45000);
 
-          if (!result || !result.ok) {
-            throw new Error((result && result.error) || 'Gagal membuang video daripada Google Drive & Sheets.');
+          if (!data || !data.ok) {
+            throw new Error((data && data.error) || 'Gagal memadam video daripada Google Sheets.');
           }
+
           syncPinInputs(pin);
         } catch (err) {
-          showToast(err.message || 'Gagal membuang video.');
+          console.error('Ralat memadam video:', err);
           setSurahVideoUploadingState(false);
+          const errBox = document.getElementById('surahVideoErrorBox');
+          if (errBox) {
+            errBox.textContent = err.message || 'Gagal memadam video.';
+            errBox.classList.remove('hidden');
+          }
+          showToast(err.message || 'Gagal memadam video.');
           return;
         } finally {
           setSurahVideoUploadingState(false);
@@ -3555,25 +3816,19 @@
 
       revokeSurahVideoBlob(existing);
       delete surahVideoStore[key];
-
-      const urlInput = document.getElementById('surahVideoUrlInput');
-      const noteInput = document.getElementById('surahVideoNoteInput');
-      if (urlInput) urlInput.value = '';
-      if (noteInput) noteInput.value = '';
-
-      isEditingSurahVideo = false;
       pendingDeleteSurahVideo = false;
-
+      isEditingSurahVideo = false;
+      stopActiveSurahVideo();
       updateSurahVideoProgressBadge();
       renderSurahs();
       renderSurahVideoPanel();
       showToast(`Video gaya bagi ${surah.title} telah dibuang.`);
     }
 
-    function setSurahAgeFilter(ageFilter) {
-      currentSurahAgeFilter = ageFilter;
+    function setSurahAgeFilter(age) {
+      currentSurahAgeFilter = age;
       document.querySelectorAll('.surah-age-btn').forEach(btn => {
-        if (btn.dataset.surahAge === ageFilter) {
+        if (btn.dataset.surahAge === age) {
           btn.className = 'surah-age-btn px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition';
         } else {
           btn.className = 'surah-age-btn px-3 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition';
@@ -3596,9 +3851,10 @@
           const matchesQuery = !query ||
             surah.title.toLowerCase().includes(query) ||
             surah.arabicTitle.toLowerCase().includes(query) ||
+            String(surah.surahNum).includes(query) ||
             surah.category.toLowerCase().includes(query) ||
             surah.months.toLowerCase().includes(query) ||
-            String(surah.surahNum).includes(query);
+            surah.ageBadge.toLowerCase().includes(query);
           return matchesAge && matchesQuery;
         });
 
@@ -3614,41 +3870,42 @@
       grid.innerHTML = filtered.map(surah => {
         const hasVideo = Boolean(surahVideoStore[getSurahKey(surah)]);
         return `
-          <article class="rounded-2xl bg-white hover:bg-purplebrand-50/30 p-5 border border-slate-200 hover:border-purplebrand-300 shadow-xs transition flex flex-col justify-between group">
-            <button type="button" onclick="openSurahModal(${surah.originalIndex}, false)"
-              class="text-left space-y-2.5 w-full focus:outline-none">
-              <div class="flex items-center justify-between gap-2">
-                <span class="px-2.5 py-0.5 rounded-md bg-purplebrand-900 text-yellow-300 font-bold text-[11px] tracking-wide">
-                  Surah ${surah.surahNum} • ${surah.ayahLabel}
+          <article class="rounded-2xl bg-white hover:bg-purplebrand-50/30 p-5 border border-slate-200 hover:border-purplebrand-300 shadow-xs transition flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-purplebrand-900 text-yellow-300 font-bold text-[11px]">
+                  Surah ${surah.surahNum}
                 </span>
-                <span class="text-[11px] font-semibold text-yellowbrand-700">${escapeHtml(surah.months)}</span>
+                <div class="flex flex-wrap items-center justify-end gap-1.5">
+                  ${hasVideo
+                    ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-800 text-[10px] font-bold">✓ Video</span>`
+                    : ''}
+                  <span class="px-2 py-0.5 rounded-md bg-yellowbrand-100 text-yellowbrand-700 text-[10px] font-bold">
+                    ${escapeHtml(surah.ageBadge)}
+                  </span>
+                </div>
               </div>
 
               <div class="pt-1">
-                <p dir="rtl" class="font-arabic font-bold text-2xl text-purplebrand-950 text-right leading-snug">
-                  ${surah.arabicTitle}
+                <h3 class="font-bold text-base text-slate-900 leading-snug">${escapeHtml(surah.title)}</h3>
+                <p dir="rtl" class="font-arabic font-bold text-xl text-purplebrand-950 text-right leading-relaxed mt-1">
+                  ${escapeHtml(surah.arabicTitle)}
                 </p>
-                <div class="flex items-center justify-between gap-2 mt-1">
-                  <h4 class="font-bold text-base text-slate-900 group-hover:text-purplebrand-900 transition">
-                    ${escapeHtml(surah.title)}
-                  </h4>
-                  ${hasVideo ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold shrink-0">✓ Video</span>` : ''}
-                </div>
               </div>
-            </button>
+            </div>
 
-            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
-              <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[11px] font-semibold">
-                ${escapeHtml(surah.ageBadge)}
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+              <span class="text-[11px] font-medium text-slate-500">
+                ${escapeHtml(surah.ayahLabel)} • ${escapeHtml(surah.months)}
               </span>
-              <div class="flex items-center gap-1.5">
+              <div class="flex items-center gap-1.5 shrink-0">
                 <button type="button" onclick="openSurahModal(${surah.originalIndex}, true)"
                   class="px-2.5 py-1 rounded-lg border text-[11px] font-bold transition ${
                     hasVideo
                       ? 'bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-emerald-200'
-                      : 'bg-purplebrand-50 hover:bg-purplebrand-100 text-purplebrand-900 border-purplebrand-200'
+                      : 'bg-purplebrand-900 hover:bg-purplebrand-800 text-white border-purplebrand-900'
                   }">
-                  ${hasVideo ? 'Tonton' : '+ Video'}
+                  ${hasVideo ? 'Tonton' : '+ Upload'}
                 </button>
                 <button type="button" onclick="openSurahModal(${surah.originalIndex}, false)"
                   class="px-2 py-1 rounded-lg text-purplebrand-800 hover:bg-purplebrand-50 text-[11px] font-bold transition">
@@ -3715,6 +3972,7 @@
 
       renderSurahVideoPanel();
       modal.classList.remove('hidden');
+      scheduleSurahIframeScaleSync();
 
       const scrollBody = document.getElementById('surahModalScrollBody');
       if (scrollBody) scrollBody.scrollTop = 0;
@@ -3763,6 +4021,7 @@
       [
         loadDriveConfig,
         loadSurahVideoSizePreference,
+        initSurahVideoResizeObserver,
         renderSyllabus,
         renderSurahs,
         updateSurahVideoProgressBadge,
@@ -3782,6 +4041,10 @@
       if (isDriveConnected()) {
         fetchSurahVideosFromDrive(true);
       }
+
+      window.addEventListener('resize', scheduleSurahIframeScaleSync);
+      document.addEventListener('fullscreenchange', scheduleSurahIframeScaleSync);
+      document.addEventListener('webkitfullscreenchange', scheduleSurahIframeScaleSync);
 
       // Tutup modal apabila klik di luar kotak kandungan atau tekan kekunci Escape
       ['rhymeModal', 'hadisModal', 'surahModal'].forEach(modalId => {

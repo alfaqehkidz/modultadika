@@ -1,0 +1,3574 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALFAQEH KIDZ — Portal Rasmi Kurikulum &amp; Hub Latihan Pendidik</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display (Tajuk Formal Institusi), Plus Jakarta Sans (UI & Kandungan Korporat), Amiri (Teks Al-Quran) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            arabic: ['Amiri', 'serif'],
+          },
+          colors: {
+            ivory: '#FAFAF9',
+            purplebrand: {
+              50: '#FAF5FF',
+              100: '#F3E8FF',
+              200: '#E9D5FF',
+              600: '#7E22CE',
+              700: '#6B21A8',
+              800: '#581C87',
+              900: '#3B0764',
+              950: '#240046',
+            },
+            yellowbrand: {
+              50: '#FEFCE8',
+              100: '#FEF9C3',
+              200: '#FEF08A',
+              400: '#FACC15',
+              500: '#EAB308',
+              600: '#CA8A04',
+              700: '#A16207',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFAF9;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+
+    /* Tekstur grid halus bertaraf korporat / akademik */
+    .bg-institutional-grid {
+      background-image:
+        linear-gradient(to right, rgba(59, 7, 100, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(59, 7, 100, 0.035) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+  </style>
+</head>
+<body class="bg-institutional-grid font-sans antialiased selection:bg-yellowbrand-100 selection:text-purplebrand-950">
+
+  <!-- =====================================================================
+       WRAPPER UTAMA PORTAL
+  ====================================================================== -->
+  <div>
+
+    <!-- ===================================================================
+         HEADER NAVIGASI FORMAL
+    ==================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-xs">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between py-3.5 gap-4">
+          <!-- Identiti Rasmi -->
+          <a href="#top" onclick="switchPortalTab('all', false)" class="inline-block group focus:outline-none">
+            <div>
+              <span class="font-serif font-bold text-lg sm:text-xl text-purplebrand-950 tracking-tight block leading-none">
+                ALFAQEH KIDZ
+              </span>
+              <span class="text-[11px] font-bold text-yellowbrand-700 tracking-widest uppercase mt-1 block">
+                Generasi Hebat Pintar Soleh
+              </span>
+            </div>
+          </a>
+
+          <!-- Penukar Mod Paparan Bersepadu (Versi 4 & Versi 5) -->
+          <nav aria-label="Mod Paparan Utama" class="order-3 lg:order-2 w-full lg:w-auto overflow-x-auto pb-1 lg:pb-0">
+            <div class="inline-flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200/80 min-w-max">
+              <button type="button" onclick="switchPortalTab('all', true)" data-tab="all"
+                class="portal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold bg-purplebrand-900 text-white shadow-xs transition">
+                Paparan Bersepadu
+              </button>
+              <button type="button" onclick="switchPortalTab('korporat', true)" data-tab="korporat"
+                class="portal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/80 transition">
+                Profil &amp; Kurikulum
+              </button>
+              <button type="button" onclick="switchPortalTab('surah', true)" data-tab="surah"
+                class="portal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/80 transition">
+                Koleksi Surah
+              </button>
+              <button type="button" onclick="switchPortalTab('guru', true)" data-tab="guru"
+                class="portal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/80 transition">
+                Hub &amp; SOP Pendidik
+              </button>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================================================================
+         HERO SECTION EKSEKUTIF & PLAK VISI TADIKA
+    ==================================================================== -->
+    <section id="top" class="pt-8 pb-12 sm:pt-12 sm:pb-16 border-b border-slate-200/80 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <!-- Lajur Kiri: Kenyataan Rasmi -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-lg bg-purplebrand-50 border border-purplebrand-200/80">
+              <span class="w-1.5 h-1.5 rounded-full bg-purplebrand-700"></span>
+              <span class="text-xs font-bold uppercase tracking-wider text-purplebrand-900">
+                Modul Pendidikan Awal Kanak-Kanak Islamik
+              </span>
+            </div>
+
+            <h1 class="font-serif font-bold text-3xl sm:text-5xl text-slate-900 leading-[1.18] tracking-tight">
+              Institusi Pendidikan Pilihan Melahirkan
+              <span class="text-purplebrand-800 block mt-1">Generasi Hebat Pintar Soleh</span>
+            </h1>
+
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+              Sistem pembelajaran komprehensif dan bersepadu bagi peringkat umur <strong>4, 5, dan 6 Tahun</strong> yang menggabungkan hafazan <em>Hufaz Cilik</em>, amalan doa harian, penghayatan 9 Hadis pilihan, serta standard latihan pendidik berkualiti tinggi.
+            </p>
+
+            <!-- Butang Tindakan Utama -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#silabus-section" onclick="switchPortalTab('all', false)"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 text-white font-semibold text-sm shadow-sm transition">
+                <svg class="w-4 h-4 text-yellow-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+                <span>Struktur Kurikulum 4–6 Tahun</span>
+              </a>
+
+              <a href="#hub-guru" onclick="switchPortalTab('all', false)"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold text-sm transition">
+                <svg class="w-4 h-4 text-purplebrand-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 11l3 3L22 4" />
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                </svg>
+                <span>Panduan &amp; SOP Pendidik</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Lajur Kanan: Plak Rasmi Visi & Ringkasan Modul -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-purplebrand-950 text-white p-7 sm:p-8 shadow-md border border-purplebrand-800 relative overflow-hidden">
+              <div class="border-l-2 border-yellow-400 pl-4 mb-6">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-yellow-300 block">Visi Tadika ALFAQEH KIDZ</span>
+                <p class="font-serif text-lg sm:text-xl text-white leading-relaxed mt-1.5">
+                  “Menjadi Sebuah Institusi Pendidikan Pilihan Ibubapa Dalam Membantu Melahirkan Anak-Anak Generasi Pintar Soleh Untuk Manfaat Dunia &amp; Akhirat.”
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3 pt-4 border-t border-purplebrand-800/80">
+                <div class="p-3 rounded-xl bg-purplebrand-900/75 border border-purplebrand-800">
+                  <div class="font-serif font-bold text-xl text-yellow-300">05</div>
+                  <div class="text-xs text-purple-100/85 font-medium mt-0.5">Misi Teras</div>
+                </div>
+                <div class="p-3 rounded-xl bg-purplebrand-900/75 border border-purplebrand-800">
+                  <div class="font-serif font-bold text-xl text-yellow-300">15</div>
+                  <div class="text-xs text-purple-100/85 font-medium mt-0.5">Mind Hook</div>
+                </div>
+                <div class="p-3 rounded-xl bg-purplebrand-900/75 border border-purplebrand-800">
+                  <div class="font-serif font-bold text-xl text-yellow-300">09</div>
+                  <div class="text-xs text-purple-100/85 font-medium mt-0.5">Hadis Pilihan</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BAHAGIAN A: PROFIL KORPORAT & STRUKTUR KURIKULUM (VERSI 4)
+    ==================================================================== -->
+    <div id="section-korporat" class="portal-section scroll-mt-28 py-12 sm:py-16 space-y-16">
+
+      <!-- Bar Penunjuk Mod Paparan Bersepadu & Pintasan Pantas -->
+      <div id="integrated-view-bar" class="scroll-mt-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-2xl bg-purplebrand-50 border border-purplebrand-200/90 px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="flex items-start sm:items-center gap-3">
+            <span class="px-2.5 py-1 rounded-md bg-purplebrand-900 text-yellow-300 font-bold text-[11px] uppercase tracking-wider shrink-0">
+              Mod Bersepadu
+            </span>
+            <p class="text-xs sm:text-sm text-purplebrand-950 font-medium">
+              Memaparkan keseluruhan <strong>Profil &amp; Kurikulum Tadika</strong>, <strong>Koleksi Surah</strong> serta <strong>Hub &amp; SOP Pendidik</strong> dalam satu halaman.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <a href="#jadual-kelas-section"
+              class="px-3 py-1.5 rounded-lg bg-white hover:bg-purplebrand-100 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold transition">
+              Lihat Jadual &amp; Silabus
+            </a>
+            <a href="#section-surah"
+              class="px-3 py-1.5 rounded-lg bg-yellowbrand-100 hover:bg-yellowbrand-200 text-purplebrand-950 border border-yellowbrand-400/50 text-xs font-bold transition">
+              Koleksi Surah
+            </a>
+            <a href="#section-guru"
+              class="px-3 py-1.5 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white text-xs font-bold transition">
+              Terus ke Hub &amp; SOP Pendidik ↓
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Misi Tadika -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-yellowbrand-700">Hala Tuju Pendidikan</span>
+            <h2 class="font-serif font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Lima (5) Misi Utama Tadika</h2>
+          </div>
+          <p class="text-sm text-slate-500 max-w-md">
+            Kerangka pembentukan sahsiah, kecintaan terhadap ilmu, dan amalan kehidupan berlandaskan sunnah.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div class="rounded-2xl bg-white p-6 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold tracking-widest text-purplebrand-900 bg-purplebrand-50 px-2.5 py-1 rounded-md border border-purplebrand-200/70">MISI 01</span>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 mb-2">Rasulullah SAW Sebagai Idola</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Menjadikan <strong>Rasulullah SAW</strong> sebagai <strong>MENTOR</strong> atau <strong>IDOLA</strong> kepada kanak-kanak.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold tracking-widest text-purplebrand-900 bg-purplebrand-50 px-2.5 py-1 rounded-md border border-purplebrand-200/70">MISI 02</span>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 mb-2">Memupuk Minat Cintakan Ilmu</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Menanam minat cintakan <strong>ILMU</strong> dan seronok belajar dalam suasana yang positif.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold tracking-widest text-purplebrand-900 bg-purplebrand-50 px-2.5 py-1 rounded-md border border-purplebrand-200/70">MISI 03</span>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 mb-2">Sistem Pembelajaran Inovatif</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Menyediakan <strong>SISTEM</strong> pembelajaran yang komprehensif dan inovatif.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold tracking-widest text-purplebrand-900 bg-purplebrand-50 px-2.5 py-1 rounded-md border border-purplebrand-200/70">MISI 04</span>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 mb-2">Praktik Ilmu Dalam Kehidupan</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Mendidik kanak-kanak agar mampu ber<strong>TINDAK</strong> mempraktikkan segala ilmu yang dipelajari dalam kehidupan seharian.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 border border-slate-200/90 shadow-xs flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold tracking-widest text-purplebrand-900 bg-purplebrand-50 px-2.5 py-1 rounded-md border border-purplebrand-200/70">MISI 05</span>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 mb-2">Pembentukan Impian &amp; Matlamat</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Menanamkan <strong>IMPIAN</strong> atau <strong>MATLAMAT</strong> dalam menjalani kehidupan agar melahirkan Generasi Pintar Soleh.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jadual Waktu Kelas Mingguan (3 Tahun & 4 Tahun) -->
+      <section id="jadual-kelas-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-2xl bg-white border border-slate-200 shadow-xs overflow-hidden">
+          <div class="px-6 py-5 bg-slate-50 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-yellowbrand-700">Struktur Aliran Pembelajaran Mingguan</span>
+              <h2 class="font-serif font-bold text-xl sm:text-2xl text-slate-900">Jadual Waktu Rasmi Kelas (Isnin – Jumaat)</h2>
+            </div>
+
+            <!-- Penukar Jadual Mengikut Peringkat Umur -->
+            <div class="inline-flex flex-wrap items-center gap-1 bg-white p-1 rounded-xl border border-slate-200 shadow-2xs self-start sm:self-auto">
+              <button type="button" onclick="switchScheduleTab('5-6')" data-sched="5-6"
+                class="sched-tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-purplebrand-900 text-white shadow-xs transition">
+                Jadual 5 &amp; 6 Tahun
+              </button>
+              <button type="button" onclick="switchScheduleTab('4')" data-sched="4"
+                class="sched-tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition">
+                Jadual 4 Tahun
+              </button>
+              <button type="button" onclick="switchScheduleTab('3')" data-sched="3"
+                class="sched-tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition">
+                Jadual 3 Tahun
+              </button>
+            </div>
+          </div>
+
+          <!-- PAPARAN JADUAL 5 & 6 TAHUN -->
+          <div id="schedule-panel-5-6" class="p-4 sm:p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 font-bold text-xs">
+                Kelas 5 &amp; 6 Tahun • Sesi Pagi (8.00 AM – 12.00 PM)
+              </span>
+              <span class="text-xs text-slate-500">Leret ke kanan pada skrin kecil untuk melihat semua hari</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full min-w-[760px] text-xs sm:text-sm text-center border-collapse">
+                <thead>
+                  <tr class="bg-purplebrand-950 text-white">
+                    <th class="py-3 px-3 font-bold text-left border-r border-purplebrand-800 w-36">Masa / Hari</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Isnin</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Selasa</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Rabu</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Khamis</th>
+                    <th class="py-3 px-3 font-bold">Jumaat</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">8.00 – 8.30</td>
+                    <td colspan="5" class="py-2.5 px-3 font-semibold text-slate-800">Aktiviti Fizikal</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">8.30 – 9.00</td>
+                    <td colspan="5" class="py-2.5 px-3 font-semibold text-slate-800">Perbualan Awal</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">9.00 – 9.30</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Baca Bersama</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Bahasa Melayu</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Aktiviti Pembelajaran</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Bahasa Melayu</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">English</td>
+                  </tr>
+                  <tr class="bg-yellowbrand-50">
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">9.30 – 10.00</td>
+                    <td colspan="5" class="py-2.5 px-3 font-extrabold text-yellowbrand-700">Rehat</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">10.00 – 10.20</td>
+                    <td colspan="5" class="py-2.5 px-3 font-bold text-purplebrand-900 bg-purplebrand-50/40">Pendidikan Islam / Dhuha</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">10.20 – 10.50</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Matematik Awal</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Matematik Awal</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">English</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Bahasa Melayu</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Aktiviti Pembelajaran</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">10.50 – 11.20</td>
+                    <td rowspan="2" class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200 align-middle">
+                      Aktiviti Pembelajaran<br /><span class="text-xs font-medium text-purplebrand-800">(Kognitif)</span>
+                    </td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Aktiviti Pembelajaran</td>
+                    <td rowspan="2" class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200 align-middle">
+                      Aktiviti Pembelajaran<br /><span class="text-xs font-medium text-purplebrand-800">(Kreativiti &amp; Estetika)</span>
+                    </td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Matematik Awal</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Aktiviti Pembelajaran</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">11.20 – 11.50</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Aktiviti Pembelajaran</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Aktiviti Pembelajaran</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Pendidikan Islam</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">11.50 – 12.00</td>
+                    <td colspan="5" class="py-2.5 px-3 font-bold text-purplebrand-950 bg-purplebrand-50/70">Penutup</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PAPARAN JADUAL 4 TAHUN -->
+          <div id="schedule-panel-4" class="hidden p-4 sm:p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 font-bold text-xs">
+                Kelas 4 Tahun • Sesi Pagi (8.00 AM – 12.00 PM)
+              </span>
+              <span class="text-xs text-slate-500">Leret ke kanan pada skrin kecil untuk melihat semua slot masa</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full min-w-[820px] text-xs sm:text-sm text-center border-collapse">
+                <thead>
+                  <tr class="bg-purplebrand-950 text-white">
+                    <th class="py-3 px-3 font-bold text-left border-r border-purplebrand-800 w-32">Hari / Masa</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">8.00 AM</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">8.30 AM</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">9.30 AM</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">10.00 AM</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">10.30 AM</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">11.00 AM</th>
+                    <th class="py-3 px-2.5 font-bold border-r border-purplebrand-800">11.20 AM</th>
+                    <th class="py-3 px-2.5 font-bold">11.50 AM</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">Monday</td>
+                    <td rowspan="5" class="py-3 px-2.5 font-bold text-purplebrand-950 bg-purplebrand-50/70 border-r border-slate-200 align-middle">Perhimpunan Pagi</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Membaca Roket Kidz / Latihan Buku Tulis</td>
+                    <td class="py-3 px-2.5 font-extrabold text-yellowbrand-700 bg-yellowbrand-50 border-r border-slate-200">R</td>
+                    <td rowspan="5" class="py-3 px-2.5 font-bold text-purplebrand-900 bg-purplebrand-50/40 border-r border-slate-200 align-middle">Solat Dhuha</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Dot to Dot</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Writing 123 / ABC</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Aktiviti</td>
+                    <td rowspan="5" class="py-3 px-2.5 font-bold text-purplebrand-950 bg-purplebrand-50/70 align-middle">Perhimpunan Balik</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">Tuesday</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Sukan</td>
+                    <td class="py-3 px-2.5 font-extrabold text-yellowbrand-700 bg-yellowbrand-50 border-r border-slate-200">E</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Writing ABC</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Bahasa</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Aktiviti</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">Wednesday</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Membaca / Latihan Buku Tulis</td>
+                    <td class="py-3 px-2.5 font-extrabold text-yellowbrand-700 bg-yellowbrand-50 border-r border-slate-200">H</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Fun Phonics ABC</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Sains</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Aktiviti</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">Thursday</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Membaca / Latihan Buku Tulis</td>
+                    <td class="py-3 px-2.5 font-extrabold text-yellowbrand-700 bg-yellowbrand-50 border-r border-slate-200">A</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Writing ABC</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Colouring</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Aktiviti</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">Friday</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Membaca / Latihan Buku Tulis</td>
+                    <td class="py-3 px-2.5 font-extrabold text-yellowbrand-700 bg-yellowbrand-50 border-r border-slate-200">T</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Writing ABC</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">English Colouring</td>
+                    <td class="py-3 px-2.5 font-semibold text-slate-800 border-r border-slate-200">Aktiviti</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PAPARAN JADUAL 3 TAHUN -->
+          <div id="schedule-panel-3" class="hidden p-4 sm:p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 font-bold text-xs">
+                Kelas 3 Tahun • Sesi Pagi (8.00 AM – 12.00 PM)
+              </span>
+              <span class="text-xs text-slate-500">Leret ke kanan pada skrin kecil untuk melihat semua hari</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full min-w-[760px] text-xs sm:text-sm text-center border-collapse">
+                <thead>
+                  <tr class="bg-purplebrand-950 text-white">
+                    <th class="py-3 px-3 font-bold text-left border-r border-purplebrand-800 w-36">Masa / Hari</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Isnin (Monday)</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Selasa (Tuesday)</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Rabu (Wednesday)</th>
+                    <th class="py-3 px-3 font-bold border-r border-purplebrand-800">Khamis (Thursday)</th>
+                    <th class="py-3 px-3 font-bold">Jumaat (Friday)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">8.00am – 8.20am</td>
+                    <td colspan="5" class="py-2.5 px-3 font-bold text-purplebrand-950 bg-purplebrand-50/70">Morning Assembly (Music Movement)</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">8.20am – 9.00am</td>
+                    <td colspan="5" class="py-2.5 px-3 font-semibold text-slate-800">Reading Time</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">9.00am – 9.30am</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Physical Activity</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Physical Activity</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Physical Activity</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Physical Activity</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Physical Activity</td>
+                  </tr>
+                  <tr class="bg-yellowbrand-50">
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">9.30am – 10.00am</td>
+                    <td class="py-2.5 px-3 font-extrabold text-yellowbrand-700 border-r border-slate-200">B</td>
+                    <td class="py-2.5 px-3 font-extrabold text-yellowbrand-700 border-r border-slate-200">R</td>
+                    <td class="py-2.5 px-3 font-extrabold text-yellowbrand-700 border-r border-slate-200">E</td>
+                    <td class="py-2.5 px-3 font-extrabold text-yellowbrand-700 border-r border-slate-200">A</td>
+                    <td class="py-2.5 px-3 font-extrabold text-yellowbrand-700">K</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">10.00am – 10.20am</td>
+                    <td colspan="5" class="py-2.5 px-3 font-bold text-purplebrand-900 bg-purplebrand-50/40">Solat Dhuha</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">10.20am – 10.30am</td>
+                    <td colspan="5" class="py-2.5 px-3 font-semibold text-slate-700">Toilet Time</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">10.30am – 11.00am</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Early Learning</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Early Learning</td>
+                    <td rowspan="2" class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200 align-middle">Art &amp; Craft</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Early Learning</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Early Learning</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">11.00am – 11.20am</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Thematic Learning</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Early Learning</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Vocab &amp; Story Telling</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Story Telling</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">11.20am – 11.50am</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Music Movement</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Physical Development</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Music Movement</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800 border-r border-slate-200">Circle Time</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-800">Music Movement</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-3 font-bold text-left text-purplebrand-950 bg-slate-50 border-r border-slate-200">11.50am – 12.00pm</td>
+                    <td colspan="5" class="py-2.5 px-3 font-bold text-purplebrand-950 bg-purplebrand-50/70">Assembly</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Silabus Bulanan (4, 5 & 6 Tahun) -->
+      <section id="silabus-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-slate-200 pb-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-yellowbrand-700">Kurikulum Tahunan (Januari – November)</span>
+            <h2 class="font-serif font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Silabus Hufaz Cilik, Doa Harian &amp; Nursery Rhymes</h2>
+            <p class="text-sm text-slate-600 mt-1">Sila pilih peringkat umur (4, 5, atau 6 Tahun) dan bulan bagi semakan sukatan terperinci.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200" id="ageFilterGroup">
+              <button onclick="setAgeFilter('all')" data-age="all" class="age-btn px-3.5 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition">Semua Umur</button>
+              <button onclick="setAgeFilter('4')" data-age="4" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">4 Tahun</button>
+              <button onclick="setAgeFilter('5')" data-age="5" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">5 Tahun</button>
+              <button onclick="setAgeFilter('6')" data-age="6" class="age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">6 Tahun</button>
+            </div>
+
+            <select id="monthSelect" onchange="setMonthFilter(this.value)" aria-label="Pilih Bulan Silabus"
+              class="px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-slate-800 font-semibold text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-purplebrand-700">
+              <option value="all">Semua Bulan (Jan – Nov)</option>
+              <option value="Jan">Januari</option>
+              <option value="Feb">Februari</option>
+              <option value="Mac">Mac</option>
+              <option value="April">April</option>
+              <option value="Mei">Mei</option>
+              <option value="Jun">Jun</option>
+              <option value="Julai">Julai</option>
+              <option value="Ogos">Ogos</option>
+              <option value="Sept">September</option>
+              <option value="Okt">Oktober</option>
+              <option value="Nov">November</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="syllabusContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Dijana secara dinamik oleh JavaScript -->
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         BAHAGIAN SURAH: KOLEKSI SURAH HUFAZ CILIK & PERHIMPUNAN PAGI
+    ==================================================================== -->
+    <div id="section-surah" class="portal-section scroll-mt-28 py-12 sm:py-16 bg-white border-t border-slate-200">
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-slate-200 pb-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-yellowbrand-700">Hufaz Cilik &amp; Perhimpunan Pagi</span>
+            <h2 class="font-serif font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Koleksi Surah Pilihan ALFAQEH KIDZ</h2>
+            <p class="text-sm text-slate-600 mt-1">Teks Al-Quran bertanda baris lengkap mengikut sukatan umur 4, 5, dan 6 Tahun serta bacaan perhimpunan pagi.</p>
+            <div class="mt-2.5 flex flex-wrap items-center gap-2">
+              <span id="surahVideoProgressBadge"
+                class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-purplebrand-50 border border-purplebrand-200 text-purplebrand-900 text-xs font-bold">
+                Video Gaya: 0 / 21 dimuat naik
+              </span>
+              <span id="driveSyncStatusBadge"
+                class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 text-[11px] font-bold">
+                Mod Sesi Sementara
+              </span>
+              <button type="button" onclick="toggleDriveSettingsPanel()"
+                class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white hover:bg-purplebrand-50 border border-purplebrand-200 text-purplebrand-900 text-[11px] font-bold transition">
+                Tetapan Drive
+              </button>
+              <button type="button" id="driveRefreshBtn" onclick="fetchSurahVideosFromDrive(false)"
+                class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 text-[11px] font-bold transition">
+                Muat Semula
+              </button>
+            </div>
+          </div>
+
+          <!-- Penapis Umur & Carian Surah -->
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 w-full lg:w-auto">
+            <div class="inline-flex flex-wrap items-center rounded-xl bg-slate-100 p-1 border border-slate-200">
+              <button type="button" onclick="setSurahAgeFilter('all')" data-surah-age="all"
+                class="surah-age-btn px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition">
+                Semua
+              </button>
+              <button type="button" onclick="setSurahAgeFilter('4')" data-surah-age="4"
+                class="surah-age-btn px-3 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">
+                4 Thn
+              </button>
+              <button type="button" onclick="setSurahAgeFilter('5')" data-surah-age="5"
+                class="surah-age-btn px-3 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">
+                5 Thn
+              </button>
+              <button type="button" onclick="setSurahAgeFilter('6')" data-surah-age="6"
+                class="surah-age-btn px-3 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">
+                6 Thn
+              </button>
+              <button type="button" onclick="setSurahAgeFilter('perhimpunan')" data-surah-age="perhimpunan"
+                class="surah-age-btn px-3 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition">
+                Perhimpunan
+              </button>
+            </div>
+
+            <div class="w-full sm:w-64 relative">
+              <input type="text" id="surahSearchInput" oninput="renderSurahs()" placeholder="Cari surah (cth: An-Nas, 114)..."
+                aria-label="Cari surah"
+                class="w-full pl-9 pr-4 py-2 rounded-xl bg-white border border-slate-300 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+              <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel Tetapan Sambungan Google Drive & Sheets (Google Apps Script) -->
+        <div id="driveSettingsPanel" class="hidden rounded-2xl bg-purplebrand-50/60 border border-purplebrand-200 p-4 sm:p-5 space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-sm text-purplebrand-950">Sambungan Auto Muat Naik Google Drive &amp; Google Sheets</h3>
+              <p class="text-xs text-slate-600 mt-0.5">
+                Tampal URL Web App Google Apps Script anda untuk menyegerakkan semua video secara kekal bagi semua guru.
+              </p>
+            </div>
+            <button type="button" onclick="toggleDriveSettingsPanel(false)"
+              class="px-2.5 py-1 rounded-lg bg-white hover:bg-purplebrand-100 text-slate-700 border border-slate-200 text-[11px] font-bold transition">
+              Tutup
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-12 gap-3 items-end">
+            <div class="md:col-span-7">
+              <label for="driveWebAppUrlInput" class="block text-xs font-bold text-slate-800 mb-1">
+                URL Web App Google Apps Script <span class="font-normal text-slate-500">(berakhir dengan /exec)</span>
+              </label>
+              <input type="url" id="driveWebAppUrlInput"
+                placeholder="https://script.google.com/macros/s/.../exec"
+                class="w-full px-3 py-2 rounded-lg bg-white border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+            </div>
+
+            <div class="md:col-span-3">
+              <label for="drivePinInput" class="block text-xs font-bold text-slate-800 mb-1">
+                PIN Guru <span class="font-normal text-slate-500">(untuk edit/upload)</span>
+              </label>
+              <div class="relative">
+                <input type="password" id="drivePinInput" autocomplete="off"
+                  placeholder="Contoh: 123456"
+                  class="w-full px-3 py-2 pr-14 rounded-lg bg-white border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+                <button type="button" onclick="togglePinVisibility('drivePinInput', this)"
+                  class="absolute right-2 top-1/2 -translate-y-1/2 text-[11px] font-bold text-purplebrand-800 hover:text-purplebrand-600">
+                  Lihat
+                </button>
+              </div>
+            </div>
+
+            <div class="md:col-span-2 flex gap-2">
+              <button type="button" id="driveSaveConfigBtn" onclick="saveDriveSettings()"
+                class="w-full px-3.5 py-2 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white text-xs font-bold transition">
+                Simpan &amp; Uji
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-purplebrand-200/70">
+            <label class="inline-flex items-center gap-2 text-xs text-slate-700 font-medium cursor-pointer">
+              <input type="checkbox" id="driveRememberPinCheckbox" class="rounded border-slate-300 text-purplebrand-800 focus:ring-purplebrand-700" />
+              <span>Ingat PIN Guru pada peranti ini (jangan tanda pada komputer awam)</span>
+            </label>
+            <button type="button" id="driveDisconnectBtn" onclick="disconnectDriveSettings()"
+              class="hidden px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
+              Putuskan Sambungan
+            </button>
+          </div>
+
+          <div id="driveSettingsFeedback" class="hidden p-2.5 rounded-lg text-xs font-semibold"></div>
+        </div>
+
+        <div id="surahGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+          <!-- Dijana secara dinamik oleh JavaScript -->
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         BAHAGIAN B: HUB LATIHAN, PANDUAN PERGERAKAN & SOP PENDIDIK (VERSI 5)
+    ==================================================================== -->
+    <div id="section-guru" class="portal-section scroll-mt-28 py-12 sm:py-16 bg-slate-100/70 border-t border-slate-200 space-y-16">
+      <div id="hub-guru" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        <!-- 6 Core Value Guru -->
+        <div class="space-y-5">
+          <div class="border-b border-slate-200 pb-3">
+            <span class="text-xs font-bold uppercase tracking-widest text-purplebrand-800">Etika &amp; Profesionalisme</span>
+            <h3 class="font-serif font-bold text-2xl text-slate-900 mt-0.5">Enam (6) Nilai Teras Guru ALFAQEH KIDZ</h3>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+              <div class="flex items-center gap-3 mb-2.5">
+                <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 font-bold text-xs flex items-center justify-center">01</span>
+                <h4 class="font-bold text-base text-slate-900">Berilmu</h4>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Kami guru berilmu dan percaya ilmu menerangi kehidupan kami dan pelajar.</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+              <div class="flex items-center gap-3 mb-2.5">
+                <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 font-bold text-xs flex items-center justify-center">02</span>
+                <h4 class="font-bold text-base text-slate-900">Mahir</h4>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Kami mahir dan berketrampilan dalam pedagogi, strategi-strategi dan kaedah pembelajaran.</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+              <div class="flex items-center gap-3 mb-2.5">
+                <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 font-bold text-xs flex items-center justify-center">03</span>
+                <h4 class="font-bold text-base text-slate-900">Penyayang</h4>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Kami guru penyayang yang sentiasa menerapkan cinta Allah dan Rasul.</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+              <div class="flex items-center gap-3 mb-2.5">
+                <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 font-bold text-xs flex items-center justify-center">04</span>
+                <h4 class="font-bold text-base text-slate-900">Bertanggungjawab</h4>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Kami guru bertanggungjawab melaksanakan tugas dan memastikan keselamatan anak-anak.</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+              <div class="flex items-center gap-3 mb-2.5">
+                <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 font-bold text-xs flex items-center justify-center">05</span>
+                <h4 class="font-bold text-base text-slate-900">Kerjasama</h4>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Kami guru sentiasa bekerjasama dalam satu pasukan demi kecemerlangan anak-anak.</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs">
+              <div class="flex items-center gap-3 mb-2.5">
+                <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 font-bold text-xs flex items-center justify-center">06</span>
+                <h4 class="font-bold text-base text-slate-900">Bawa Perubahan</h4>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Kami guru yang membawa perubahan yang baik dalam kehidupan pelajar.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Papan Kawalan Mind Hook (15 Arahan) -->
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-yellowbrand-700">
+              Teknik Pengurusan Bilik Darjah
+            </span>
+            <h3 class="font-serif font-bold text-2xl sm:text-3xl text-slate-900 mt-1">
+              15 Arahan Mind Hook
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">
+              Rujukan rasmi 15 arahan pengurusan bilik darjah ALFAQEH KIDZ.
+            </p>
+          </div>
+
+          <div id="mindHookGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Dijana oleh JS -->
+          </div>
+        </div>
+
+        <!-- Perhimpunan Pagi: Declaration (Ikrar Pelajar) & Surah Taha (Ayat 1–8) -->
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Declaration -->
+          <div class="lg:col-span-6 rounded-2xl bg-white p-6 sm:p-8 border border-slate-200 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-200">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-yellowbrand-700">Lafaz Ikrar Harian</span>
+                  <h3 class="font-serif font-bold text-2xl text-slate-900">Declaration Pelajar</h3>
+                </div>
+                <button onclick="completeDeclarationActivity()"
+                  class="px-3.5 py-2 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white text-xs font-semibold transition">
+                  Tanda Selesai Bacaan
+                </button>
+              </div>
+              <ul id="declarationList" class="space-y-2">
+                <!-- Dijana oleh JS -->
+              </ul>
+            </div>
+
+            <div class="mt-6 p-4 rounded-xl bg-purplebrand-950 text-yellow-300 text-center font-serif font-bold text-lg tracking-wide border border-purplebrand-800">
+              “I am a POWERFULL STUDENT”
+            </div>
+          </div>
+
+          <!-- Surah Taha (Ayat 1–8) -->
+          <div class="lg:col-span-6 rounded-2xl bg-purplebrand-950 text-white p-6 sm:p-8 border border-purplebrand-800 shadow-md flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6 border-b border-purplebrand-800 pb-4">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-yellow-300">Bacaan Perhimpunan Pagi</span>
+                  <h3 class="font-serif font-bold text-2xl text-white">Surah Taha (Ayat 1 – 8)</h3>
+                </div>
+                <div class="flex items-center gap-1.5 bg-purplebrand-900 p-1 rounded-lg border border-purplebrand-800">
+                  <button onclick="changeArabicSize(-1)" class="px-3 py-1 rounded-md hover:bg-purplebrand-800 font-bold text-xs">A-</button>
+                  <button onclick="changeArabicSize(1)" class="px-3 py-1 rounded-md hover:bg-purplebrand-800 font-bold text-xs">A+</button>
+                </div>
+              </div>
+
+              <div class="text-center mb-5">
+                <p class="font-arabic text-2xl sm:text-3xl text-yellow-300" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+              </div>
+
+              <div id="surahTahaText" dir="rtl" class="font-arabic text-2xl sm:text-3xl leading-[2.4] text-right text-white/95 bg-purplebrand-900/65 p-5 sm:p-6 rounded-xl border border-purplebrand-800">
+                طه <span class="text-yellow-300 text-xl mx-1">﴿١﴾</span>
+                مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ <span class="text-yellow-300 text-xl mx-1">﴿٢﴾</span>
+                إِلَّا تَذْكِرَةً لِّمَن يَخْشَىٰ <span class="text-yellow-300 text-xl mx-1">﴿٣﴾</span>
+                تَنزِيلًا مِّمَّنْ خَلَقَ الْأَرْضَ وَالسَّمَاوَاتِ الْعُلَى <span class="text-yellow-300 text-xl mx-1">﴿٤﴾</span>
+                الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ <span class="text-yellow-300 text-xl mx-1">﴿٥﴾</span>
+                لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ الثَّرَىٰ <span class="text-yellow-300 text-xl mx-1">﴿٦﴾</span>
+                وَإِن تَجْهَرْ بِالْقَوْلِ فَإِنَّهُ يَعْلَمُ السِّرَّ وَأَخْفَى <span class="text-yellow-300 text-xl mx-1">﴿٧﴾</span>
+                اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ لَهُ الْأَسْمَاءُ الْحُسْنَىٰ <span class="text-yellow-300 text-xl mx-1">﴿٨﴾</span>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-3 border-t border-purplebrand-800 flex items-center justify-between text-xs text-purple-200/80">
+              <span>Surah Taha • Ayat 1 – 8</span>
+              <span>Pelaras Saiz Tulisan Arab (A- / A+)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direktori Lirik & Panduan Aksi Nursery Rhymes (20 Lagu) -->
+        <div class="space-y-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-yellowbrand-700">Direktori Bahan Pengajaran</span>
+              <h3 class="font-serif font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Koleksi Lirik &amp; Panduan Aksi Nursery Rhymes (20 Lagu)</h3>
+            </div>
+            <div class="w-full md:w-80 relative">
+              <input type="text" id="rhymeSearchInput" oninput="renderRhymes()" placeholder="Cari tajuk lagu (cth: Bismillah, Solat)..."
+                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+              <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+          </div>
+
+          <div id="rhymesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <!-- Dijana secara dinamik oleh JavaScript -->
+          </div>
+        </div>
+
+        <!-- 5 Golden Rules & Sembilan (9) Hadis Pilihan -->
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- 5 Golden Rules Interaktif -->
+          <div class="lg:col-span-4 rounded-2xl bg-white p-6 sm:p-7 border border-slate-200 shadow-xs space-y-4">
+            <div class="border-b border-slate-200 pb-3.5">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-yellowbrand-700">Disiplin &amp; Adab Kelas</span>
+              <h3 class="font-serif font-bold text-2xl text-slate-900 mt-0.5">5 Golden Rules</h3>
+              <p class="text-xs text-slate-500 mt-1">Tandakan setiap peraturan apabila murid selesai memahaminya.</p>
+            </div>
+            <div id="rulesList" class="space-y-2.5">
+              <!-- Dijana secara dinamik oleh JavaScript -->
+            </div>
+          </div>
+
+          <!-- 9 Hadis Pilihan -->
+          <div class="lg:col-span-8 space-y-4">
+            <div class="border-b border-slate-200 pb-3.5">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-yellowbrand-700">Penghayatan Sunnah</span>
+              <h3 class="font-serif font-bold text-2xl text-slate-900 mt-0.5">Sembilan (9) Hadis Pilihan</h3>
+              <p class="text-xs text-slate-500 mt-1">Klik mana-mana kad hadis untuk paparan kad imbas bersaiz besar.</p>
+            </div>
+            <div id="hadisGrid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
+              <!-- Dijana secara dinamik oleh JavaScript -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         FOOTER RASMI PORTAL
+    ==================================================================== -->
+    <footer class="bg-purplebrand-950 text-purple-100/85 border-t border-purplebrand-800 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div>
+          <p class="font-serif font-bold text-base text-white tracking-tight">ALFAQEH KIDZ</p>
+          <p class="text-[11px] font-semibold text-yellow-300 uppercase tracking-widest mt-0.5">Generasi Hebat Pintar Soleh</p>
+        </div>
+        <p class="text-xs text-purple-200/75">
+          Portal Rasmi Kurikulum, Koleksi Surah &amp; Hub Latihan Pendidik (4, 5 &amp; 6 Tahun).
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =====================================================================
+       MODAL LIRIK & PANDUAN AKSI NURSERY RHYMES
+  ====================================================================== -->
+  <div id="rhymeModal" role="dialog" aria-modal="true" aria-labelledby="modalRhymeTitle"
+    class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="relative w-full max-w-2xl max-h-[90vh] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col">
+      <div class="px-5 sm:px-6 py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-3 border-b border-purplebrand-800">
+        <div class="min-w-0">
+          <span id="modalRhymeTag" class="inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-md bg-yellow-400/20 text-yellow-300 border border-yellow-400/30 mb-1.5">
+            Kategori
+          </span>
+          <h3 id="modalRhymeTitle" class="font-serif font-bold text-xl sm:text-2xl text-white leading-tight">Tajuk Lagu</h3>
+        </div>
+        <button type="button" onclick="closeRhymeModal()" aria-label="Tutup modal lirik"
+          class="p-2 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 text-white border border-purplebrand-700 transition shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-7 overflow-y-auto bg-ivory space-y-5 flex-1">
+        <div id="modalRhymeLyrics"
+          class="whitespace-pre-line font-medium text-sm sm:text-base leading-relaxed text-slate-800 bg-white p-5 rounded-2xl border border-slate-200/90 shadow-2xs"></div>
+        <div id="modalRhymeActionNote"
+          class="p-4 rounded-xl bg-yellowbrand-50 border border-yellowbrand-400/50 text-xs sm:text-sm text-purplebrand-950 leading-relaxed"></div>
+      </div>
+
+      <div class="px-5 sm:px-6 py-3.5 bg-white border-t border-slate-200 flex justify-end">
+        <button type="button" onclick="closeRhymeModal()"
+          class="px-5 py-2.5 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 text-white font-semibold text-xs sm:text-sm transition">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL KAD IMBAS HADIS PILIHAN
+  ====================================================================== -->
+  <div id="hadisModal" role="dialog" aria-modal="true" aria-labelledby="hadisModalTitle"
+    class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="relative w-full max-w-2xl max-h-[90vh] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col">
+      <div class="px-5 sm:px-6 py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-3 border-b border-purplebrand-800">
+        <div class="min-w-0">
+          <span id="hadisModalBadge" class="inline-block text-[11px] font-bold text-yellow-300 mb-1">
+            Kad 1 daripada 9
+          </span>
+          <h3 id="hadisModalTitle" class="font-serif font-bold text-xl sm:text-2xl text-white leading-tight">Hadis Pertama</h3>
+        </div>
+        <button type="button" onclick="closeHadisModal()" aria-label="Tutup modal hadis"
+          class="p-2 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 text-white border border-purplebrand-700 transition shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-10 overflow-y-auto bg-ivory space-y-6 text-center flex-1 flex flex-col justify-center">
+        <p id="hadisModalArabic" dir="rtl"
+          class="font-arabic font-bold text-3xl sm:text-4xl leading-[2.1] text-purplebrand-950 bg-white p-6 rounded-2xl border border-slate-200 shadow-2xs"></p>
+        <p id="hadisModalBody" class="font-serif font-semibold text-lg sm:text-xl text-slate-800 leading-relaxed"></p>
+      </div>
+
+      <div class="px-5 sm:px-6 py-4 bg-white border-t border-slate-200 flex items-center justify-between gap-3">
+        <button type="button" onclick="navigateHadis(-1)"
+          class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 font-semibold text-xs sm:text-sm text-slate-700 transition">
+          ← Sebelumnya
+        </button>
+        <button type="button" onclick="closeHadisModal()"
+          class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 font-semibold text-xs sm:text-sm text-slate-700 transition">
+          Tutup
+        </button>
+        <button type="button" onclick="navigateHadis(1)"
+          class="px-5 py-2.5 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 font-semibold text-xs sm:text-sm text-white transition">
+          Seterusnya →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL BACAAN SURAH & VIDEO GAYA RUJUKAN GURU
+  ====================================================================== -->
+  <div id="surahModal" role="dialog" aria-modal="true" aria-labelledby="surahModalTitle"
+    class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="relative w-full max-w-4xl max-h-[92vh] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col">
+      <!-- Kepala Modal Surah -->
+      <div class="px-4 sm:px-6 py-4 bg-purplebrand-950 text-white flex items-start justify-between gap-3 border-b border-purplebrand-800">
+        <div class="min-w-0">
+          <span id="surahModalMeta" class="block text-[11px] font-bold uppercase tracking-wider text-yellow-300 mb-1">
+            Surah
+          </span>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h3 id="surahModalTitle" class="font-serif font-bold text-xl sm:text-2xl text-white leading-tight">Surah</h3>
+            <span id="surahModalArabicTitle" dir="rtl" class="font-arabic font-bold text-xl sm:text-2xl text-yellow-200 leading-none"></span>
+          </div>
+        </div>
+        <button type="button" onclick="closeSurahModal()" aria-label="Tutup modal surah"
+          class="p-2 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 text-white border border-purplebrand-700 transition shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Bar Kawalan Saiz Tulisan Arab & Video Gaya -->
+      <div class="px-4 sm:px-6 py-2.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="surahModalAgeLabel" class="inline-flex items-center px-2.5 py-1 rounded-md bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold">
+            4 &amp; 5 Tahun
+          </span>
+          <button type="button" id="surahVideoToggleBtn" onclick="toggleSurahVideoPanel()"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold shadow-2xs transition">
+            <span>+ Video Gaya</span>
+          </button>
+        </div>
+        <div class="flex items-center gap-1.5 bg-white p-1 rounded-lg border border-slate-200">
+          <span class="text-[11px] font-semibold text-slate-500 px-1.5">Saiz Tulisan:</span>
+          <button type="button" onclick="changeSurahArabicSize(-1)" class="px-3 py-1 rounded-md hover:bg-slate-100 font-bold text-xs text-slate-800 transition">A-</button>
+          <button type="button" onclick="changeSurahArabicSize(1)" class="px-3 py-1 rounded-md hover:bg-slate-100 font-bold text-xs text-slate-800 transition">A+</button>
+        </div>
+      </div>
+
+      <!-- Kandungan Teks Surah & Panel Video Gaya -->
+      <div id="surahModalScrollBody" class="p-4 sm:p-8 overflow-y-auto bg-ivory space-y-5 flex-1">
+        <!-- Panel Video Gaya Surah (Rujukan Guru) -->
+        <section id="surahVideoPanel" class="hidden rounded-2xl bg-white border border-purplebrand-200/90 shadow-xs overflow-hidden">
+          <div class="px-4 py-3 bg-purplebrand-50 border-b border-purplebrand-200/80 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-7 h-7 rounded-lg bg-purplebrand-900 text-yellow-300 flex items-center justify-center shrink-0">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </span>
+              <div class="min-w-0">
+                <h4 class="font-bold text-xs sm:text-sm text-purplebrand-950 leading-tight">Video Gaya Surah (Rujukan)</h4>
+                <span id="surahVideoSourceBadge" class="text-[11px] font-semibold text-purplebrand-700">Tiada video</span>
+              </div>
+            </div>
+            <button type="button" onclick="toggleSurahVideoPanel(false)"
+              class="px-2.5 py-1 rounded-lg bg-white hover:bg-purplebrand-100 text-slate-700 border border-slate-200 text-[11px] font-bold transition">
+              Sembunyi
+            </button>
+          </div>
+
+          <div class="p-4 space-y-4">
+            <!-- Status Muat Naik Automatik ke Google Drive -->
+            <div id="surahVideoUploadProgress" class="hidden p-3.5 rounded-xl bg-purplebrand-50 border border-purplebrand-200 flex items-center gap-3 text-xs sm:text-sm font-semibold text-purplebrand-950">
+              <span class="w-4 h-4 rounded-full border-2 border-purplebrand-900 border-t-transparent animate-spin shrink-0"></span>
+              <span id="surahVideoUploadProgressText">Sedang memproses dengan Google Drive &amp; Sheets...</span>
+            </div>
+
+            <!-- Paparan Pemain Video -->
+            <div id="surahVideoPlayerWrap" class="hidden space-y-3">
+              <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-slate-950 border border-slate-200">
+                <video id="surahVideoElement" controls playsinline preload="metadata" onerror="handleSurahVideoPlaybackError()"
+                  class="hidden w-full h-full object-contain bg-black"></video>
+                <iframe id="surahVideoIframe" class="hidden w-full h-full" title="Video Gaya Surah"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+
+              <div id="surahVideoErrorBox" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs font-medium text-amber-900">
+                Video tidak dapat dimainkan secara langsung di sini. Pastikan format fail disokong pelayar (MP4/WebM) atau gunakan pautan YouTube / Google Drive.
+              </div>
+
+              <div id="surahVideoNoteDisplay" class="hidden p-3 rounded-xl bg-purplebrand-50/70 border border-purplebrand-200/80 text-xs sm:text-sm text-purplebrand-950"></div>
+
+              <!-- Bar Metadata, Kelajuan Main Balik & Tindakan -->
+              <div class="flex flex-wrap items-center justify-between gap-2.5 pt-1">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <span id="surahVideoMetaLabel" class="text-xs font-semibold text-slate-600 truncate max-w-[220px] sm:max-w-xs"></span>
+                  <a id="surahVideoOpenLink" href="#" target="_blank" rel="noopener noreferrer"
+                    class="hidden text-[11px] font-bold text-purplebrand-800 hover:text-purplebrand-600 underline underline-offset-2">
+                    Buka Pautan ↗
+                  </a>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <!-- Kawalan Kelajuan Main Balik (Fail peranti & URL video terus) -->
+                  <div id="surahVideoSpeedGroup" class="hidden inline-flex items-center gap-1 bg-slate-100 p-1 rounded-lg border border-slate-200">
+                    <span class="text-[10px] font-bold text-slate-500 px-1.5">Laju:</span>
+                    <button type="button" onclick="setSurahVideoSpeed(0.5)" data-speed="0.5"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">0.5x</button>
+                    <button type="button" onclick="setSurahVideoSpeed(0.75)" data-speed="0.75"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">0.75x</button>
+                    <button type="button" onclick="setSurahVideoSpeed(1)" data-speed="1"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-bold bg-purplebrand-900 text-white transition">1x</button>
+                    <button type="button" onclick="setSurahVideoSpeed(1.25)" data-speed="1.25"
+                      class="surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition">1.25x</button>
+                  </div>
+
+                  <button type="button" onclick="startEditSurahVideo()"
+                    class="px-2.5 py-1.5 rounded-lg bg-purplebrand-50 hover:bg-purplebrand-100 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold transition">
+                    Ganti / Edit
+                  </button>
+
+                  <button type="button" id="surahVideoRemoveBtn" onclick="requestRemoveSurahVideo()"
+                    class="px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
+                    Buang
+                  </button>
+
+                  <div id="surahVideoDeleteConfirmWrap" class="hidden inline-flex flex-wrap items-center gap-1.5">
+                    <input type="password" id="surahVideoDeletePinInput" autocomplete="off"
+                      placeholder="PIN Guru"
+                      class="hidden w-24 px-2 py-1 rounded-lg bg-white border border-rose-300 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-rose-500" />
+                    <span class="text-[11px] font-bold text-rose-700">Pasti buang?</span>
+                    <button type="button" id="surahVideoConfirmDeleteBtn" onclick="confirmRemoveSurahVideo()"
+                      class="px-2.5 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold transition">
+                      Ya, Buang
+                    </button>
+                    <button type="button" onclick="cancelRemoveSurahVideo()"
+                      class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+                      Batal
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Borang Muat Naik Fail / Pautan Video -->
+            <div id="surahVideoFormWrap" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-3">
+                <!-- Pilihan 1: Muat Naik Fail dari Peranti / Auto Ke Google Drive -->
+                <label id="surahVideoFileLabel" for="surahVideoFileInput"
+                  class="cursor-pointer rounded-xl border-2 border-dashed border-purplebrand-200 hover:border-purplebrand-500 bg-purplebrand-50/40 hover:bg-purplebrand-50 p-4 flex flex-col items-center justify-center text-center gap-1.5 transition min-h-[120px]">
+                  <span class="w-9 h-9 rounded-full bg-purplebrand-900 text-yellow-300 flex items-center justify-center">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="17 8 12 3 7 8" />
+                      <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                  </span>
+                  <span id="surahVideoUploadTitle" class="text-xs sm:text-sm font-bold text-purplebrand-950">Muat Naik Fail Video</span>
+                  <span id="surahVideoUploadSub" class="text-[11px] text-slate-500">MP4, WebM atau MOV dari peranti</span>
+                  <input type="file" id="surahVideoFileInput" accept="video/*,.mp4,.webm,.mov,.m4v,.ogg" class="hidden" onchange="handleSurahVideoFileUpload(event)" />
+                </label>
+
+                <!-- Pilihan 2: Tampal Pautan Video -->
+                <div class="rounded-xl border border-slate-200 bg-slate-50/80 p-4 flex flex-col justify-between gap-2.5">
+                  <div>
+                    <label for="surahVideoUrlInput" class="block text-xs font-bold text-slate-800 mb-1">Atau Tampal Pautan Video</label>
+                    <input type="url" id="surahVideoUrlInput" placeholder="https://youtu.be/... atau Google Drive"
+                      class="w-full px-3 py-2 rounded-lg bg-white border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+                  </div>
+                  <button type="button" id="surahVideoSaveUrlBtn" onclick="saveSurahVideoUrl()"
+                    class="w-full px-3.5 py-2 rounded-lg bg-purplebrand-900 hover:bg-purplebrand-800 text-white text-xs font-bold transition">
+                    Simpan Pautan Video
+                  </button>
+                </div>
+              </div>
+
+              <!-- Nota Pergerakan Guru & PIN Guru (Apabila Tersambung ke Google Drive) -->
+              <div class="grid sm:grid-cols-12 gap-3">
+                <div id="surahVideoNoteCol" class="sm:col-span-12">
+                  <label for="surahVideoNoteInput" class="block text-xs font-bold text-slate-700 mb-1">
+                    Nota Gaya / Isyarat Guru <span class="font-normal text-slate-400">(pilihan)</span>
+                  </label>
+                  <input type="text" id="surahVideoNoteInput" maxlength="240"
+                    placeholder="Contoh: Angkat kedua-dua tangan pada ayat ke-3..."
+                    class="w-full px-3 py-2 rounded-lg bg-white border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+                </div>
+
+                <div id="surahVideoFormPinWrap" class="hidden sm:col-span-4">
+                  <label for="surahVideoPinInput" class="block text-xs font-bold text-purplebrand-900 mb-1">
+                    PIN Guru <span class="text-rose-600">*</span>
+                  </label>
+                  <div class="relative">
+                    <input type="password" id="surahVideoPinInput" autocomplete="off"
+                      placeholder="PIN simpanan Drive"
+                      class="w-full px-3 py-2 pr-12 rounded-lg bg-purplebrand-50/50 border border-purplebrand-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-purplebrand-700" />
+                    <button type="button" onclick="togglePinVisibility('surahVideoPinInput', this)"
+                      class="absolute right-2 top-1/2 -translate-y-1/2 text-[11px] font-bold text-purplebrand-800 hover:text-purplebrand-600">
+                      Lihat
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div id="surahVideoFormError" class="hidden p-2.5 rounded-lg bg-rose-50 border border-rose-200 text-xs font-semibold text-rose-700"></div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p id="surahVideoStorageHint" class="text-[11px] text-slate-500 leading-relaxed max-w-md">
+                  Nota: Fail video peranti hanya disimpan sementara dalam sesi ini (akan hilang bila halaman dimuat semula). Gunakan pautan YouTube (<em>Unlisted</em>) atau Google Drive jika ingin berkongsi.
+                </p>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" id="surahVideoSaveNoteBtn" onclick="saveSurahVideoNoteOnly()"
+                    class="hidden px-3 py-1.5 rounded-lg bg-yellowbrand-100 hover:bg-yellowbrand-200 text-purplebrand-950 border border-yellowbrand-400/50 text-xs font-bold transition">
+                    Simpan Nota Sahaja
+                  </button>
+                  <button type="button" id="surahVideoCancelEditBtn" onclick="cancelEditSurahVideo()"
+                    class="hidden px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+                    Batal
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div id="surahModalBasmalah" class="text-center">
+          <p dir="rtl" class="font-arabic text-2xl sm:text-3xl text-purplebrand-900">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        </div>
+
+        <div id="surahModalVerses" dir="rtl"
+          class="font-arabic text-[28px] leading-[2.6] text-right text-slate-900 bg-white p-5 sm:p-7 rounded-2xl border border-slate-200/90 shadow-2xs">
+          <!-- Ayat dijana oleh JavaScript -->
+        </div>
+
+        <div id="surahModalNote" class="hidden p-3.5 rounded-xl bg-yellowbrand-50 border border-yellowbrand-400/50 text-xs sm:text-sm font-semibold text-purplebrand-950 text-center"></div>
+      </div>
+
+      <!-- Navigasi Surah Sebelumnya / Seterusnya -->
+      <div class="px-6 py-4 bg-white border-t border-slate-200 flex items-center justify-between gap-3">
+        <button type="button" onclick="navigateSurah(-1)" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 font-semibold text-xs sm:text-sm text-slate-700 transition">
+          ← Sebelumnya
+        </button>
+        <span id="surahModalCounter" class="text-xs font-bold text-slate-500">1 / 21</span>
+        <button type="button" onclick="navigateSurah(1)" class="px-5 py-2.5 rounded-xl bg-purplebrand-900 hover:bg-purplebrand-800 font-semibold text-xs sm:text-sm text-white transition">
+          Seterusnya →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       NOTIFIKASI SISTEM (TOAST FORMAL)
+  ====================================================================== -->
+  <div id="toastBox" class="no-print fixed bottom-5 right-5 z-50 hidden transition-all duration-300">
+    <div class="bg-purplebrand-950 text-white px-5 py-3.5 rounded-xl shadow-lg border border-purplebrand-800 flex items-center gap-3 max-w-sm">
+      <span class="w-2 h-2 rounded-full bg-yellow-400 shrink-0"></span>
+      <span id="toastMsg" class="font-semibold text-xs sm:text-sm">Makluman sistem</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       LOGIK JAVASCRIPT PORTAL ALFAQEH KIDZ
+  ====================================================================== -->
+  <script>
+    // =========================================================================
+    // 1. DATA MODUL RASMI ALFAQEH KIDZ
+    // =========================================================================
+
+    const goldenRulesData = [
+      { num: 1, text: "Listen when your teacher is talking" },
+      { num: 2, text: "Follow the direction quickly" },
+      { num: 3, text: "Respect other, Respect Yourself" },
+      { num: 4, text: "Raise your hand to speak" },
+      { num: 5, text: "Be yourself, be honest" }
+    ];
+
+    const mindHookData = [
+      { id: 1, text: "Assolatu ala Nabi", gesture: "Guru meletakkan tangan kanan di dada sambil tersenyum; murid menjawab selawat secara berjemaah." },
+      { id: 2, text: "Takbir", gesture: "Angkat kedua-dua tangan ke paras bahu/telinga sambil melafazkan 'Allahu Akbar!'." },
+      { id: 3, text: "Tahmid", gesture: "Tadah kedua-dua tapak tangan tanda kesyukuran sambil menyebut 'Alhamdulillah!'." },
+      { id: 4, text: "Tasbih", gesture: "Sentuh bahu sendiri dengan tertib sambil bertasbih 'Subhanallah!'." },
+      { id: 5, text: "Tahlil", gesture: "Angkat jari telunjuk kanan sambil melafazkan kalimah 'La ilaha illallah!'." },
+      { id: 6, text: "Attention", gesture: "Guru menepuk tangan dua kali; murid menegakkan postur badan dan menumpukan perhatian ke hadapan." },
+      { id: 7, text: "Put your finger on your lips", gesture: "Meletakkan jari telunjuk di bibir secara sopan sebagai isyarat senyap." },
+      { id: 8, text: "Hand on the shoulder", gesture: "Meletakkan tangan di atas bahu sendiri atau bahu rakan di hadapan ketika meluruskan barisan." },
+      { id: 9, text: "Up and down, up and down, up up up up — Straighten your line and down (Straight, straight, straighten your line)", gesture: "Mengangkat tangan ke atas berirama kemudian menurunkannya ke sisi bagi meluruskan barisan." },
+      { id: 10, text: "Line up", gesture: "Guru menunjukkan arah laluan; murid beratur dalam satu barisan lurus dengan tertib." },
+      { id: 11, text: "Look up, Look down — Look Right, Look Left", gesture: "Menggerakkan pandangan ke atas, bawah, kanan dan kiri secara serentak untuk fokus." },
+      { id: 12, text: "Eyes on me — Eyes on you", gesture: "Guru menunjukkan isyarat ke arah mata sendiri dan murid membalas pandangan ke arah guru." },
+      { id: 13, text: "Everybody stands up", gesture: "Isyarat tapak tangan diangkat ke atas; semua murid berdiri dengan teratur." },
+      { id: 14, text: "Everybody sit down", gesture: "Isyarat tapak tangan diturunkan perlahan; semua murid duduk bersila dengan sopan." },
+      { id: 15, text: "Breathe in — Breathe out", gesture: "Menarik nafas dalam melalui hidung dan menghembuskannya secara tenang bagi menstabilkan emosi murid." }
+    ];
+
+    const declarationData = [
+      "I am brilliant student",
+      "I am positive and optimistic",
+      "I love myself",
+      "I choose to be happy right now",
+      "I am disciplined",
+      "I respect my teacher",
+      "I am focus and persistent",
+      "Saya anak soleh",
+      "Saya solat 5 waktu",
+      "Saya mentaati Ibu Bapa",
+      "Saya menyayangi rakan-rakan",
+      "Saya berakhlak mulia"
+    ];
+
+    const syllabusData = [
+      { month: "Jan", fullMonth: "Januari", hufaz: { "4": "Surah An-Nas", "5": "Surah An-Nas", "6": "Surah Al-Isra' (Ayat 1)" }, doa: { "4": "Doa makan & doa selepas makan", "5": "Doa makan & doa selepas makan", "6": "Doa makan & doa selepas makan" }, rhymes: { "4": [], "5": ["Make A Circle", "Open Shut Them"], "6": ["Make A Circle", "Open Shut Them"] } },
+      { month: "Feb", fullMonth: "Februari", hufaz: { "4": "Surah Al-Ikhlas", "5": "Surah Al-Qadr", "6": "Surah Al-Qadr" }, doa: { "4": "Doa kedua ibu bapa & keselamatan dunia akhirat", "5": "Doa kedua ibu bapa & keselamatan dunia akhirat", "6": "Doa kedua ibu bapa & keselamatan dunia akhirat" }, rhymes: { "4": ["Bismillah"], "5": ["Bismillah", "Rain"], "6": ["Bismillah", "Rain"] } },
+      { month: "Mac", fullMonth: "Mac", hufaz: { "4": "Surah Al-Asr", "5": "Surah Al-Kafirun", "6": "Ayat Kursi" }, doa: { "4": "Doa tidur & bangun tidur", "5": "Doa tidur & bangun tidur", "6": "Doa tidur & bangun tidur" }, rhymes: { "4": ["Rain"], "5": ["The Wheel On The Bus"], "6": ["The Wheel On The Bus"] } },
+      { month: "April", fullMonth: "April", hufaz: { "4": "Surah Al-Masad", "5": "Surah Al-Masad", "6": "Surah Al-Zalzalah" }, doa: { "4": "Doa masuk rumah", "5": "Doa masuk rumah", "6": "Doa masuk rumah" }, rhymes: { "4": ["Ten Little Muslim"], "5": ["Walking In The Jungle", "Ten Little Muslim"], "6": ["Walking In The Jungle", "Ten Little Muslim"] } },
+      { month: "Mei", fullMonth: "Mei", hufaz: { "4": "Surah Al-Kausar", "5": "Surah Al-Kausar", "6": "Surah Al-Alaq" }, doa: { "4": "Doa keluar rumah", "5": "Doa keluar rumah", "6": "Doa masuk rumah" }, rhymes: { "4": ["Twinkle Twinkle"], "5": ["Twinkle Twinkle"], "6": ["Twinkle Twinkle"] } },
+      { month: "Jun", fullMonth: "Jun", hufaz: { "4": "Surah Al-Quraisy", "5": "Surah Al-Quraisy", "6": "Surah At-Tin" }, doa: { "4": "Doa naik kenderaan", "5": "Doa naik kenderaan", "6": "Doa keluar rumah" }, rhymes: { "4": ["Twinkle Twinkle"], "5": ["Salah Song", "Time"], "6": ["Salah Song", "Time"] } },
+      { month: "Julai", fullMonth: "Julai", hufaz: { "4": "Surah Al-Quraisy", "5": "Surah At-Takasur", "6": "Surah At-Takasur" }, doa: { "4": "Doa masuk tandas", "5": "Doa masuk tandas", "6": "Doa keluar rumah" }, rhymes: { "4": ["Walking In The Jungle"], "5": ["If You Are Happy"], "6": ["If You Are Happy"] } },
+      { month: "Ogos", fullMonth: "Ogos", hufaz: { "4": "Surah Al-Fil", "5": "Surah Al-Fil", "6": "Surah Al-Falaq" }, doa: { "4": "Doa keluar tandas", "5": "Doa keluar tandas", "6": "Doa naik kenderaan" }, rhymes: { "4": ["Little Tea Pot"], "5": ["Jom Solat", "Little Tea Pot"], "6": ["Jom Solat", "Little Tea Pot"] } },
+      { month: "Sept", fullMonth: "September", hufaz: { "4": "Surah An-Nasr", "5": "Surah An-Nasr", "6": "Surah Al-Mulk" }, doa: { "4": "Doa naik kenderaan", "5": "Doa naik kenderaan", "6": "Doa melihat cermin" }, rhymes: { "4": ["Salah Song"], "5": ["Itsy Bitsy Spider"], "6": ["Itsy Bitsy Spider"] } },
+      { month: "Okt", fullMonth: "Oktober", hufaz: { "4": "Surah An-Nasr", "5": "Surah Al-Mulk", "6": "Surah As-Syams" }, doa: { "4": "Doa masuk tandas", "5": "Doa masuk tandas", "6": "Doa memakai pakaian" }, rhymes: { "4": ["Time"], "5": ["Old Mc Donald"], "6": ["Old Mc Donald"] } },
+      { month: "Nov", fullMonth: "November", hufaz: { "4": "Surah Al-Kafirun", "5": "Surah Al-Mulk", "6": "Surah Al-Ma'un" }, doa: { "4": "Doa ketika bersin & jawab bersin", "5": "Doa ketika bersin & jawab bersin", "6": "Doa keluar tandas" }, rhymes: { "4": ["Itsy Bitsy Spider"], "5": ["Head And Shoulder"], "6": ["Head And Shoulder"] } }
+    ];
+
+    const nurseryRhymesData = [
+      { title: "Open Shut Them", category: "Action Rhyme", action: "Buka dan tutup genggaman tangan mengikut rentak perlahan dan laju.", lyrics: "Open shut them (2X)\nGive a little clap, clap, clap\nOpen shut them (2X)\nPut your finger lap, lap, lap\n\nBig and small\nFast and slow\nPlease, no thank you\nLoud and shhhhh...\nPeek-a-boo!" },
+      { title: "Make A Circle", category: "Circle Time", action: "Bentuk bulatan besar dan kecil bersama murid sebelum duduk dengan tertib.", lyrics: "Make a circle small, small, small, big, big, big, small, small, small\nMake a circle big, big, big and say hello, hello!\n\nMake a circle round and round (3X)\nMake a circle round and round and say hello, hello!\n\nMake a circle up, up, up, down, down, down, up, up, up\nMake a circle down, down, down, now sit down." },
+      { title: "Rain", category: "Islamic Rhyme", action: "Gerakkan jari dari atas ke bawah seperti titisan hujan kemudian tadah tangan berdoa.", lyrics: "Rain, rain is blessing\nMake doa when it's raining:\n\nاللَّهُمَّ صَيِّبًا نَافِعًا\n(Allahumma Soyyiban Nafi'an)" },
+      { title: "Bismillah", category: "Islamic Rhyme", action: "Lakonkan perbuatan harian seperti makan, minum, memakai pakaian dan membuka pintu.", lyrics: "Before I EAT — Bismillah\nOr have a DRINK — Bismillah\nOuch that HURT — Bismillah\nPut on a SHIRT — Bismillah\nOpen the DOOR — Bismillah\nGo to the STORE — Bismillah\nGet on my BIKE — Bismillah\nOr fly my KITE — Bismillah" },
+      { title: "Salah Song", category: "Islamic Rhyme", action: "Tunjukkan bilangan jari satu hingga lima sambil menyebut waktu solat fardu.", lyrics: "One, two, three, four, five\nMy love Allah is alive\nAlhamdulillah is what I say\nWhy do I thank Him so?\nSo my love for Him can grow!\n\n5 times a day I pray\nFor me to win on Judgement Day:\n1 Subuh, 2 Zuhur, 3 Asar,\n4 Maghrib, 5 Isya'" },
+      { title: "Ten Little Muslim", category: "Islamic Counting", action: "Kira jari dari satu hingga sepuluh dengan sebutan yang jelas.", lyrics: "One little, two little, three little Muslims\nFour little, five little, six little Muslims\nSeven little, eight little, nine little Muslims\nTen little Muslim boys & girls!" },
+      { title: "Twinkle Twinkle", category: "Islamic Rhyme", action: "Gerakkan jari di udara sebagai simbol bintang dan kebesaran ciptaan Allah SWT.", lyrics: "Twinkle, twinkle, little star\nHow I wonder what you are\nUp above the world so high\nLike a diamond in the sky\nTwinkle, twinkle, little star\nHow I wonder what you are\n\nAllah created you and me\nSun, Moon, Star and the deep blue sea\nHis creations surround me\nHe's the Creator, the Almighty" },
+      { title: "Itsy Bitsy Spider", category: "Action Rhyme", action: "Cantumkan ibu jari dan jari telunjuk secara berselang-seli mendaki ke atas.", lyrics: "The itsy bitsy spider crawled up the water spout.\nDown came the rain, and washed the spider out.\nOut came the sun, and dried up all the rain,\nAnd the itsy bitsy spider went up the spout again." },
+      { title: "Jom Solat", category: "Nasyid Kanak-Kanak", action: "Lakonkan teladan sahabat Nabi Abu Hurairah & srikandi Khaulah serta gerakan wuduk.", lyrics: "Pada suatu masa dahulu\nAda seorang sahabat nabi yang hebat\nSangat penyayang, pemurah dan kuat\nAbu Hurairah lelaki hebat\nAbu Hurairah seorang yang hebat\nBeliau rajin menunaikan solat\nKami juga nak jadi hebat\nMari kita tunaikan solat\n\nPada suatu masa dahulu\nAda seorang pahlawan yang hebat\nSangat berani, cekap dan kuat\nNamanya Khaulah wanita hebat\nKalau nak jadi orang yang hebat\nOrang berjaya dunia akhirat\nKemaskan diri, wuduk dan solat\nInsyaAllah jadi orang hebat\n\nRamai tokoh Islam yang hebat\nMereka semua solat\nKami juga nak jadi hebat\nMari kita tunaikan solat (2X)" },
+      { title: "Five Little Monkeys", category: "Counting Rhyme", action: "Gerakkan lima jari dan isyarat pesanan doktor dengan tertib.", lyrics: "Five little monkeys jumping on the bed\nOne fell off and bumped his head\nMama called the doctor and the doctor said:\n\"No more monkeys jumping on the bed!\"" },
+      { title: "Walking In The Jungle", category: "Adventure Rhyme", action: "Langkah kawad setempat: tiga langkah ke hadapan dan tiga langkah ke belakang.", lyrics: "Walking in the jungle. Walking in the jungle.\nWe're not afraid. We're not afraid.\nWalking in the jungle. Walking in the jungle.\nWe're not afraid. We're not afraid.\n\nOne step. Two steps. Three steps forward.\nOne step. Two steps. Three steps back.\nStop. Listen. What's that?\nIt's a frog!\nWe're not afraid!" },
+      { title: "Little Tea Pot", category: "Action Rhyme", action: "Satu tangan di pinggang dan satu tangan dilengkungkan menyerupai teko.", lyrics: "I'm a little teapot,\nShort and stout,\nHere is my handle,\nHere is my spout.\nWhen I get all steamed up,\nHear me shout:\n\"Tip me over and pour me out!\"" },
+      { title: "The Wheel On The Bus", category: "Action Rhyme", action: "Pusingkan kedua-dua lengan ke hadapan seperti pergerakan roda bas.", lyrics: "The wheels on the bus go ('round and 'round 3X)\nThe wheels on the bus go 'round and 'round all day long\n\nThe door on the bus goes (open and close 3X)\nThe engine on the bus goes (vroom vroom vroom 3X)\nThe horn on the bus goes (beep-beep-beep 3X)\nThe wipers on the bus go (swish-swish-swish 3X)\nThe babies on the bus cry (\"Wah-wah-wah\" 3X)\nThe mommies on the bus say (\"I love you\" 3X)" },
+      { title: "Bingo", category: "Spelling Rhyme", action: "Eja huruf B-I-N-G-O sambil bertepuk tangan mengikut rentak.", lyrics: "Once a farmer had a dog,\nAnd Bingo was his name-o!\nB-I-N-G-O (3X)\nAnd Bingo was his name-o!" },
+      { title: "Family Finger", category: "Finger Play", action: "Tunjukkan setiap jari bermula dengan ibu jari secara berurutan.", lyrics: "Daddy finger, daddy finger,\nWhere are you?\nHere I am, here I am.\nHow do you do?" },
+      { title: "Head And Shoulder", category: "Body Parts", action: "Sentuh anggota badan: kepala, bahu, lutut, jari kaki, mata, telinga, mulut dan hidung.", lyrics: "Head, shoulders, knees, and toes, knees and toes.\nHead, shoulders, knees, and toes, knees and toes.\nAnd eyes and ears and mouth and nose.\nHead, shoulders, knees, and toes, knees and toes." },
+      { title: "Time", category: "Daily Routine", action: "Gerakkan lengan menyerupai jarum jam bagi memperkenalkan konsep masa.", lyrics: "What time is it?\nIt's one o'clock\nTwo till ten!" },
+      { title: "Old Mc Donald", category: "Animal Sounds", action: "Sebut dan gayakan bunyi haiwan ternakan dengan ceria.", lyrics: "Old MacDonald had a farm, E-I-E-I-O\nAnd on his farm he had a cow, E-I-E-I-O\nWith a moo-moo here and a moo-moo there\nHere a moo, there a moo, everywhere a moo-moo\nOld MacDonald had a farm, E-I-E-I-O" },
+      { title: "A Ring O Roses", category: "Circle Time", action: "Berpegangan tangan dalam bulatan dan duduk serentak pada rangkap akhir.", lyrics: "Ring-a-ring-a-rosies\nA pocket full of posies\nA-tishoo! A-tishoo!\nWe all fall down!" },
+      { title: "If You Are Happy", category: "Emotions & Action", action: "Tepuk tangan dan kenal pasti pelbagai emosi asas kanak-kanak.", lyrics: "If you're happy, happy, happy, clap your hands.\nIf you're happy, happy, happy, clap your hands.\nIf you're happy, happy, happy, clap your hands, clap your hands.\nIf you're happy, happy, happy, clap your hands.\n\nIf you're angry, angry, angry, stomp your feet.\nIf you're scared, scared, scared, say, \"Oh no!\"\nIf you're sleepy, sleepy, sleepy, take a nap.\nIf you're happy, happy, happy, clap your hands." }
+    ];
+
+    const hadisData = [
+      { num: 1, title: "Hadis Pertama", arabic: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ", text: "Sesungguhnya amalan itu beserta dengan niat.", theme: "Keikhlasan Niat" },
+      { num: 2, title: "Hadis Kedua", arabic: "الْحَيَاءُ مِنَ الإِيمَانِ", text: "Malu itu sebahagian daripada iman.", theme: "Iman & Akhlak" },
+      { num: 3, title: "Hadis Ketiga", arabic: "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ", text: "Sebaik-baik manusia adalah orang yang memberi manfaat kepada orang lain.", theme: "Khidmat Masyarakat" },
+      { num: 4, title: "Hadis Keempat", arabic: "أَكْرَمُ النَّاسِ عِنْدَ اللَّهِ أَتْقَاهُمْ", text: "Semulia-mulia manusia di sisi Allah adalah orang yang bertaqwa.", theme: "Ketinggian Taqwa" },
+      { num: 5, title: "Hadis Kelima", arabic: "أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا", text: "Sebaik-baik orang mukmin ialah yang elok budi pekertinya.", theme: "Budi Pekerti Mulia" },
+      { num: 6, title: "Hadis Keenam", arabic: "نَوِّرُوا بُيُوتَكُمْ بِالصَّلَاةِ وَقِرَاءَةِ الْقُرْآنِ", text: "Sinarilah rumah-rumah kamu dengan solat dan membaca Al-Quran.", theme: "Solat & Al-Quran" },
+      { num: 7, title: "Hadis Ketujuh", arabic: "إِنَّ الْحَلَالَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ وَبَيْنَهُمَا مُشْتَبِهَاتٌ", text: "Bermula yang halal itu nyata dan yang haram itu nyata dan di antara kedua-duanya ada perkara syubhah.", theme: "Halal & Haram" },
+      { num: 8, title: "Hadis Kelapan", arabic: "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ", text: "Kata-kata yang baik itu sedekah.", theme: "Tutur Kata Sopan" },
+      { num: 9, title: "Hadis Kesembilan", arabic: "الطُّهُورُ شَطْرُ الإِيمَانِ", text: "Kebersihan itu sebahagian daripada iman.", theme: "Kebersihan Diri" }
+    ];
+
+    // Koleksi Surah Hufaz Cilik (4, 5 & 6 Tahun) + Surah Perhimpunan Pagi
+    const surahData = [
+      {
+        title: "Surah An-Nas",
+        arabicTitle: "سُورَةُ النَّاسِ",
+        surahNum: 114,
+        category: "Makkiyah",
+        ayahLabel: "6 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "Jan",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+          "مَلِكِ ٱلنَّاسِ",
+          "إِلَٰهِ ٱلنَّاسِ",
+          "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+          "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+          "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+        ]
+      },
+      {
+        title: "Surah Al-Falaq",
+        arabicTitle: "سُورَةُ الْفَلَقِ",
+        surahNum: 113,
+        category: "Makkiyah",
+        ayahLabel: "5 Ayat",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Ogos",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+          "مِن شَرِّ مَا خَلَقَ",
+          "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+          "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ",
+          "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+        ]
+      },
+      {
+        title: "Surah Al-Ikhlas",
+        arabicTitle: "سُورَةُ الْإِخْلَاصِ",
+        surahNum: 112,
+        category: "Makkiyah",
+        ayahLabel: "4 Ayat",
+        ages: ["4"],
+        ageBadge: "4 Tahun",
+        months: "Feb",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+          "ٱللَّهُ ٱلصَّمَدُ",
+          "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+          "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+        ]
+      },
+      {
+        title: "Surah Al-Masad",
+        arabicTitle: "سُورَةُ الْمَسَدِ",
+        surahNum: 111,
+        category: "Makkiyah",
+        ayahLabel: "5 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "April",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ",
+          "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ",
+          "سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ",
+          "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ",
+          "فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ"
+        ]
+      },
+      {
+        title: "Surah An-Nasr",
+        arabicTitle: "سُورَةُ النَّصْرِ",
+        surahNum: 110,
+        category: "Madaniyah",
+        ayahLabel: "3 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "Sept – Okt",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ",
+          "وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا",
+          "فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا"
+        ]
+      },
+      {
+        title: "Surah Al-Kafirun",
+        arabicTitle: "سُورَةُ الْكَافِرُونَ",
+        surahNum: 109,
+        category: "Makkiyah",
+        ayahLabel: "6 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "Mac / Nov",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "قُلۡ يَٰٓأَيُّهَا ٱلۡكَٰفِرُونَ",
+          "لَآ أَعۡبُدُ مَا تَعۡبُدُونَ",
+          "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+          "وَلَآ أَنَا۠ عَابِدٞ مَّا عَبَدتُّمۡ",
+          "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+          "لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ"
+        ]
+      },
+      {
+        title: "Surah Al-Kausar",
+        arabicTitle: "سُورَةُ الْكَوْثَرِ",
+        surahNum: 108,
+        category: "Makkiyah",
+        ayahLabel: "3 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "Mei",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+          "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+          "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ"
+        ]
+      },
+      {
+        title: "Surah Al-Ma'un",
+        arabicTitle: "سُورَةُ الْمَاعُونِ",
+        surahNum: 107,
+        category: "Makkiyah",
+        ayahLabel: "7 Ayat",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Nov",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ",
+          "فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ",
+          "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+          "فَوَيۡلٞ لِّلۡمُصَلِّينَ",
+          "ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ",
+          "ٱلَّذِينَ هُمۡ يُرَآءُونَ",
+          "وَيَمۡنَعُونَ ٱلۡمَاعُونَ"
+        ]
+      },
+      {
+        title: "Surah Al-Quraisy",
+        arabicTitle: "سُورَةُ قُرَيْشٍ",
+        surahNum: 106,
+        category: "Makkiyah",
+        ayahLabel: "4 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "Jun – Julai",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "لِإِيلَٰفِ قُرَيۡشٍ",
+          "إِۦلَٰفِهِمۡ رِحۡلَةَ ٱلشِّتَآءِ وَٱلصَّيۡفِ",
+          "فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ",
+          "ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعٖ وَءَامَنَهُم مِّنۡ خَوۡفِۭ"
+        ]
+      },
+      {
+        title: "Surah Al-Fil",
+        arabicTitle: "سُورَةُ الْفِيلِ",
+        surahNum: 105,
+        category: "Makkiyah",
+        ayahLabel: "5 Ayat",
+        ages: ["4", "5"],
+        ageBadge: "4 & 5 Tahun",
+        months: "Ogos",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ",
+          "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلٖ",
+          "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ",
+          "تَرۡمِيهِم بِحِجَارَةٖ مِّن سِجِّيلٖ",
+          "فَجَعَلَهُمۡ كَعَصۡفٖ مَّأۡكُولِۭ"
+        ]
+      },
+      {
+        title: "Surah Al-Asr",
+        arabicTitle: "سُورَةُ الْعَصْرِ",
+        surahNum: 103,
+        category: "Makkiyah",
+        ayahLabel: "3 Ayat",
+        ages: ["4"],
+        ageBadge: "4 Tahun",
+        months: "Mac",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "وَٱلۡعَصۡرِ",
+          "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+          "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ"
+        ]
+      },
+      {
+        title: "Surah At-Takasur",
+        arabicTitle: "سُورَةُ التَّكَاثُرِ",
+        surahNum: 102,
+        category: "Makkiyah",
+        ayahLabel: "8 Ayat",
+        ages: ["5", "6"],
+        ageBadge: "5 & 6 Tahun",
+        months: "Julai",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ",
+          "حَتَّىٰ زُرۡتُمُ ٱلۡمَقَابِرَ",
+          "كَلَّا سَوۡفَ تَعۡلَمُونَ",
+          "ثُمَّ كَلَّا سَوۡفَ تَعۡلَمُونَ",
+          "كَلَّا لَوۡ تَعۡلَمُونَ عِلۡمَ ٱلۡيَقِينِ",
+          "لَتَرَوُنَّ ٱلۡجَحِيمَ",
+          "ثُمَّ لَتَرَوُنَّهَا عَيۡنَ ٱلۡيَقِينِ",
+          "ثُمَّ لَتُسۡـَٔلُنَّ يَوۡمَئِذٍ عَنِ ٱلنَّعِيمِ"
+        ]
+      },
+      {
+        title: "Surah Al-Zalzalah",
+        arabicTitle: "سُورَةُ الزَّلْزَلَةِ",
+        surahNum: 99,
+        category: "Madaniyah",
+        ayahLabel: "8 Ayat",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "April",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "إِذَا زُلۡزِلَتِ ٱلۡأَرۡضُ زِلۡزَالَهَا",
+          "وَأَخۡرَجَتِ ٱلۡأَرۡضُ أَثۡقَالَهَا",
+          "وَقَالَ ٱلۡإِنسَٰنُ مَا لَهَا",
+          "يَوۡمَئِذٖ تُحَدِّثُ أَخۡبَارَهَا",
+          "بِأَنَّ رَبَّكَ أَوۡحَىٰ لَهَا",
+          "يَوۡمَئِذٖ يَصۡدُرُ ٱلنَّاسُ أَشۡتَاتٗا لِّيُرَوۡاْ أَعۡمَٰلَهُمۡ",
+          "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+          "وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ"
+        ]
+      },
+      {
+        title: "Surah Al-Qadr",
+        arabicTitle: "سُورَةُ الْقَدْرِ",
+        surahNum: 97,
+        category: "Makkiyah",
+        ayahLabel: "5 Ayat",
+        ages: ["5", "6"],
+        ageBadge: "5 & 6 Tahun",
+        months: "Feb",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةِ ٱلۡقَدۡرِ",
+          "وَمَآ أَدۡرَىٰكَ مَا لَيۡلَةُ ٱلۡقَدۡرِ",
+          "لَيۡلَةُ ٱلۡقَدۡرِ خَيۡرٞ مِّنۡ أَلۡفِ شَهۡرٖ",
+          "تَنَزَّلُ ٱلۡمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذۡنِ رَبِّهِم مِّن كُلِّ أَمۡرٖ",
+          "سَلَٰمٌ هِيَ حَتَّىٰ مَطۡلَعِ ٱلۡفَجۡرِ"
+        ]
+      },
+      {
+        title: "Surah Al-Alaq",
+        arabicTitle: "سُورَةُ الْعَلَقِ",
+        surahNum: 96,
+        category: "Makkiyah",
+        ayahLabel: "19 Ayat",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Mei",
+        startAyah: 1,
+        showBasmalah: true,
+        note: "Ayat ke-19 merupakan ayat sajdah (۩) — disunatkan sujud tilawah apabila membaca atau mendengarnya.",
+        verses: [
+          "ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ",
+          "خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ",
+          "ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ",
+          "ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ",
+          "عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ",
+          "كَلَّآ إِنَّ ٱلۡإِنسَٰنَ لَيَطۡغَىٰٓ",
+          "أَن رَّءَاهُ ٱسۡتَغۡنَىٰٓ",
+          "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجۡعَىٰٓ",
+          "أَرَءَيۡتَ ٱلَّذِي يَنۡهَىٰ",
+          "عَبۡدًا إِذَا صَلَّىٰٓ",
+          "أَرَءَيۡتَ إِن كَانَ عَلَى ٱلۡهُدَىٰٓ",
+          "أَوۡ أَمَرَ بِٱلتَّقۡوَىٰٓ",
+          "أَرَءَيۡتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+          "أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+          "كَلَّا لَئِن لَّمۡ يَنتَهِ لَنَسۡفَعَۢا بِٱلنَّاصِيَةِ",
+          "نَاصِيَةٖ كَٰذِبَةٍ خَاطِئَةٖ",
+          "فَلۡيَدۡعُ نَادِيَهُۥ",
+          "سَنَدۡعُ ٱلزَّبَانِيَةَ",
+          "كَلَّا لَا تُطِعۡهُ وَٱسۡجُدۡۤ وَٱقۡتَرِب۩"
+        ]
+      },
+      {
+        title: "Surah At-Tin",
+        arabicTitle: "سُورَةُ التِّينِ",
+        surahNum: 95,
+        category: "Makkiyah",
+        ayahLabel: "8 Ayat",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Jun",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "وَٱلتِّينِ وَٱلزَّيۡتُونِ",
+          "وَطُورِ سِينِينَ",
+          "وَهَٰذَا ٱلۡبَلَدِ ٱلۡأَمِينِ",
+          "لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ",
+          "ثُمَّ رَدَدۡنَٰهُ أَسۡفَلَ سَٰفِلِينَ",
+          "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ فَلَهُمۡ أَجۡرٌ غَيۡرُ مَمۡنُونٖ",
+          "فَمَا يُكَذِّبُكَ بَعۡدُ بِٱلدِّينِ",
+          "أَلَيۡسَ ٱللَّهُ بِأَحۡكَمِ ٱلۡحَٰكِمِينَ"
+        ]
+      },
+      {
+        title: "Surah As-Syams",
+        arabicTitle: "سُورَةُ الشَّمْسِ",
+        surahNum: 91,
+        category: "Makkiyah",
+        ayahLabel: "15 Ayat",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Okt",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "وَٱلشَّمۡسِ وَضُحَىٰهَا",
+          "وَٱلۡقَمَرِ إِذَا تَلَىٰهَا",
+          "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا",
+          "وَٱلَّيۡلِ إِذَا يَغۡشَىٰهَا",
+          "وَٱلسَّمَآءِ وَمَا بَنَىٰهَا",
+          "وَٱلۡأَرۡضِ وَمَا طَحَىٰهَا",
+          "وَنَفۡسٖ وَمَا سَوَّىٰهَا",
+          "فَأَلۡهَمَهَا فُجُورَهَا وَتَقۡوَىٰهَا",
+          "قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا",
+          "وَقَدۡ خَابَ مَن دَسَّىٰهَا",
+          "كَذَّبَتۡ ثَمُودُ بِطَغۡوَىٰهَآ",
+          "إِذِ ٱنۢبَعَثَ أَشۡقَىٰهَا",
+          "فَقَالَ لَهُمۡ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقۡيَٰهَا",
+          "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمۡدَمَ عَلَيۡهِمۡ رَبُّهُم بِذَنۢبِهِمۡ فَسَوَّىٰهَا",
+          "وَلَا يَخَافُ عُقۡبَٰهَا"
+        ]
+      },
+      {
+        title: "Surah Al-Mulk",
+        arabicTitle: "سُورَةُ الْمُلْكِ",
+        surahNum: 67,
+        category: "Makkiyah",
+        ayahLabel: "30 Ayat",
+        ages: ["5", "6"],
+        ageBadge: "5 & 6 Tahun",
+        months: "Sept – Nov",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "تَبَٰرَكَ ٱلَّذِي بِيَدِهِ ٱلۡمُلۡكُ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+          "ٱلَّذِي خَلَقَ ٱلۡمَوۡتَ وَٱلۡحَيَوٰةَ لِيَبۡلُوَكُمۡ أَيُّكُمۡ أَحۡسَنُ عَمَلٗاۚ وَهُوَ ٱلۡعَزِيزُ ٱلۡغَفُورُ",
+          "ٱلَّذِي خَلَقَ سَبۡعَ سَمَٰوَٰتٖ طِبَاقٗاۖ مَّا تَرَىٰ فِي خَلۡقِ ٱلرَّحۡمَٰنِ مِن تَفَٰوُتٖۖ فَٱرۡجِعِ ٱلۡبَصَرَ هَلۡ تَرَىٰ مِن فُطُورٖ",
+          "ثُمَّ ٱرۡجِعِ ٱلۡبَصَرَ كَرَّتَيۡنِ يَنقَلِبۡ إِلَيۡكَ ٱلۡبَصَرُ خَاسِئٗا وَهُوَ حَسِيرٞ",
+          "وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ وَأَعۡتَدۡنَا لَهُمۡ عَذَابَ ٱلسَّعِيرِ",
+          "وَلِلَّذِينَ كَفَرُواْ بِرَبِّهِمۡ عَذَابُ جَهَنَّمَۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+          "إِذَآ أُلۡقُواْ فِيهَا سَمِعُواْ لَهَا شَهِيقٗا وَهِيَ تَفُورُ",
+          "تَكَادُ تَمَيَّزُ مِنَ ٱلۡغَيۡظِۖ كُلَّمَآ أُلۡقِيَ فِيهَا فَوۡجٞ سَأَلَهُمۡ خَزَنَتُهَآ أَلَمۡ يَأۡتِكُمۡ نَذِيرٞ",
+          "قَالُواْ بَلَىٰ قَدۡ جَآءَنَا نَذِيرٞ فَكَذَّبۡنَا وَقُلۡنَا مَا نَزَّلَ ٱللَّهُ مِن شَيۡءٍ إِنۡ أَنتُمۡ إِلَّا فِي ضَلَٰلٖ كَبِيرٖ",
+          "وَقَالُواْ لَوۡ كُنَّا نَسۡمَعُ أَوۡ نَعۡقِلُ مَا كُنَّا فِيٓ أَصۡحَٰبِ ٱلسَّعِيرِ",
+          "فَٱعۡتَرَفُواْ بِذَنۢبِهِمۡ فَسُحۡقٗا لِّأَصۡحَٰبِ ٱلسَّعِيرِ",
+          "إِنَّ ٱلَّذِينَ يَخۡشَوۡنَ رَبَّهُم بِٱلۡغَيۡبِ لَهُم مَّغۡفِرَةٞ وَأَجۡرٞ كَبِيرٞ",
+          "وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+          "أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+          "هُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ ذَلُولٗا فَٱمۡشُواْ فِي مَنَاكِبِهَا وَكُلُواْ مِن رِّزۡقِهِۦۖ وَإِلَيۡهِ ٱلنُّشُورُ",
+          "ءَأَمِنتُم مَّن فِي ٱلسَّمَآءِ أَن يَخۡسِفَ بِكُمُ ٱلۡأَرۡضَ فَإِذَا هِيَ تَمُورُ",
+          "أَمۡ أَمِنتُم مَّن فِي ٱلسَّمَآءِ أَن يُرۡسِلَ عَلَيۡكُمۡ حَاصِبٗاۖ فَسَتَعۡلَمُونَ كَيۡفَ نَذِيرِ",
+          "وَلَقَدۡ كَذَّبَ ٱلَّذِينَ مِن قَبۡلِهِمۡ فَكَيۡفَ كَانَ نَكِيرِ",
+          "أَوَلَمۡ يَرَوۡاْ إِلَى ٱلطَّيۡرِ فَوۡقَهُمۡ صَٰٓفَّٰتٖ وَيَقۡبِضۡنَۚ مَا يُمۡسِكُهُنَّ إِلَّا ٱلرَّحۡمَٰنُۚ إِنَّهُۥ بِكُلِّ شَيۡءِۭ بَصِيرٌ",
+          "أَمَّنۡ هَٰذَا ٱلَّذِي هُوَ جُندٞ لَّكُمۡ يَنصُرُكُم مِّن دُونِ ٱلرَّحۡمَٰنِۚ إِنِ ٱلۡكَٰفِرُونَ إِلَّا فِي غُرُورٍ",
+          "أَمَّنۡ هَٰذَا ٱلَّذِي يَرۡزُقُكُمۡ إِنۡ أَمۡسَكَ رِزۡقَهُۥۚ بَل لَّجُّواْ فِي عُتُوّٖ وَنُفُورٍ",
+          "أَفَمَن يَمۡشِي مُكِبًّا عَلَىٰ وَجۡهِهِۦٓ أَهۡدَىٰٓ أَمَّن يَمۡشِي سَوِيًّا عَلَىٰ صِرَٰطٖ مُّسۡتَقِيمٖ",
+          "قُلۡ هُوَ ٱلَّذِيٓ أَنشَأَكُمۡ وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ",
+          "قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ",
+          "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+          "قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ",
+          "فَلَمَّا رَأَوۡهُ زُلۡفَةٗ سِيٓـَٔتۡ وُجُوهُ ٱلَّذِينَ كَفَرُواْ وَقِيلَ هَٰذَا ٱلَّذِي كُنتُم بِهِۦ تَدَّعُونَ",
+          "قُلۡ أَرَءَيۡتُمۡ إِنۡ أَهۡلَكَنِيَ ٱللَّهُ وَمَن مَّعِيَ أَوۡ رَحِمَنَا فَمَن يُجِيرُ ٱلۡكَٰفِرِينَ مِنۡ عَذَابٍ أَلِيمٖ",
+          "قُلۡ هُوَ ٱلرَّحۡمَٰنُ ءَامَنَّا بِهِۦ وَعَلَيۡهِ تَوَكَّلۡنَاۖ فَسَتَعۡلَمُونَ مَنۡ هُوَ فِي ضَلَٰلٖ مُّبِينٖ",
+          "قُلۡ أَرَءَيۡتُمۡ إِنۡ أَصۡبَحَ مَآؤُكُمۡ غَوۡرٗا فَمَن يَأۡتِيكُم بِمَآءٖ مَّعِينِۭ"
+        ]
+      },
+      {
+        title: "Surah Al-Isra' (Ayat 1)",
+        arabicTitle: "سُورَةُ الْإِسْرَاءِ (١)",
+        surahNum: 17,
+        category: "Makkiyah",
+        ayahLabel: "Ayat 1",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Jan",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "سُبۡحَٰنَ ٱلَّذِيٓ أَسۡرَىٰ بِعَبۡدِهِۦ لَيۡلٗا مِّنَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ إِلَى ٱلۡمَسۡجِدِ ٱلۡأَقۡصَا ٱلَّذِي بَٰرَكۡنَا حَوۡلَهُۥ لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡبَصِيرُ"
+        ]
+      },
+      {
+        title: "Ayat Kursi",
+        arabicTitle: "آيَةُ الْكُرْسِيِّ",
+        surahNum: 2,
+        category: "Al-Baqarah",
+        ayahLabel: "Ayat 255",
+        ages: ["6"],
+        ageBadge: "6 Tahun",
+        months: "Mac",
+        startAyah: 255,
+        showBasmalah: false,
+        note: "Merupakan ayat ke-255 daripada Surah Al-Baqarah.",
+        verses: [
+          "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ"
+        ]
+      },
+      {
+        title: "Surah Taha (Ayat 1–8)",
+        arabicTitle: "سُورَةُ طه (١–٨)",
+        surahNum: 20,
+        category: "Perhimpunan",
+        ayahLabel: "Ayat 1–8",
+        ages: ["perhimpunan"],
+        ageBadge: "Perhimpunan Pagi",
+        months: "Harian",
+        startAyah: 1,
+        showBasmalah: true,
+        verses: [
+          "طه",
+          "مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ",
+          "إِلَّا تَذْكِرَةً لِّمَن يَخْشَىٰ",
+          "تَنزِيلًا مِّمَّنْ خَلَقَ الْأَرْضَ وَالسَّمَاوَاتِ الْعُلَى",
+          "الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ",
+          "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ الثَّرَىٰ",
+          "وَإِن تَجْهَرْ بِالْقَوْلِ فَإِنَّهُ يَعْلَمُ السِّرَّ وَأَخْفَى",
+          "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ لَهُ الْأَسْمَاءُ الْحُسْنَىٰ"
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. KEADAAN APLIKASI (STATE)
+    // =========================================================================
+    let currentAgeFilter = 'all';
+    let currentMonthFilter = 'all';
+    let currentSurahAgeFilter = 'all';
+    let currentSurahIndex = 0;
+    let surahFontSizePx = 28;
+    // Pilihan: Tampal URL Web App Google Apps Script di sini (berakhir dengan /exec)
+    // supaya semua guru terus tersambung tanpa perlu mengisi Tetapan Drive.
+    // JANGAN letakkan PIN Guru di dalam fail HTML ini.
+    const DEFAULT_DRIVE_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycby4tBZ4kd1wuc6ojOEFe8WGlMd_MsTbqkp6zQLuBgkHs92LUh6FbqDnoQ-mu6o6ZJjT/exec';
+    const DRIVE_URL_STORAGE_KEY = 'alfaqeh_drive_webapp_url';
+    const DRIVE_PIN_STORAGE_KEY = 'alfaqeh_drive_teacher_pin';
+    const MAX_DRIVE_UPLOAD_BYTES = 30 * 1024 * 1024; // 30 MB had selamat Base64
+
+    // Simpanan dalam memori bagi video rujukan gaya setiap surah
+    const surahVideoStore = {};
+    let driveWebAppUrl = '';
+    let drivePinCache = '';
+    let isDriveSettingsOpen = false;
+    let isSurahVideoUploading = false;
+    let isSurahVideoPanelOpen = false;
+    let isEditingSurahVideo = false;
+    let pendingDeleteSurahVideo = false;
+    let currentSurahVideoSpeed = 1;
+    let currentHadisIndex = 0;
+    let arabicFontSizePx = 28;
+    let checkedRuleNums = new Set();
+    let toastTimeout = null;
+
+    // =========================================================================
+    // 3. PENUKAR MOD PAPARAN & NOTIFIKASI SISTEM
+    // =========================================================================
+    function switchPortalTab(tabName, shouldScroll = false) {
+      document.querySelectorAll('.portal-tab-btn').forEach(btn => {
+        if (btn.dataset.tab === tabName) {
+          btn.className = 'portal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold bg-purplebrand-900 text-white shadow-xs transition';
+        } else {
+          btn.className = 'portal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/80 transition';
+        }
+      });
+
+      const secKorporat = document.getElementById('section-korporat');
+      const secSurah = document.getElementById('section-surah');
+      const secGuru = document.getElementById('section-guru');
+      const integratedBar = document.getElementById('integrated-view-bar');
+
+      if (tabName === 'all') {
+        if (secKorporat) secKorporat.classList.remove('hidden');
+        if (secSurah) secSurah.classList.remove('hidden');
+        if (secGuru) secGuru.classList.remove('hidden');
+        if (integratedBar) integratedBar.classList.remove('hidden');
+        if (shouldScroll) {
+          const targetEl = integratedBar || secKorporat;
+          if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast('Paparan Bersepadu aktif — semua bahagian dipaparkan.');
+        }
+      } else if (tabName === 'korporat') {
+        if (secKorporat) secKorporat.classList.remove('hidden');
+        if (secSurah) secSurah.classList.add('hidden');
+        if (secGuru) secGuru.classList.add('hidden');
+        if (integratedBar) integratedBar.classList.add('hidden');
+        if (shouldScroll && secKorporat) {
+          secKorporat.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast('Memaparkan bahagian Profil & Kurikulum Tadika.');
+        }
+      } else if (tabName === 'surah') {
+        if (secKorporat) secKorporat.classList.add('hidden');
+        if (secSurah) secSurah.classList.remove('hidden');
+        if (secGuru) secGuru.classList.add('hidden');
+        if (integratedBar) integratedBar.classList.add('hidden');
+        if (shouldScroll && secSurah) {
+          secSurah.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast('Memaparkan bahagian Koleksi Surah.');
+        }
+      } else if (tabName === 'guru') {
+        if (secKorporat) secKorporat.classList.add('hidden');
+        if (secSurah) secSurah.classList.add('hidden');
+        if (secGuru) secGuru.classList.remove('hidden');
+        if (integratedBar) integratedBar.classList.add('hidden');
+        if (shouldScroll && secGuru) {
+          secGuru.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast('Memaparkan bahagian Hub & SOP Pendidik.');
+        }
+      }
+    }
+
+    function showToast(message) {
+      const box = document.getElementById('toastBox');
+      const msgEl = document.getElementById('toastMsg');
+      if (!box || !msgEl) return;
+
+      msgEl.textContent = message;
+      box.classList.remove('hidden');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3200);
+    }
+
+    // =========================================================================
+    // 4. PENUKAR JADUAL WAKTU KELAS & PENAPIS SILABUS (4, 5 & 6 TAHUN)
+    // =========================================================================
+    function switchScheduleTab(age) {
+      document.querySelectorAll('.sched-tab-btn').forEach(btn => {
+        if (btn.dataset.sched === age) {
+          btn.className = 'sched-tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-purplebrand-900 text-white shadow-xs transition';
+        } else {
+          btn.className = 'sched-tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition';
+        }
+      });
+
+      ['5-6', '4', '3'].forEach(key => {
+        const panel = document.getElementById('schedule-panel-' + key);
+        if (panel) panel.classList.toggle('hidden', key !== age);
+      });
+    }
+
+    function setAgeFilter(age) {
+      currentAgeFilter = age;
+      document.querySelectorAll('.age-btn').forEach(btn => {
+        if (btn.dataset.age === age) {
+          btn.className = 'age-btn px-3.5 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition';
+        } else {
+          btn.className = 'age-btn px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition';
+        }
+      });
+      renderSyllabus();
+    }
+
+    function setMonthFilter(monthVal) {
+      currentMonthFilter = monthVal;
+      renderSyllabus();
+    }
+
+    // Helper keselamatan untuk mengelakkan suntikan HTML pada teks dinamik / carian
+    function escapeHtml(text) {
+      return String(text ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderSyllabus() {
+      const container = document.getElementById('syllabusContainer');
+      if (!container) return;
+
+      const filtered = syllabusData.filter(item =>
+        currentMonthFilter === 'all' || item.month === currentMonthFilter
+      );
+
+      const agesToShow = currentAgeFilter === 'all' ? ['4', '5', '6'] : [currentAgeFilter];
+
+      container.innerHTML = filtered.map(item => {
+        const hufazRows = agesToShow.map(age => {
+          const surahTitle = item.hufaz[age];
+          const surahIdx = surahData.findIndex(s => s.title.toLowerCase() === surahTitle.toLowerCase());
+          const surahContent = surahIdx !== -1
+            ? `<button type="button" onclick="openSurahModal(${surahIdx})"
+                class="text-right font-semibold text-purplebrand-900 hover:text-purplebrand-700 underline decoration-purplebrand-200 underline-offset-2 transition">
+                ${escapeHtml(surahTitle)}
+              </button>`
+            : `<span class="text-slate-700 font-medium text-right">${escapeHtml(surahTitle)}</span>`;
+
+          return `
+            <div class="flex items-start justify-between gap-2 text-xs py-1 border-b border-slate-100 last:border-none">
+              <span class="font-bold text-purplebrand-900 shrink-0">${age} Tahun:</span>
+              ${surahContent}
+            </div>
+          `;
+        }).join('');
+
+        // Bina baris paparan Doa Harian mengikut peringkat umur
+        const doaRows = agesToShow.map(age => `
+          <div class="flex items-start justify-between gap-2 text-xs py-1 border-b border-slate-100 last:border-none">
+            <span class="font-bold text-yellowbrand-700 shrink-0">${age} Tahun:</span>
+            <span class="text-slate-700 font-medium text-right">${escapeHtml(item.doa[age] || '—')}</span>
+          </div>
+        `).join('');
+
+        // Bina baris paparan Nursery Rhymes dengan pautan terus ke modal lirik
+        const rhymeRows = agesToShow.map(age => {
+          const rhymesList = item.rhymes[age] || [];
+          const rhymeContent = rhymesList.length > 0
+            ? `<div class="flex flex-wrap justify-end gap-1.5">
+                ${rhymesList.map(title => {
+                  const rhymeIdx = nurseryRhymesData.findIndex(r => r.title.toLowerCase() === title.toLowerCase());
+                  return rhymeIdx !== -1
+                    ? `<button type="button" onclick="openRhymeModal(${rhymeIdx})"
+                        class="px-2 py-0.5 rounded-md bg-purplebrand-50 hover:bg-purplebrand-100 text-purplebrand-900 border border-purplebrand-200 font-semibold text-[11px] transition">
+                        ${escapeHtml(title)}
+                      </button>`
+                    : `<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-medium text-[11px]">${escapeHtml(title)}</span>`;
+                }).join('')}
+              </div>`
+            : `<span class="text-slate-400 italic text-right">Tiada lagu</span>`;
+
+          return `
+            <div class="flex items-start justify-between gap-2 text-xs py-1.5 border-b border-slate-100 last:border-none">
+              <span class="font-bold text-slate-700 shrink-0">${age} Tahun:</span>
+              ${rhymeContent}
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <article class="rounded-2xl bg-white border border-slate-200/90 shadow-xs overflow-hidden flex flex-col">
+            <div class="px-5 py-3.5 bg-purplebrand-950 text-white flex items-center justify-between">
+              <h3 class="font-serif font-bold text-lg">${item.fullMonth}</h3>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-yellow-400/20 text-yellow-300 border border-yellow-400/30">
+                ${currentAgeFilter === 'all' ? '4, 5 & 6 Tahun' : currentAgeFilter + ' Tahun'}
+              </span>
+            </div>
+
+            <div class="p-5 space-y-4 flex-1">
+              <div>
+                <div class="text-[11px] font-extrabold uppercase tracking-wider text-purplebrand-800 mb-1.5">Hufaz Cilik</div>
+                <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-200/70">${hufazRows}</div>
+              </div>
+
+              <div>
+                <div class="text-[11px] font-extrabold uppercase tracking-wider text-yellowbrand-700 mb-1.5">Doa Harian</div>
+                <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-200/70">${doaRows}</div>
+              </div>
+
+              <div>
+                <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Nursery Rhymes</div>
+                <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-200/70">${rhymeRows}</div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 5. PAPARAN 15 MIND HOOK (RUJUKAN STATIK PENDIDIK)
+    // =========================================================================
+    function renderMindHooks() {
+      const grid = document.getElementById('mindHookGrid');
+      if (!grid) return;
+
+      grid.innerHTML = mindHookData.map(item => `
+        <div class="rounded-2xl bg-white p-5 border border-slate-200/90 shadow-xs flex flex-col justify-center">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="px-2.5 py-1 rounded-md bg-purplebrand-900 text-yellow-300 font-bold text-xs tracking-wider">
+              HOOK ${String(item.id).padStart(2, '0')}
+            </span>
+          </div>
+          <h4 class="font-bold text-base text-slate-900 leading-snug">${item.text}</h4>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 6. PERHIMPUNAN PAGI: DECLARATION & SURAH TAHA (AYAT 1–8)
+    // =========================================================================
+    function renderDeclaration() {
+      const list = document.getElementById('declarationList');
+      if (!list) return;
+
+      list.innerHTML = declarationData.map((line, idx) => `
+        <li class="flex items-center gap-3 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200/70 text-sm font-semibold text-slate-800">
+          <span class="w-6 h-6 rounded-md bg-purplebrand-100 text-purplebrand-900 font-bold text-xs flex items-center justify-center shrink-0">
+            ${idx + 1}
+          </span>
+          <span>${line}</span>
+        </li>
+      `).join('');
+    }
+
+    function completeDeclarationActivity() {
+      showToast('Bacaan Declaration (Ikrar Pelajar) telah ditanda selesai.');
+    }
+
+    function changeArabicSize(delta) {
+      const el = document.getElementById('surahTahaText');
+      if (!el) return;
+      arabicFontSizePx = Math.min(44, Math.max(20, arabicFontSizePx + delta * 2));
+      el.style.fontSize = arabicFontSizePx + 'px';
+    }
+
+    // =========================================================================
+    // 7. DIREKTORI LIRIK NURSERY RHYMES & MODAL PAPARAN
+    // =========================================================================
+    function renderRhymes() {
+      const grid = document.getElementById('rhymesGrid');
+      const searchInput = document.getElementById('rhymeSearchInput');
+      if (!grid) return;
+
+      const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+
+      const filtered = nurseryRhymesData
+        .map((rhyme, originalIndex) => ({ ...rhyme, originalIndex }))
+        .filter(rhyme =>
+          !query ||
+          rhyme.title.toLowerCase().includes(query) ||
+          rhyme.category.toLowerCase().includes(query) ||
+          rhyme.lyrics.toLowerCase().includes(query)
+        );
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-2xl bg-white p-8 border border-slate-200 text-center text-sm text-slate-500">
+            Tiada lagu ditemui untuk carian “<strong>${escapeHtml(query)}</strong>”.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(rhyme => `
+        <button type="button" onclick="openRhymeModal(${rhyme.originalIndex})"
+          class="text-left rounded-2xl bg-white hover:bg-purplebrand-50/40 p-5 border border-slate-200 hover:border-purplebrand-300 shadow-xs transition flex flex-col justify-between group">
+          <div>
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-yellowbrand-100 text-yellowbrand-700 mb-2.5">
+              ${rhyme.category}
+            </span>
+            <h4 class="font-bold text-base text-slate-900 group-hover:text-purplebrand-900 transition">
+              ${rhyme.title}
+            </h4>
+            <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+              ${rhyme.lyrics.replace(/\n+/g, ' • ')}
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-purplebrand-800">
+            <span>Lihat Lirik &amp; Aksi</span>
+            <span>→</span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function openRhymeModal(index) {
+      const rhyme = nurseryRhymesData[index];
+      const modal = document.getElementById('rhymeModal');
+      if (!rhyme || !modal) return;
+
+      document.getElementById('modalRhymeTag').textContent = rhyme.category;
+      document.getElementById('modalRhymeTitle').textContent = rhyme.title;
+      document.getElementById('modalRhymeLyrics').textContent = rhyme.lyrics;
+      document.getElementById('modalRhymeActionNote').innerHTML =
+        `<strong>Panduan Pergerakan Guru:</strong> ${rhyme.action}`;
+
+      modal.classList.remove('hidden');
+    }
+
+    function openRhymeModalByTitle(title) {
+      const idx = nurseryRhymesData.findIndex(r => r.title.toLowerCase() === title.toLowerCase());
+      if (idx !== -1) {
+        openRhymeModal(idx);
+      } else {
+        showToast('Lirik untuk "' + title + '" sedang dipaparkan.');
+      }
+    }
+
+    function closeRhymeModal() {
+      const modal = document.getElementById('rhymeModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 8. 5 GOLDEN RULES INTERAKTIF
+    // =========================================================================
+    function renderRules() {
+      const list = document.getElementById('rulesList');
+      if (!list) return;
+
+      list.innerHTML = goldenRulesData.map(rule => {
+        const isChecked = checkedRuleNums.has(rule.num);
+        return `
+          <button type="button" onclick="toggleRule(${rule.num})"
+            class="w-full text-left p-3.5 rounded-xl border transition flex items-center gap-3 ${
+              isChecked
+                ? 'bg-purplebrand-50 border-purplebrand-300 text-purplebrand-950'
+                : 'bg-slate-50 hover:bg-slate-100 border-slate-200 text-slate-800'
+            }">
+            <span class="w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center shrink-0 transition ${
+              isChecked
+                ? 'bg-purplebrand-900 text-yellow-300'
+                : 'bg-white border border-slate-300 text-slate-700'
+            }">
+              ${isChecked ? '✓' : '0' + rule.num}
+            </span>
+            <span class="text-xs sm:text-sm font-semibold leading-snug">${rule.text}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleRule(num) {
+      if (checkedRuleNums.has(num)) {
+        checkedRuleNums.delete(num);
+      } else {
+        checkedRuleNums.add(num);
+        if (checkedRuleNums.size === goldenRulesData.length) {
+          showToast('Tahniah! Kesemua 5 Golden Rules telah dipatuhi.');
+        }
+      }
+      renderRules();
+    }
+
+    // =========================================================================
+    // 9. SEMBILAN (9) HADIS PILIHAN & MODAL KAD IMBAS
+    // =========================================================================
+    function renderHadis() {
+      const grid = document.getElementById('hadisGrid');
+      if (!grid) return;
+
+      grid.innerHTML = hadisData.map((h, idx) => `
+        <button type="button" onclick="openHadisFlashcard(${idx})"
+          class="text-left rounded-2xl bg-white hover:bg-purplebrand-50/40 p-5 border border-slate-200 hover:border-purplebrand-300 shadow-xs transition flex flex-col justify-between space-y-3">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-md bg-purplebrand-900 text-yellow-300 font-bold text-[11px]">
+                ${h.title}
+              </span>
+              <span class="text-[11px] font-semibold text-yellowbrand-700">${h.theme}</span>
+            </div>
+            <p dir="rtl" class="font-arabic font-bold text-xl text-purplebrand-950 text-right leading-relaxed pt-1">
+              ${h.arabic}
+            </p>
+            <p class="text-xs sm:text-sm font-medium text-slate-700 leading-relaxed">
+              “${h.text}”
+            </p>
+          </div>
+          <div class="pt-2.5 border-t border-slate-100 text-[11px] font-bold text-purplebrand-800 flex items-center justify-between">
+            <span>Buka Kad Imbas</span>
+            <span>→</span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function openHadisFlashcard(index) {
+      currentHadisIndex = (index + hadisData.length) % hadisData.length;
+      const hadis = hadisData[currentHadisIndex];
+      const modal = document.getElementById('hadisModal');
+      if (!hadis || !modal) return;
+
+      document.getElementById('hadisModalTitle').textContent = hadis.title;
+      document.getElementById('hadisModalBadge').textContent = `Kad ${currentHadisIndex + 1} daripada ${hadisData.length} • ${hadis.theme}`;
+      document.getElementById('hadisModalArabic').textContent = hadis.arabic;
+      document.getElementById('hadisModalBody').textContent = `“${hadis.text}”`;
+
+      modal.classList.remove('hidden');
+    }
+
+    function navigateHadis(step) {
+      openHadisFlashcard(currentHadisIndex + step);
+    }
+
+    function closeHadisModal() {
+      const modal = document.getElementById('hadisModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 9B. KOLEKSI SURAH HUFAZ CILIK & MODAL BACAAN
+    // =========================================================================
+    function toArabicDigits(number) {
+      const arabicNums = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+      return String(number).replace(/\d/g, digit => arabicNums[Number(digit)]);
+    }
+
+    // Kunci unik bagi setiap surah untuk memadankan video rujukan gaya
+    function getSurahKey(surah) {
+      return `${surah.surahNum}-${surah.startAyah || 1}`;
+    }
+
+    function updateSurahVideoProgressBadge() {
+      const badge = document.getElementById('surahVideoProgressBadge');
+      if (!badge) return;
+      const count = Object.keys(surahVideoStore).length;
+      badge.textContent = `Video Gaya: ${count} / ${surahData.length} dimuat naik`;
+      if (count > 0) {
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold';
+      } else {
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-purplebrand-50 border border-purplebrand-200 text-purplebrand-900 text-xs font-bold';
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // Integrasi Google Drive & Google Sheets (melalui Google Apps Script)
+    // -------------------------------------------------------------------------
+    function safeStorageGet(storage, key) {
+      try {
+        return storage.getItem(key) || '';
+      } catch (_) {
+        return '';
+      }
+    }
+
+    function safeStorageSet(storage, key, value) {
+      try {
+        if (value) storage.setItem(key, value);
+        else storage.removeItem(key);
+      } catch (_) {
+        // Abaikan jika pelayar menyekat storan tempatan
+      }
+    }
+
+    function isValidAppsScriptUrl(urlStr) {
+      const trimmed = String(urlStr || '').trim();
+      if (!trimmed) return false;
+      try {
+        const u = new URL(trimmed);
+        return u.protocol === 'https:' &&
+          (u.hostname === 'script.google.com' || u.hostname === 'script.googleusercontent.com') &&
+          /\/exec\/?$/.test(u.pathname);
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function isDriveConnected() {
+      return isValidAppsScriptUrl(driveWebAppUrl);
+    }
+
+    function getActiveDrivePin() {
+      const modalPin = document.getElementById('surahVideoPinInput');
+      const settingsPin = document.getElementById('drivePinInput');
+      const val = (modalPin && modalPin.value.trim()) ||
+        (settingsPin && settingsPin.value.trim()) ||
+        drivePinCache;
+      return String(val || '').trim();
+    }
+
+    function syncPinInputs(pinValue) {
+      const clean = String(pinValue || '').trim();
+      drivePinCache = clean;
+      const modalPin = document.getElementById('surahVideoPinInput');
+      const settingsPin = document.getElementById('drivePinInput');
+      if (modalPin && modalPin.value !== clean) modalPin.value = clean;
+      if (settingsPin && settingsPin.value !== clean) settingsPin.value = clean;
+
+      const rememberCb = document.getElementById('driveRememberPinCheckbox');
+      if (rememberCb && rememberCb.checked) {
+        safeStorageSet(localStorage, DRIVE_PIN_STORAGE_KEY, clean);
+      }
+    }
+
+    function togglePinVisibility(inputId, btn) {
+      const input = document.getElementById(inputId);
+      if (!input || !btn) return;
+      const isHidden = input.type === 'password';
+      input.type = isHidden ? 'text' : 'password';
+      btn.textContent = isHidden ? 'Sorok' : 'Lihat';
+    }
+
+    function setDriveSyncBadge(state, label) {
+      const badge = document.getElementById('driveSyncStatusBadge');
+      const refreshBtn = document.getElementById('driveRefreshBtn');
+      const disconnectBtn = document.getElementById('driveDisconnectBtn');
+      if (refreshBtn) refreshBtn.classList.toggle('hidden', !isDriveConnected());
+      if (disconnectBtn) disconnectBtn.classList.toggle('hidden', !isDriveConnected());
+      if (!badge) return;
+
+      badge.textContent = label;
+      if (state === 'connected') {
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold';
+      } else if (state === 'syncing') {
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-yellowbrand-50 border border-yellowbrand-400/50 text-yellowbrand-700 text-[11px] font-bold';
+      } else if (state === 'error') {
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-[11px] font-bold';
+      } else {
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 text-[11px] font-bold';
+      }
+    }
+
+    function showDriveSettingsFeedback(msg, isError = false) {
+      const el = document.getElementById('driveSettingsFeedback');
+      if (!el) return;
+      if (!msg) {
+        el.textContent = '';
+        el.classList.add('hidden');
+        return;
+      }
+      el.textContent = msg;
+      el.className = isError
+        ? 'p-2.5 rounded-lg bg-rose-50 border border-rose-200 text-xs font-semibold text-rose-700'
+        : 'p-2.5 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-800';
+      el.classList.remove('hidden');
+    }
+
+    function loadDriveConfig() {
+      const savedUrl = safeStorageGet(localStorage, DRIVE_URL_STORAGE_KEY);
+      driveWebAppUrl = isValidAppsScriptUrl(savedUrl)
+        ? savedUrl
+        : (isValidAppsScriptUrl(DEFAULT_DRIVE_WEB_APP_URL) ? DEFAULT_DRIVE_WEB_APP_URL.trim() : '');
+
+      const savedPin = safeStorageGet(localStorage, DRIVE_PIN_STORAGE_KEY);
+      drivePinCache = savedPin;
+
+      const urlInput = document.getElementById('driveWebAppUrlInput');
+      const pinInput = document.getElementById('drivePinInput');
+      const rememberCb = document.getElementById('driveRememberPinCheckbox');
+
+      if (urlInput) urlInput.value = driveWebAppUrl;
+      if (pinInput) pinInput.value = drivePinCache;
+      if (rememberCb) rememberCb.checked = Boolean(savedPin);
+
+      if (isDriveConnected()) {
+        setDriveSyncBadge('syncing', 'Bersambung ke Drive...');
+      } else {
+        setDriveSyncBadge('local', 'Mod Sesi Sementara');
+      }
+    }
+
+    function toggleDriveSettingsPanel(forceOpen) {
+      isDriveSettingsOpen = typeof forceOpen === 'boolean' ? forceOpen : !isDriveSettingsOpen;
+      const panel = document.getElementById('driveSettingsPanel');
+      if (panel) panel.classList.toggle('hidden', !isDriveSettingsOpen);
+      if (isDriveSettingsOpen) {
+        showDriveSettingsFeedback('');
+        const urlInput = document.getElementById('driveWebAppUrlInput');
+        if (urlInput && !urlInput.value && driveWebAppUrl) urlInput.value = driveWebAppUrl;
+      }
+    }
+
+    async function parseJsonFromAppsScriptResponse(response) {
+      const rawText = await response.text();
+      try {
+        return JSON.parse(rawText);
+      } catch (_) {
+        throw new Error('Respons bukan JSON. Pastikan tetapan Deploy Web App diset kepada "Who has access: Anyone" dan URL berakhir dengan /exec.');
+      }
+    }
+
+    async function saveDriveSettings() {
+      const urlInput = document.getElementById('driveWebAppUrlInput');
+      const pinInput = document.getElementById('drivePinInput');
+      const rememberCb = document.getElementById('driveRememberPinCheckbox');
+      const saveBtn = document.getElementById('driveSaveConfigBtn');
+      if (!urlInput) return;
+
+      const candidateUrl = urlInput.value.trim();
+      if (!isValidAppsScriptUrl(candidateUrl)) {
+        showDriveSettingsFeedback('URL tidak sah. Gunakan URL Web App Google Apps Script (https://script.google.com/macros/s/.../exec).', true);
+        return;
+      }
+
+      if (saveBtn) {
+        saveBtn.disabled = true;
+        saveBtn.textContent = 'Menguji...';
+      }
+      showDriveSettingsFeedback('Menguji sambungan ke Google Apps Script...');
+
+      try {
+        const pingUrl = candidateUrl + (candidateUrl.includes('?') ? '&' : '?') + 'action=ping&t=' + Date.now();
+        const res = await fetch(pingUrl, { method: 'GET', redirect: 'follow' });
+        const data = await parseJsonFromAppsScriptResponse(res);
+
+        if (!data || !data.ok) {
+          throw new Error((data && data.error) || 'Gagal mengesahkan sambungan Web App.');
+        }
+
+        driveWebAppUrl = candidateUrl;
+        safeStorageSet(localStorage, DRIVE_URL_STORAGE_KEY, driveWebAppUrl);
+
+        const pinVal = pinInput ? pinInput.value.trim() : '';
+        drivePinCache = pinVal;
+        if (rememberCb && rememberCb.checked) {
+          safeStorageSet(localStorage, DRIVE_PIN_STORAGE_KEY, pinVal);
+        } else {
+          safeStorageSet(localStorage, DRIVE_PIN_STORAGE_KEY, '');
+        }
+        syncPinInputs(pinVal);
+
+        setDriveSyncBadge('connected', `Drive & Sheets Aktif`);
+        showDriveSettingsFeedback(`Berjaya! Folder "${data.folderName || 'Drive'}" disambungkan (${data.count || 0} rekod video).`);
+        showToast('Sambungan Google Drive & Sheets berjaya disimpan.');
+
+        await fetchSurahVideosFromDrive(true);
+        renderSurahVideoPanel();
+      } catch (err) {
+        console.error('Ralat sambungan Google Apps Script:', err);
+        showDriveSettingsFeedback(err.message || 'Gagal berhubung dengan Google Apps Script.', true);
+        if (!isDriveConnected()) setDriveSyncBadge('local', 'Mod Sesi Sementara');
+        else setDriveSyncBadge('error', 'Ralat Sambungan Drive');
+      } finally {
+        if (saveBtn) {
+          saveBtn.disabled = false;
+          saveBtn.textContent = 'Simpan & Uji';
+        }
+      }
+    }
+
+    function disconnectDriveSettings() {
+      driveWebAppUrl = '';
+      drivePinCache = '';
+      safeStorageSet(localStorage, DRIVE_URL_STORAGE_KEY, '');
+      safeStorageSet(localStorage, DRIVE_PIN_STORAGE_KEY, '');
+
+      const urlInput = document.getElementById('driveWebAppUrlInput');
+      const pinInput = document.getElementById('drivePinInput');
+      const modalPin = document.getElementById('surahVideoPinInput');
+      const rememberCb = document.getElementById('driveRememberPinCheckbox');
+      if (urlInput) urlInput.value = '';
+      if (pinInput) pinInput.value = '';
+      if (modalPin) modalPin.value = '';
+      if (rememberCb) rememberCb.checked = false;
+
+      setDriveSyncBadge('local', 'Mod Sesi Sementara');
+      showDriveSettingsFeedback('Sambungan Google Drive telah diputuskan. Portal kembali kepada mod sesi sementara.');
+      renderSurahVideoPanel();
+      showToast('Sambungan Google Drive diputuskan.');
+    }
+
+    async function fetchSurahVideosFromDrive(isSilent = false) {
+      if (!isDriveConnected()) return;
+      setDriveSyncBadge('syncing', 'Menyegerak Sheets...');
+
+      try {
+        const listUrl = driveWebAppUrl + (driveWebAppUrl.includes('?') ? '&' : '?') + 'action=list&t=' + Date.now();
+        const res = await fetch(listUrl, { method: 'GET', redirect: 'follow' });
+        const data = await parseJsonFromAppsScriptResponse(res);
+
+        if (!data || !data.ok) {
+          throw new Error((data && data.error) || 'Gagal memuat senarai video daripada Google Sheets.');
+        }
+
+        // Lepaskan sebarang blob URL sementara sebelum menggantikan dengan data Sheets
+        Object.keys(surahVideoStore).forEach(k => {
+          revokeSurahVideoBlob(surahVideoStore[k]);
+          delete surahVideoStore[k];
+        });
+
+        const remoteVideos = data.videos && typeof data.videos === 'object' ? data.videos : {};
+        Object.keys(remoteVideos).forEach(key => {
+          const v = remoteVideos[key];
+          if (!v || typeof v.playUrl !== 'string') return;
+          if (!/^https?:\/\//i.test(v.playUrl)) return;
+          surahVideoStore[key] = {
+            sourceType: v.sourceType || 'direct',
+            playUrl: v.playUrl,
+            originalUrl: (v.originalUrl && /^https?:\/\//i.test(v.originalUrl)) ? v.originalUrl : v.playUrl,
+            name: v.name || 'Video Gaya Surah',
+            sizeLabel: v.sizeLabel || '',
+            note: v.note || ''
+          };
+        });
+
+        updateSurahVideoProgressBadge();
+        renderSurahs();
+        renderSurahVideoPanel();
+        setDriveSyncBadge('connected', 'Drive & Sheets Aktif');
+
+        if (!isSilent) {
+          showToast(`Berjaya menyegerakkan ${Object.keys(surahVideoStore).length} video daripada Google Sheets.`);
+        }
+      } catch (err) {
+        console.error('Ralat menyegerak Google Sheets:', err);
+        setDriveSyncBadge('error', 'Ralat Segerak Drive');
+        if (!isSilent) {
+          showToast(err.message || 'Gagal menyegerakkan data dengan Google Sheets.');
+        }
+      }
+    }
+
+    async function postToDriveAppsScript(payload, timeoutMs = 300000) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+
+      try {
+        // Guna text/plain supaya pelayar tidak menghantar CORS preflight OPTIONS
+        const res = await fetch(driveWebAppUrl, {
+          method: 'POST',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload),
+          signal: controller.signal
+        });
+        return await parseJsonFromAppsScriptResponse(res);
+      } catch (err) {
+        if (err && err.name === 'AbortError') {
+          throw new Error('Masa muat naik tamat (internet terlalu perlahan atau fail terlalu besar).');
+        }
+        throw err;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    function fileToBase64Data(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const result = String(reader.result || '');
+          const commaIdx = result.indexOf(',');
+          resolve(commaIdx !== -1 ? result.slice(commaIdx + 1) : result);
+        };
+        reader.onerror = () => reject(new Error('Gagal membaca fail video dari peranti.'));
+        reader.onabort = () => reject(new Error('Pembacaan fail dibatalkan.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function setSurahVideoUploadingState(busy, message = '') {
+      isSurahVideoUploading = busy;
+      const progressBox = document.getElementById('surahVideoUploadProgress');
+      const progressText = document.getElementById('surahVideoUploadProgressText');
+      if (progressBox) progressBox.classList.toggle('hidden', !busy);
+      if (progressText && message) progressText.textContent = message;
+
+      const fileLabel = document.getElementById('surahVideoFileLabel');
+      if (fileLabel) {
+        fileLabel.classList.toggle('opacity-60', busy);
+        fileLabel.classList.toggle('pointer-events-none', busy);
+      }
+
+      [
+        'surahVideoFileInput',
+        'surahVideoSaveUrlBtn',
+        'surahVideoSaveNoteBtn',
+        'surahVideoCancelEditBtn',
+        'surahVideoConfirmDeleteBtn',
+        'surahVideoUrlInput',
+        'surahVideoNoteInput',
+        'surahVideoPinInput',
+        'surahVideoDeletePinInput'
+      ].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = busy;
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // Fungsi Pembantu Pemain & Borang Video Gaya Surah
+    // -------------------------------------------------------------------------
+    function formatFileSize(bytes) {
+      if (!Number.isFinite(bytes) || bytes <= 0) return '';
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return Math.round(bytes / 1024) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+    }
+
+    function revokeSurahVideoBlob(entry) {
+      if (entry && entry.sourceType === 'file' && entry.playUrl && entry.playUrl.startsWith('blob:')) {
+        try {
+          URL.revokeObjectURL(entry.playUrl);
+        } catch (_) {
+          // Abaikan jika URL blob sudah dilepaskan
+        }
+      }
+    }
+
+    function parseVideoUrl(rawUrl) {
+      const trimmed = String(rawUrl || '').trim();
+      if (!trimmed) return null;
+
+      let parsedUrl;
+      try {
+        parsedUrl = new URL(trimmed);
+      } catch (_) {
+        return null;
+      }
+
+      if (parsedUrl.protocol !== 'https:' && parsedUrl.protocol !== 'http:') {
+        return null;
+      }
+
+      const host = parsedUrl.hostname.toLowerCase();
+
+      // Sokongan pautan YouTube (youtu.be, watch, shorts, live & embed)
+      let youtubeId = '';
+      if (host === 'youtu.be') {
+        youtubeId = parsedUrl.pathname.replace(/^\/+/, '').split('/')[0];
+      } else if (host.endsWith('youtube.com') || host.endsWith('youtube-nocookie.com')) {
+        if (parsedUrl.pathname === '/watch') {
+          youtubeId = parsedUrl.searchParams.get('v') || '';
+        } else {
+          const match = parsedUrl.pathname.match(/^\/(?:embed|shorts|live)\/([a-zA-Z0-9_-]+)/);
+          if (match) youtubeId = match[1];
+        }
+      }
+      if (youtubeId && /^[a-zA-Z0-9_-]{6,20}$/.test(youtubeId)) {
+        return {
+          type: 'youtube',
+          embedUrl: `https://www.youtube.com/embed/${youtubeId}`,
+          originalUrl: parsedUrl.href,
+          sourceLabel: 'Video YouTube'
+        };
+      }
+
+      // Sokongan pautan Google Drive (/file/d/ID/... atau ?id=ID)
+      if (host === 'drive.google.com') {
+        let fileId = '';
+        const driveMatch = parsedUrl.pathname.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+        if (driveMatch) {
+          fileId = driveMatch[1];
+        } else {
+          fileId = parsedUrl.searchParams.get('id') || '';
+        }
+        if (fileId && /^[a-zA-Z0-9_-]{10,}$/.test(fileId)) {
+          return {
+            type: 'gdrive',
+            embedUrl: `https://drive.google.com/file/d/${fileId}/preview`,
+            originalUrl: parsedUrl.href,
+            sourceLabel: 'Video Google Drive'
+          };
+        }
+      }
+
+      // URL video terus (MP4, WebM, MOV, dll.)
+      return {
+        type: 'direct',
+        embedUrl: parsedUrl.href,
+        originalUrl: parsedUrl.href,
+        sourceLabel: 'Pautan Video Langsung'
+      };
+    }
+
+    function showSurahVideoFormError(msg) {
+      const el = document.getElementById('surahVideoFormError');
+      if (!el) return;
+      if (!msg) {
+        el.textContent = '';
+        el.classList.add('hidden');
+        return;
+      }
+      el.textContent = msg;
+      el.classList.remove('hidden');
+    }
+
+    function stopActiveSurahVideo() {
+      const videoEl = document.getElementById('surahVideoElement');
+      const iframeEl = document.getElementById('surahVideoIframe');
+      if (videoEl) {
+        try {
+          videoEl.pause();
+        } catch (_) {}
+        if (videoEl.getAttribute('src')) {
+          videoEl.removeAttribute('src');
+          videoEl.load();
+        }
+      }
+      if (iframeEl && iframeEl.getAttribute('src')) {
+        iframeEl.removeAttribute('src');
+      }
+    }
+
+    function setSurahVideoSpeed(rate) {
+      const numericRate = Number(rate);
+      currentSurahVideoSpeed = Number.isFinite(numericRate) && numericRate > 0 ? numericRate : 1;
+      const videoEl = document.getElementById('surahVideoElement');
+      if (videoEl) {
+        videoEl.playbackRate = currentSurahVideoSpeed;
+      }
+      document.querySelectorAll('.surah-speed-btn').forEach(btn => {
+        const isActive = Number(btn.dataset.speed) === currentSurahVideoSpeed;
+        btn.className = isActive
+          ? 'surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-bold bg-purplebrand-900 text-white transition'
+          : 'surah-speed-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-600 hover:bg-white transition';
+      });
+    }
+
+    function toggleSurahVideoPanel(forceOpen) {
+      if (isSurahVideoUploading) {
+        showToast('Sila tunggu muat naik ke Google Drive selesai dahulu.');
+        return;
+      }
+      isSurahVideoPanelOpen = typeof forceOpen === 'boolean' ? forceOpen : !isSurahVideoPanelOpen;
+      if (!isSurahVideoPanelOpen) {
+        isEditingSurahVideo = false;
+        pendingDeleteSurahVideo = false;
+      }
+      renderSurahVideoPanel();
+    }
+
+    function handleSurahVideoPlaybackError() {
+      const videoEl = document.getElementById('surahVideoElement');
+      const errBox = document.getElementById('surahVideoErrorBox');
+      if (!videoEl || videoEl.classList.contains('hidden')) return;
+      if (!videoEl.getAttribute('src')) return;
+      if (errBox) errBox.classList.remove('hidden');
+      showToast('Fail/pautan video tidak dapat dimainkan oleh pelayar ini.');
+    }
+
+    function renderSurahVideoPanel() {
+      const surah = surahData[currentSurahIndex];
+      if (!surah) return;
+
+      const key = getSurahKey(surah);
+      const videoEntry = surahVideoStore[key] || null;
+      const panel = document.getElementById('surahVideoPanel');
+      const toggleBtn = document.getElementById('surahVideoToggleBtn');
+      const sourceBadge = document.getElementById('surahVideoSourceBadge');
+      const playerWrap = document.getElementById('surahVideoPlayerWrap');
+      const formWrap = document.getElementById('surahVideoFormWrap');
+      const videoEl = document.getElementById('surahVideoElement');
+      const iframeEl = document.getElementById('surahVideoIframe');
+      const errBox = document.getElementById('surahVideoErrorBox');
+      const noteDisplay = document.getElementById('surahVideoNoteDisplay');
+      const metaLabel = document.getElementById('surahVideoMetaLabel');
+      const openLink = document.getElementById('surahVideoOpenLink');
+      const speedGroup = document.getElementById('surahVideoSpeedGroup');
+      const removeBtn = document.getElementById('surahVideoRemoveBtn');
+      const confirmWrap = document.getElementById('surahVideoDeleteConfirmWrap');
+      const deletePinInput = document.getElementById('surahVideoDeletePinInput');
+      const cancelEditBtn = document.getElementById('surahVideoCancelEditBtn');
+      const saveNoteBtn = document.getElementById('surahVideoSaveNoteBtn');
+      const noteCol = document.getElementById('surahVideoNoteCol');
+      const pinWrap = document.getElementById('surahVideoFormPinWrap');
+      const uploadTitle = document.getElementById('surahVideoUploadTitle');
+      const uploadSub = document.getElementById('surahVideoUploadSub');
+      const storageHint = document.getElementById('surahVideoStorageHint');
+
+      if (!panel) return;
+
+      const connected = isDriveConnected();
+      if (uploadTitle) {
+        uploadTitle.textContent = connected ? 'Auto Muat Naik ke Google Drive' : 'Muat Naik Fail Video';
+      }
+      if (uploadSub) {
+        uploadSub.textContent = connected
+          ? 'MP4, WebM atau MOV (maks. 30 MB)'
+          : 'MP4, WebM atau MOV dari peranti';
+      }
+      if (noteCol) {
+        noteCol.className = connected ? 'sm:col-span-8' : 'sm:col-span-12';
+      }
+      if (pinWrap) {
+        pinWrap.classList.toggle('hidden', !connected);
+      }
+      if (storageHint) {
+        storageHint.innerHTML = connected
+          ? 'Tersambung ke <strong>Google Drive &amp; Sheets</strong>: Fail ≤ 30 MB dimuat naik terus ke Drive. Untuk video &gt; 30 MB, muat naik guna aplikasi Google Drive dan tampal pautannya di atas.'
+          : 'Nota: Fail video peranti hanya disimpan sementara dalam sesi ini (akan hilang bila halaman dimuat semula). Gunakan <strong>Tetapan Drive</strong> di atas untuk simpanan kekal.';
+      }
+
+      // Kemas kini butang togol pada bar atas modal
+      if (toggleBtn) {
+        if (videoEntry) {
+          toggleBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold shadow-2xs transition';
+          toggleBtn.textContent = isSurahVideoPanelOpen ? '✓ Video Gaya (Tutup)' : '✓ Video Gaya';
+        } else {
+          toggleBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-purplebrand-50 text-purplebrand-900 border border-purplebrand-200 text-xs font-bold shadow-2xs transition';
+          toggleBtn.textContent = isSurahVideoPanelOpen ? 'Tutup Video Gaya' : '+ Video Gaya';
+        }
+      }
+
+      panel.classList.toggle('hidden', !isSurahVideoPanelOpen);
+      if (!isSurahVideoPanelOpen) {
+        stopActiveSurahVideo();
+        return;
+      }
+
+      showSurahVideoFormError('');
+      if (errBox) errBox.classList.add('hidden');
+
+      const showPlayer = Boolean(videoEntry && !isEditingSurahVideo);
+      if (playerWrap) playerWrap.classList.toggle('hidden', !showPlayer);
+      if (formWrap) formWrap.classList.toggle('hidden', showPlayer);
+
+      if (sourceBadge) {
+        if (!videoEntry) {
+          sourceBadge.textContent = connected ? 'Sedia simpan ke Drive & Sheets' : 'Belum ada video dimuat naik';
+        } else if (videoEntry.sourceType === 'file') {
+          sourceBadge.textContent = 'Fail Peranti (Sesi Semasa)';
+        } else if (videoEntry.sourceType === 'youtube') {
+          sourceBadge.textContent = connected ? 'YouTube (Sheets)' : 'YouTube';
+        } else if (videoEntry.sourceType === 'gdrive') {
+          sourceBadge.textContent = connected ? 'Google Drive (Kekal)' : 'Google Drive';
+        } else {
+          sourceBadge.textContent = connected ? 'Pautan Video (Sheets)' : 'Pautan Video';
+        }
+      }
+
+      if (showPlayer && videoEntry) {
+        const isNativeVideo = videoEntry.sourceType === 'file' || videoEntry.sourceType === 'direct';
+
+        if (isNativeVideo) {
+          if (iframeEl) {
+            iframeEl.classList.add('hidden');
+            iframeEl.removeAttribute('src');
+          }
+          if (videoEl) {
+            videoEl.classList.remove('hidden');
+            if (videoEl.getAttribute('src') !== videoEntry.playUrl) {
+              videoEl.src = videoEntry.playUrl;
+              videoEl.playbackRate = currentSurahVideoSpeed;
+            }
+          }
+          if (speedGroup) speedGroup.classList.remove('hidden');
+          setSurahVideoSpeed(currentSurahVideoSpeed);
+        } else {
+          if (videoEl) {
+            videoEl.pause();
+            videoEl.removeAttribute('src');
+            videoEl.load();
+            videoEl.classList.add('hidden');
+          }
+          if (iframeEl) {
+            iframeEl.classList.remove('hidden');
+            if (iframeEl.getAttribute('src') !== videoEntry.playUrl) {
+              iframeEl.src = videoEntry.playUrl;
+            }
+          }
+          if (speedGroup) speedGroup.classList.add('hidden');
+        }
+
+        if (metaLabel) {
+          metaLabel.textContent = videoEntry.sizeLabel
+            ? `${videoEntry.name} (${videoEntry.sizeLabel})`
+            : videoEntry.name;
+        }
+
+        if (openLink) {
+          if (videoEntry.originalUrl) {
+            openLink.href = videoEntry.originalUrl;
+            openLink.classList.remove('hidden');
+          } else {
+            openLink.classList.add('hidden');
+          }
+        }
+
+        if (noteDisplay) {
+          if (videoEntry.note) {
+            noteDisplay.innerHTML = `<strong>Nota Gaya Guru:</strong> ${escapeHtml(videoEntry.note)}`;
+            noteDisplay.classList.remove('hidden');
+          } else {
+            noteDisplay.classList.add('hidden');
+          }
+        }
+
+        if (removeBtn) removeBtn.classList.toggle('hidden', pendingDeleteSurahVideo);
+        if (confirmWrap) confirmWrap.classList.toggle('hidden', !pendingDeleteSurahVideo);
+        if (deletePinInput) {
+          const needDeletePin = pendingDeleteSurahVideo && connected && !getActiveDrivePin();
+          deletePinInput.classList.toggle('hidden', !needDeletePin);
+        }
+      } else {
+        stopActiveSurahVideo();
+        const hasExisting = Boolean(videoEntry);
+        if (cancelEditBtn) cancelEditBtn.classList.toggle('hidden', !hasExisting);
+        if (saveNoteBtn) saveNoteBtn.classList.toggle('hidden', !hasExisting);
+      }
+    }
+    async function handleSurahVideoFileUpload(event) {
+      const input = event.target;
+      const file = input && input.files ? input.files[0] : null;
+      if (!file) return;
+
+      const surah = surahData[currentSurahIndex];
+      if (!surah) return;
+
+      const isVideoMime = file.type && file.type.startsWith('video/');
+      const isVideoExt = /\.(mp4|webm|mov|m4v|ogg|ogv|mkv)$/i.test(file.name);
+      if (!isVideoMime && !isVideoExt) {
+        showSurahVideoFormError('Sila pilih fail video yang sah (contoh: MP4, WebM atau MOV).');
+        input.value = '';
+        return;
+      }
+
+      const key = getSurahKey(surah);
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      const note = noteInput ? noteInput.value.trim() : '';
+
+      // Mod Auto Muat Naik ke Google Drive + Rekod Google Sheets
+      if (isDriveConnected()) {
+        if (file.size > MAX_DRIVE_UPLOAD_BYTES) {
+          showSurahVideoFormError(`Saiz fail ${formatFileSize(file.size)} melebihi had selamat 30 MB. Sila mampatkan video atau muat naik guna aplikasi Google Drive dan tampal pautannya.`);
+          input.value = '';
+          return;
+        }
+
+        const pin = getActiveDrivePin();
+        if (!pin) {
+          showSurahVideoFormError('Sila masukkan PIN Guru terlebih dahulu sebelum memuat naik ke Google Drive.');
+          const pinEl = document.getElementById('surahVideoPinInput');
+          if (pinEl) pinEl.focus();
+          input.value = '';
+          return;
+        }
+
+        showSurahVideoFormError('');
+        setSurahVideoUploadingState(true, `Sedang memuat naik "${file.name}" (${formatFileSize(file.size)}) ke Google Drive... Sila tunggu & jangan tutup halaman.`);
+
+        try {
+          const base64Data = await fileToBase64Data(file);
+          const result = await postToDriveAppsScript({
+            action: 'upload',
+            pin,
+            surahKey: key,
+            surahTitle: surah.title,
+            fileName: file.name,
+            mimeType: file.type || 'video/mp4',
+            sizeLabel: formatFileSize(file.size),
+            note,
+            base64Data
+          });
+
+          if (!result || !result.ok) {
+            if (result && result.errorCode === 'INVALID_PIN') {
+              const pinEl = document.getElementById('surahVideoPinInput');
+              if (pinEl) pinEl.focus();
+            }
+            throw new Error((result && result.error) || 'Gagal memuat naik video ke Google Drive.');
+          }
+
+          syncPinInputs(pin);
+          const existing = surahVideoStore[key];
+          revokeSurahVideoBlob(existing);
+          surahVideoStore[key] = result.video;
+
+          isEditingSurahVideo = false;
+          pendingDeleteSurahVideo = false;
+          isSurahVideoPanelOpen = true;
+          updateSurahVideoProgressBadge();
+          renderSurahs();
+          renderSurahVideoPanel();
+          setDriveSyncBadge('connected', 'Drive & Sheets Aktif');
+
+          if (result.warning) {
+            showToast(result.warning);
+          } else {
+            showToast(`Video gaya bagi ${surah.title} berjaya disimpan ke Google Drive & Sheets.`);
+          }
+        } catch (err) {
+          console.error('Ralat auto muat naik ke Drive:', err);
+          showSurahVideoFormError(err.message || 'Gagal memuat naik video ke Google Drive.');
+          showToast('Muat naik ke Google Drive gagal.');
+        } finally {
+          setSurahVideoUploadingState(false);
+          input.value = '';
+        }
+        return;
+      }
+
+      // Mod Sesi Sementara (jika belum disambungkan ke Google Drive)
+      try {
+        const existing = surahVideoStore[key];
+        revokeSurahVideoBlob(existing);
+
+        const blobUrl = URL.createObjectURL(file);
+
+        surahVideoStore[key] = {
+          sourceType: 'file',
+          playUrl: blobUrl,
+          originalUrl: '',
+          name: file.name,
+          sizeLabel: formatFileSize(file.size),
+          note
+        };
+
+        input.value = '';
+        isEditingSurahVideo = false;
+        pendingDeleteSurahVideo = false;
+        isSurahVideoPanelOpen = true;
+
+        updateSurahVideoProgressBadge();
+        renderSurahs();
+        renderSurahVideoPanel();
+        showToast(`Video gaya bagi ${surah.title} dimuat naik untuk sesi semasa sahaja.`);
+      } catch (err) {
+        console.error('Ralat memuat naik video gaya surah:', err);
+        showSurahVideoFormError('Maaf, gagal memproses fail video tersebut.');
+        input.value = '';
+      }
+    }
+
+    async function saveSurahVideoUrl() {
+      const surah = surahData[currentSurahIndex];
+      const urlInput = document.getElementById('surahVideoUrlInput');
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      if (!surah || !urlInput) return;
+
+      const parsed = parseVideoUrl(urlInput.value);
+      if (!parsed) {
+        showSurahVideoFormError('Sila masukkan pautan video yang sah (bermula dengan https:// daripada YouTube, Google Drive atau URL video).');
+        return;
+      }
+
+      const key = getSurahKey(surah);
+      const note = noteInput ? noteInput.value.trim() : '';
+
+      if (isDriveConnected()) {
+        const pin = getActiveDrivePin();
+        if (!pin) {
+          showSurahVideoFormError('Sila masukkan PIN Guru untuk menyimpan pautan ke Google Sheets.');
+          const pinEl = document.getElementById('surahVideoPinInput');
+          if (pinEl) pinEl.focus();
+          return;
+        }
+
+        showSurahVideoFormError('');
+        setSurahVideoUploadingState(true, 'Menyimpan pautan video ke Google Sheets...');
+
+        try {
+          const result = await postToDriveAppsScript({
+            action: 'saveUrl',
+            pin,
+            surahKey: key,
+            surahTitle: surah.title,
+            sourceType: parsed.type,
+            playUrl: parsed.embedUrl,
+            originalUrl: parsed.originalUrl,
+            name: parsed.sourceLabel,
+            note
+          }, 60000);
+
+          if (!result || !result.ok) {
+            if (result && result.errorCode === 'INVALID_PIN') {
+              const pinEl = document.getElementById('surahVideoPinInput');
+              if (pinEl) pinEl.focus();
+            }
+            throw new Error((result && result.error) || 'Gagal menyimpan pautan ke Google Sheets.');
+          }
+
+          syncPinInputs(pin);
+          const existing = surahVideoStore[key];
+          revokeSurahVideoBlob(existing);
+          surahVideoStore[key] = result.video;
+
+          isEditingSurahVideo = false;
+          pendingDeleteSurahVideo = false;
+          isSurahVideoPanelOpen = true;
+          updateSurahVideoProgressBadge();
+          renderSurahs();
+          renderSurahVideoPanel();
+          setDriveSyncBadge('connected', 'Drive & Sheets Aktif');
+          showToast(`Pautan video gaya bagi ${surah.title} berjaya disimpan ke Google Sheets.`);
+        } catch (err) {
+          console.error('Ralat menyimpan pautan ke Google Sheets:', err);
+          showSurahVideoFormError(err.message || 'Gagal menyimpan pautan ke Google Sheets.');
+        } finally {
+          setSurahVideoUploadingState(false);
+        }
+        return;
+      }
+
+      const existing = surahVideoStore[key];
+      revokeSurahVideoBlob(existing);
+
+      surahVideoStore[key] = {
+        sourceType: parsed.type,
+        playUrl: parsed.embedUrl,
+        originalUrl: parsed.originalUrl,
+        name: parsed.sourceLabel,
+        sizeLabel: '',
+        note
+      };
+
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      isSurahVideoPanelOpen = true;
+
+      updateSurahVideoProgressBadge();
+      renderSurahs();
+      renderSurahVideoPanel();
+      showToast(`Pautan video gaya bagi ${surah.title} berjaya disimpan.`);
+    }
+
+    async function saveSurahVideoNoteOnly() {
+      const surah = surahData[currentSurahIndex];
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      if (!surah || !noteInput) return;
+      const key = getSurahKey(surah);
+      const entry = surahVideoStore[key];
+      if (!entry) return;
+
+      const note = noteInput.value.trim();
+
+      if (isDriveConnected() && entry.sourceType !== 'file') {
+        const pin = getActiveDrivePin();
+        if (!pin) {
+          showSurahVideoFormError('Sila masukkan PIN Guru untuk mengemas kini nota di Google Sheets.');
+          const pinEl = document.getElementById('surahVideoPinInput');
+          if (pinEl) pinEl.focus();
+          return;
+        }
+
+        showSurahVideoFormError('');
+        setSurahVideoUploadingState(true, 'Mengemas kini nota guru di Google Sheets...');
+
+        try {
+          const result = await postToDriveAppsScript({
+            action: 'updateNote',
+            pin,
+            surahKey: key,
+            note
+          }, 60000);
+
+          if (!result || !result.ok) {
+            throw new Error((result && result.error) || 'Gagal mengemas kini nota di Google Sheets.');
+          }
+          syncPinInputs(pin);
+        } catch (err) {
+          showSurahVideoFormError(err.message || 'Gagal mengemas kini nota.');
+          setSurahVideoUploadingState(false);
+          return;
+        } finally {
+          setSurahVideoUploadingState(false);
+        }
+      }
+
+      entry.note = note;
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      renderSurahVideoPanel();
+      showToast('Nota gaya guru telah dikemas kini.');
+    }
+
+    function startEditSurahVideo() {
+      const surah = surahData[currentSurahIndex];
+      if (!surah) return;
+      const entry = surahVideoStore[getSurahKey(surah)];
+      const urlInput = document.getElementById('surahVideoUrlInput');
+      const noteInput = document.getElementById('surahVideoNoteInput');
+
+      if (urlInput) urlInput.value = entry && entry.originalUrl ? entry.originalUrl : '';
+      if (noteInput) noteInput.value = entry && entry.note ? entry.note : '';
+
+      isEditingSurahVideo = true;
+      pendingDeleteSurahVideo = false;
+      renderSurahVideoPanel();
+    }
+
+    function cancelEditSurahVideo() {
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      renderSurahVideoPanel();
+    }
+
+    function requestRemoveSurahVideo() {
+      pendingDeleteSurahVideo = true;
+      renderSurahVideoPanel();
+      const deletePinInput = document.getElementById('surahVideoDeletePinInput');
+      if (deletePinInput && !deletePinInput.classList.contains('hidden')) {
+        deletePinInput.value = '';
+        deletePinInput.focus();
+      }
+    }
+
+    function cancelRemoveSurahVideo() {
+      pendingDeleteSurahVideo = false;
+      renderSurahVideoPanel();
+    }
+
+    async function confirmRemoveSurahVideo() {
+      const surah = surahData[currentSurahIndex];
+      if (!surah) return;
+      const key = getSurahKey(surah);
+      const existing = surahVideoStore[key];
+
+      if (isDriveConnected() && existing && existing.sourceType !== 'file') {
+        const deletePinEl = document.getElementById('surahVideoDeletePinInput');
+        const pin = (deletePinEl && deletePinEl.value.trim()) || getActiveDrivePin();
+        if (!pin) {
+          showToast('Sila masukkan PIN Guru untuk membuang video daripada Drive & Sheets.');
+          if (deletePinEl) {
+            deletePinEl.classList.remove('hidden');
+            deletePinEl.focus();
+          }
+          return;
+        }
+
+        setSurahVideoUploadingState(true, 'Membuang rekod video daripada Google Drive & Sheets...');
+        try {
+          const result = await postToDriveAppsScript({
+            action: 'delete',
+            pin,
+            surahKey: key
+          }, 60000);
+
+          if (!result || !result.ok) {
+            throw new Error((result && result.error) || 'Gagal membuang video daripada Google Drive & Sheets.');
+          }
+          syncPinInputs(pin);
+        } catch (err) {
+          showToast(err.message || 'Gagal membuang video.');
+          setSurahVideoUploadingState(false);
+          return;
+        } finally {
+          setSurahVideoUploadingState(false);
+        }
+      }
+
+      revokeSurahVideoBlob(existing);
+      delete surahVideoStore[key];
+
+      const urlInput = document.getElementById('surahVideoUrlInput');
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      if (urlInput) urlInput.value = '';
+      if (noteInput) noteInput.value = '';
+
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+
+      updateSurahVideoProgressBadge();
+      renderSurahs();
+      renderSurahVideoPanel();
+      showToast(`Video gaya bagi ${surah.title} telah dibuang.`);
+    }
+
+    function setSurahAgeFilter(ageFilter) {
+      currentSurahAgeFilter = ageFilter;
+      document.querySelectorAll('.surah-age-btn').forEach(btn => {
+        if (btn.dataset.surahAge === ageFilter) {
+          btn.className = 'surah-age-btn px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm bg-purplebrand-900 text-white shadow-xs transition';
+        } else {
+          btn.className = 'surah-age-btn px-3 py-1.5 rounded-lg font-semibold text-xs sm:text-sm text-slate-600 hover:text-slate-900 transition';
+        }
+      });
+      renderSurahs();
+    }
+
+    function renderSurahs() {
+      const grid = document.getElementById('surahGrid');
+      const searchInput = document.getElementById('surahSearchInput');
+      if (!grid) return;
+
+      const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+
+      const filtered = surahData
+        .map((surah, originalIndex) => ({ ...surah, originalIndex }))
+        .filter(surah => {
+          const matchesAge = currentSurahAgeFilter === 'all' || surah.ages.includes(currentSurahAgeFilter);
+          const matchesQuery = !query ||
+            surah.title.toLowerCase().includes(query) ||
+            surah.arabicTitle.toLowerCase().includes(query) ||
+            surah.category.toLowerCase().includes(query) ||
+            surah.months.toLowerCase().includes(query) ||
+            String(surah.surahNum).includes(query);
+          return matchesAge && matchesQuery;
+        });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-2xl bg-slate-50 p-8 border border-slate-200 text-center text-sm text-slate-500">
+            Tiada surah ditemui untuk carian “<strong>${escapeHtml(query)}</strong>”.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(surah => {
+        const hasVideo = Boolean(surahVideoStore[getSurahKey(surah)]);
+        return `
+          <article class="rounded-2xl bg-white hover:bg-purplebrand-50/30 p-5 border border-slate-200 hover:border-purplebrand-300 shadow-xs transition flex flex-col justify-between group">
+            <button type="button" onclick="openSurahModal(${surah.originalIndex}, false)"
+              class="text-left space-y-2.5 w-full focus:outline-none">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-purplebrand-900 text-yellow-300 font-bold text-[11px] tracking-wide">
+                  Surah ${surah.surahNum} • ${surah.ayahLabel}
+                </span>
+                <span class="text-[11px] font-semibold text-yellowbrand-700">${escapeHtml(surah.months)}</span>
+              </div>
+
+              <div class="pt-1">
+                <p dir="rtl" class="font-arabic font-bold text-2xl text-purplebrand-950 text-right leading-snug">
+                  ${surah.arabicTitle}
+                </p>
+                <div class="flex items-center justify-between gap-2 mt-1">
+                  <h4 class="font-bold text-base text-slate-900 group-hover:text-purplebrand-900 transition">
+                    ${escapeHtml(surah.title)}
+                  </h4>
+                  ${hasVideo ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold shrink-0">✓ Video</span>` : ''}
+                </div>
+              </div>
+            </button>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+              <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[11px] font-semibold">
+                ${escapeHtml(surah.ageBadge)}
+              </span>
+              <div class="flex items-center gap-1.5">
+                <button type="button" onclick="openSurahModal(${surah.originalIndex}, true)"
+                  class="px-2.5 py-1 rounded-lg border text-[11px] font-bold transition ${
+                    hasVideo
+                      ? 'bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-emerald-200'
+                      : 'bg-purplebrand-50 hover:bg-purplebrand-100 text-purplebrand-900 border-purplebrand-200'
+                  }">
+                  ${hasVideo ? 'Tonton' : '+ Video'}
+                </button>
+                <button type="button" onclick="openSurahModal(${surah.originalIndex}, false)"
+                  class="px-2 py-1 rounded-lg text-purplebrand-800 hover:bg-purplebrand-50 text-[11px] font-bold transition">
+                  Baca →
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openSurahModal(index, focusVideo = false) {
+      if (isSurahVideoUploading) {
+        showToast('Sila tunggu muat naik ke Google Drive selesai dahulu.');
+        return;
+      }
+      stopActiveSurahVideo();
+      currentSurahIndex = (index + surahData.length) % surahData.length;
+      const surah = surahData[currentSurahIndex];
+      const modal = document.getElementById('surahModal');
+      if (!surah || !modal) return;
+
+      const hasVideo = Boolean(surahVideoStore[getSurahKey(surah)]);
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      // Paparkan panel video jika pengguna tekan butang video atau surah sudah ada video
+      isSurahVideoPanelOpen = Boolean(focusVideo || hasVideo);
+
+      document.getElementById('surahModalMeta').textContent = `Surah ke-${surah.surahNum} • ${surah.category} • ${surah.ayahLabel} • ${surah.months}`;
+      document.getElementById('surahModalTitle').textContent = surah.title;
+      document.getElementById('surahModalArabicTitle').textContent = surah.arabicTitle;
+      document.getElementById('surahModalAgeLabel').textContent = surah.ageBadge;
+      document.getElementById('surahModalCounter').textContent = `${currentSurahIndex + 1} / ${surahData.length}`;
+
+      const basmalahEl = document.getElementById('surahModalBasmalah');
+      if (basmalahEl) basmalahEl.classList.toggle('hidden', !surah.showBasmalah);
+
+      const versesEl = document.getElementById('surahModalVerses');
+      if (versesEl) {
+        const startNum = surah.startAyah || 1;
+        versesEl.innerHTML = surah.verses
+          .map((ayah, idx) => `${ayah} <span class="text-yellowbrand-600 text-[0.78em] mx-1">﴿${toArabicDigits(startNum + idx)}﴾</span>`)
+          .join(' ');
+        versesEl.style.fontSize = surahFontSizePx + 'px';
+      }
+
+      const noteEl = document.getElementById('surahModalNote');
+      if (noteEl) {
+        if (surah.note) {
+          noteEl.textContent = surah.note;
+          noteEl.classList.remove('hidden');
+        } else {
+          noteEl.classList.add('hidden');
+        }
+      }
+
+      const urlInput = document.getElementById('surahVideoUrlInput');
+      const noteInput = document.getElementById('surahVideoNoteInput');
+      if (!hasVideo) {
+        if (urlInput) urlInput.value = '';
+        if (noteInput) noteInput.value = '';
+      }
+
+      renderSurahVideoPanel();
+      modal.classList.remove('hidden');
+
+      const scrollBody = document.getElementById('surahModalScrollBody');
+      if (scrollBody) scrollBody.scrollTop = 0;
+    }
+
+    function navigateSurah(step) {
+      openSurahModal(currentSurahIndex + step, isSurahVideoPanelOpen);
+    }
+
+    function changeSurahArabicSize(delta) {
+      const el = document.getElementById('surahModalVerses');
+      if (!el) return;
+      surahFontSizePx = Math.min(48, Math.max(20, surahFontSizePx + delta * 2));
+      el.style.fontSize = surahFontSizePx + 'px';
+    }
+
+    function closeSurahModal() {
+      if (isSurahVideoUploading) {
+        showToast('Sila tunggu muat naik ke Google Drive selesai dahulu.');
+        return;
+      }
+      stopActiveSurahVideo();
+      isEditingSurahVideo = false;
+      pendingDeleteSurahVideo = false;
+      const modal = document.getElementById('surahModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 10. INISIALISASI HALAMAN & PENUTUP MODAL
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      // Jalankan setiap fungsi paparan secara berasingan supaya satu ralat tidak menghalang bahagian lain
+      [
+        loadDriveConfig,
+        renderSyllabus,
+        renderSurahs,
+        updateSurahVideoProgressBadge,
+        renderMindHooks,
+        renderDeclaration,
+        renderRhymes,
+        renderRules,
+        renderHadis
+      ].forEach(fn => {
+        try {
+          fn();
+        } catch (err) {
+          console.error(`Ralat semasa menjalankan ${fn.name}:`, err);
+        }
+      });
+
+      if (isDriveConnected()) {
+        fetchSurahVideosFromDrive(true);
+      }
+
+      // Tutup modal apabila klik di luar kotak kandungan atau tekan kekunci Escape
+      ['rhymeModal', 'hadisModal', 'surahModal'].forEach(modalId => {
+        const el = document.getElementById(modalId);
+        if (el) {
+          el.addEventListener('click', (e) => {
+            if (e.target === el) {
+              if (modalId === 'surahModal') {
+                closeSurahModal();
+              } else {
+                el.classList.add('hidden');
+              }
+            }
+          });
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeRhymeModal();
+          closeHadisModal();
+          closeSurahModal();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
